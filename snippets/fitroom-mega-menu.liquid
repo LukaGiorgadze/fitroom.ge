@@ -183,7 +183,12 @@
   }
 
   .fitroom-menu__link:hover,
-  .fitroom-menu__link:focus-visible,
+  .fitroom-menu__link:focus-visible {
+    color: var(--color-foreground);
+    text-decoration: underline;
+    text-underline-offset: 0.28em;
+  }
+
   .fitroom-menu__link--active {
     color: var(--color-foreground);
     text-decoration: none;
@@ -271,7 +276,11 @@
   }
 
   .fitroom-mega-menu__primary-link {
+    display: block;
     width: fit-content;
+    margin-inline: -8px;
+    padding-inline: 8px;
+    padding-block: 3px;
     font-size: 0.9375rem;
     font-weight: 600;
     line-height: 1.35;
@@ -285,7 +294,11 @@
   }
 
   .fitroom-mega-menu__secondary-link {
+    display: block;
     width: fit-content;
+    margin-inline: -8px;
+    padding-inline: 8px;
+    padding-block: 3px;
     color: rgb(17 17 17 / 62%);
     font-size: 0.8125rem;
     line-height: 1.4;
@@ -296,13 +309,15 @@
   .fitroom-mega-menu__card:hover,
   .fitroom-mega-menu__card:focus-visible {
     color: rgb(17 17 17 / 58%);
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 0.28em;
   }
 
   .fitroom-mega-menu__secondary-link:hover,
   .fitroom-mega-menu__secondary-link:focus-visible {
     color: #111;
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 0.28em;
   }
 
   .fitroom-mega-menu__media {
