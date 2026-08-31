@@ -459,7 +459,7 @@
 
 <div
   id="Hero-{{ section.id }}"
-  class="hero{% if section.settings.background_color != blank %} color-custom-{{ section.id }}{% endif %}{% if section.blocks.size == 0 and section.settings.section_height == 'auto' %} hero--no-blocks-auto-height{% endif %}{% if section.settings.stack_media_on_mobile %} hero--stack-mobile{% endif %}"
+  class="hero{% if section.settings.background_color != blank %} color-custom-{{ section.id }}{% endif %}{% if section.blocks.size == 0 and section.settings.section_height == 'auto' %} hero--no-blocks-auto-height{% endif %}{% if section.settings.stack_media_on_mobile %} hero--stack-mobile{% endif %}{% if section.settings.fitroom_editorial_style %} hero--fitroom-editorial{% endif %}"
   style="
     --hero-border-style: {{ section.settings.border }};
     --hero-border-width: {{ section.settings.border_width }}px;
@@ -567,6 +567,10 @@
     min-height: 600px;
   }
 
+  .hero--fitroom-editorial {
+    --hero-height-offset: 0px;
+  }
+
   .hero__container {
     position: relative;
     overflow: hidden;
@@ -593,6 +597,51 @@
 
   .hero__content-wrapper .group-block-content {
     position: relative;
+  }
+
+  .hero--fitroom-editorial .hero__content-wrapper {
+    padding-inline: clamp(20px, 4vw, 72px);
+  }
+
+  .hero--fitroom-editorial .text-block.h1 > * {
+    font-size: clamp(2.75rem, 6vw, 5.5rem);
+    font-weight: 700;
+    line-height: 0.94;
+    letter-spacing: -0.045em;
+    text-transform: uppercase;
+    text-wrap: balance;
+  }
+
+  .hero--fitroom-editorial .text-block.paragraph > * {
+    max-width: 38rem;
+    font-size: clamp(0.9375rem, 1.3vw, 1.125rem);
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  .hero--fitroom-editorial .button-custom {
+    min-height: 48px;
+    padding-inline: 32px;
+    border-radius: 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  @media screen and (max-width: 749px) {
+    .hero--fitroom-editorial .hero__content-wrapper {
+      padding-inline: 20px;
+    }
+
+    .hero--fitroom-editorial .text-block.h1 > * {
+      font-size: clamp(2.5rem, 12vw, 3.75rem);
+    }
+
+    .hero--fitroom-editorial .button-custom {
+      min-height: 46px;
+      padding-inline: 26px;
+    }
   }
 
   .hero__media-grid {
@@ -1149,6 +1198,12 @@
     {
       "type": "header",
       "content": "t:content.appearance"
+    },
+    {
+      "type": "checkbox",
+      "id": "fitroom_editorial_style",
+      "label": "Fitroom editorial styling",
+      "default": false
     },
     {
       "type": "color",
