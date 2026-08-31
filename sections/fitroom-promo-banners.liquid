@@ -1,0 +1,189 @@
+<section class="fitroom-promos section section--page-width" aria-label="Promotions">
+  <div class="fitroom-promos__grid">
+    {% for block in section.blocks %}
+      <article class="fitroom-promos__card" {{ block.shopify_attributes }}>
+        <div class="fitroom-promos__media">
+          {% if block.settings.image != blank %}
+            {{
+              block.settings.image
+              | image_url: width: 1800
+              | image_tag:
+                widths: '480, 720, 960, 1200, 1500, 1800',
+                sizes: '(min-width: 750px) calc((100vw - 72px) / 2), calc(100vw - 32px)',
+                loading: 'lazy',
+                fetchpriority: 'auto',
+                alt: block.settings.heading
+            }}
+          {% else %}
+            {{ 'hero-apparel-1' | placeholder_svg_tag: 'fitroom-promos__placeholder' }}
+          {% endif %}
+        </div>
+        <div class="fitroom-promos__overlay"></div>
+
+        <div class="fitroom-promos__content">
+          {% if block.settings.heading != blank %}
+            <h2 class="fitroom-promos__heading">{{ block.settings.heading | escape }}</h2>
+          {% endif %}
+          {% if block.settings.text != blank %}
+            <p class="fitroom-promos__text">{{ block.settings.text | escape }}</p>
+          {% endif %}
+          {% if block.settings.button_label != blank and block.settings.link != blank %}
+            <a class="fitroom-promos__button" href="{{ block.settings.link }}">
+              {{ block.settings.button_label | escape }}
+            </a>
+          {% endif %}
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+{% stylesheet %}
+  .fitroom-promos {
+    padding-block: clamp(20px, 3vw, 40px);
+  }
+
+  .fitroom-promos__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .fitroom-promos__card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: clamp(440px, 54vw, 720px);
+    background: #e9e9e9;
+    color: #fff;
+  }
+
+  .fitroom-promos__media,
+  .fitroom-promos__overlay {
+    position: absolute;
+    inset: 0;
+  }
+
+  .fitroom-promos__media img,
+  .fitroom-promos__placeholder {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .fitroom-promos__overlay {
+    z-index: 1;
+    background: linear-gradient(to top, rgb(0 0 0 / 58%) 0%, rgb(0 0 0 / 10%) 62%, transparent 100%);
+  }
+
+  .fitroom-promos__content {
+    position: absolute;
+    z-index: 2;
+    right: clamp(24px, 4vw, 56px);
+    bottom: clamp(24px, 4vw, 56px);
+    left: clamp(24px, 4vw, 56px);
+    max-width: 34rem;
+  }
+
+  .fitroom-promos__heading {
+    margin: 0;
+    color: inherit;
+    font-size: clamp(1.65rem, 3vw, 3.25rem);
+    line-height: 0.98;
+    text-transform: uppercase;
+  }
+
+  .fitroom-promos__text {
+    margin: 12px 0 22px;
+    max-width: 30rem;
+    font-size: clamp(0.875rem, 1.2vw, 1rem);
+  }
+
+  .fitroom-promos__button {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    background: #fff;
+    color: #111;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  @media screen and (max-width: 749px) {
+    .fitroom-promos__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .fitroom-promos__card {
+      min-height: min(125vw, 620px);
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Fitroom promo banners",
+  "tag": "div",
+  "class": "fitroom-promo-banners-section",
+  "max_blocks": 2,
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "blocks": [
+    {
+      "type": "promo",
+      "name": "Promo banner",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Move your way"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Designed for movement. Made for every day."
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button label",
+          "default": "Explore"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fitroom promo banners",
+      "category": "Banners",
+      "blocks": [
+        {
+          "type": "promo"
+        },
+        {
+          "type": "promo"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

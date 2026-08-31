@@ -323,6 +323,7 @@ export class Slideshow extends Component {
   next(event, options) {
     event?.preventDefault();
     this.select(this.nextIndex, event, options);
+    this.#blurPointerControl(event);
   }
 
   /**
@@ -334,6 +335,19 @@ export class Slideshow extends Component {
   previous(event, options) {
     event?.preventDefault();
     this.select(this.previousIndex, event, options);
+    this.#blurPointerControl(event);
+  }
+
+  /**
+   * Removes pointer focus after an arrow click so hover controls do not remain visible.
+   * Keyboard focus is preserved for accessible navigation.
+   * @param {Event} [event]
+   */
+  #blurPointerControl(event) {
+    if (!(event instanceof MouseEvent) || event.detail === 0 || !(event.target instanceof Element)) return;
+
+    const control = event.target.closest('.slideshow-control');
+    if (control instanceof HTMLButtonElement) control.blur();
   }
 
   /**

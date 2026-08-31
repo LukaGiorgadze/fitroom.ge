@@ -31,6 +31,28 @@
     height: 100%;
   }
 
+  /* Match every standard product card to the Fitroom homepage card typography. */
+  #MainContent .product-card .product-card__content > a[ref='productTitleLink'] .text-block,
+  #MainContent .product-card .product-card__content > a[ref='productTitleLink'] .text-block > * {
+    font-family: var(--font-body--family);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: normal;
+  }
+
+  #MainContent .product-card .product-card__content > product-price {
+    font-family: var(--font-body--family);
+    font-size: 0.875rem;
+    font-weight: var(--font-body--weight);
+    line-height: 1.2;
+    letter-spacing: normal;
+  }
+
+  #MainContent .product-card .product-card__content > product-price .compare-at-price {
+    color: rgb(var(--color-foreground-rgb) / 55%);
+  }
+
   /* Product card title truncation - applied on mobile regardless of view */
   @media screen and (max-width: 749px) {
     :is(.product-card, .product-grid__card) :is(h4, .h4) {
@@ -54,7 +76,7 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
-    gap: 4px;
+    gap: 5px;
     color: rgb(var(--color-foreground-rgb) / var(--opacity-60));
     font-size: 0.6875rem;
     font-weight: 500;
@@ -63,7 +85,7 @@
   }
 
   .product-card__size {
-    min-width: 1.5rem;
+    min-width: 1.25rem;
   }
 
   .product-card__content:has(> product-price + .product-card__sizes) {
@@ -87,6 +109,19 @@
   }
 
   @media screen and (max-width: 749px) {
+    #MainContent .product-card .product-card__content > a[ref='productTitleLink'] .text-block,
+    #MainContent .product-card .product-card__content > a[ref='productTitleLink'] .text-block > * {
+      font-size: 0.8125rem;
+    }
+
+    #MainContent .product-card .product-card__content > product-price {
+      font-size: 0.75rem;
+    }
+
+    #MainContent .product-card .product-card__sizes {
+      font-size: 0.625rem;
+    }
+
     .product-card slideshow-arrows .slideshow-control {
       display: none;
     }

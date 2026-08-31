@@ -112,7 +112,7 @@
                 "border_style": "all",
                 "input_style": "custom",
                 "border_width": 1,
-                "border_radius": 100,
+                "border_radius": 0,
                 "input_background_color": "{{ settings.color_palette.color1 }}",
                 "input_border_color": "",
                 "input_type_preset": "paragraph",
@@ -182,7 +182,7 @@
       "settings": {
         "section_width": "page-width",
         "gap": 40,
-        "background_color": "{{ settings.color_palette.color1 }}",
+        "background_color": "{{ settings.color_palette.color4 }}",
         "padding-block-start": 36,
         "padding-block-end": 36
       }
@@ -208,11 +208,12 @@
         "social_icons": {
           "type": "social-links",
           "settings": {
-            "facebook_url": "https://www.facebook.com",
-            "instagram_url": "https://www.instagram.com",
-            "youtube_url": "https://www.youtube.com",
-            "tiktok_url": "https://www.tiktok.com",
-            "twitter_url": "https://www.twitter.com"
+            "facebook_url": "https://www.facebook.com/fitroom.ge",
+            "instagram_url": "https://www.instagram.com/fitroom.ge/",
+            "youtube_url": "",
+            "tiktok_url": "https://www.tiktok.com/@fitroom.ge",
+            "twitter_url": "https://x.com/fitroomge",
+            "linkedin_url": "https://www.linkedin.com/company/74479027/"
           }
         }
       },
@@ -224,8 +225,9 @@
       "settings": {
         "section_width": "page-width",
         "gap": 24,
-        "background_color": "{{ settings.color_palette.color1 }}",
+        "background_color": "{{ settings.color_palette.color4 }}",
         "divider_thickness": 1,
+        "divider_color": "{{ settings.color_palette.color1 }}",
         "padding-block-start": 12,
         "padding-block-end": 16
       }

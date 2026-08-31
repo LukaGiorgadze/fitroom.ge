@@ -69,7 +69,7 @@
           "name": "t:names.button",
           "settings": {
             "label": "SHOP NEW ARRIVALS",
-            "link": "shopify://collections/all",
+            "link": "shopify://collections/new-arrivals",
             "open_in_new_tab": false,
             "style_class": "button-custom",
             "custom_button_background": "#ffffff",
@@ -117,195 +117,93 @@
         "padding-block-end": 64
       }
     },
-    "product_list_fa6P9H": {
-      "type": "product-list",
+    "fitroom_new_arrivals": {
+      "type": "fitroom-product-row",
+      "name": "New Arrivals",
+      "settings": {
+        "heading": "New Arrivals",
+        "collection": "new-arrivals",
+        "view_all_label": "View all"
+      }
+    },
+    "fitroom_promos": {
+      "type": "fitroom-promo-banners",
       "blocks": {
-        "static-header": {
-          "type": "_product-list-content",
-          "name": "t:names.header",
-          "static": true,
+        "promo_sets": {
+          "type": "promo",
           "settings": {
-            "content_direction": "row",
-            "vertical_on_mobile": false,
-            "horizontal_alignment": "space-between",
-            "vertical_alignment": "flex-end",
-            "align_baseline": true,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "product_list_text_YFtzcL": {
-              "type": "_product-list-text",
-              "name": "t:names.collection_title",
-              "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "product_list_button_MWeP9V": {
-              "type": "_product-list-button",
-              "name": "t:names.product_list_button",
-              "settings": {
-                "label": "View all",
-                "open_in_new_tab": false,
-                "style_class": "button-unstyled",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "product_list_text_YFtzcL",
-            "product_list_button_MWeP9V"
-          ]
+            "image": "shopify://shop_images/fitroom-promo-workout-sets.jpg",
+            "heading": "Power in every set",
+            "text": "Built to move with you, from warm-up to finish.",
+            "button_label": "Shop workout sets",
+            "link": "shopify://collections/sets"
+          }
         },
-        "static-product-card": {
-          "type": "_product-card",
-          "name": "t:names.product_card",
-          "static": true,
+        "promo_jumpsuits": {
+          "type": "promo",
           "settings": {
-            "product_card_gap": 4,
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "product_card_gallery_677WP3": {
-              "type": "_product-card-gallery",
-              "name": "t:names.product_card_media",
-              "settings": {
-                "image_ratio": "adapt",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "product_title_YXxMTj": {
-              "type": "product-title",
-              "name": "t:names.product_title",
-              "settings": {
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "paragraph",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 4,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "price_JQzVV4": {
-              "type": "price",
-              "name": "t:names.product_price",
-              "settings": {
-                "show_sale_price_first": true,
-                "show_installments": false,
-                "show_tax_info": false,
-                "type_preset": "h6",
-                "width": "100%",
-                "alignment": "left",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "product_card_gallery_677WP3",
-            "product_title_YXxMTj",
-            "price_JQzVV4"
-          ]
+            "image": "shopify://shop_images/fitroom-promo-jumpsuits.jpg",
+            "heading": "One piece. All day.",
+            "text": "Sculpted comfort with effortless confidence.",
+            "button_label": "Shop jumpsuits",
+            "link": "shopify://collections/jumpsuits"
+          }
         }
       },
-      "name": "t:names.featured_collection",
+      "block_order": [
+        "promo_sets",
+        "promo_jumpsuits"
+      ],
+      "name": "Promotional banners",
+      "settings": {}
+    },
+    "fitroom_best_sellers": {
+      "type": "fitroom-product-row",
+      "name": "Best Sellers",
       "settings": {
-        "collection": "all",
-        "layout_type": "grid",
-        "carousel_on_mobile": false,
-        "max_products": 8,
-        "columns": 4,
-        "mobile_columns": "2",
-        "mobile_card_size": "60cqw",
-        "columns_gap": 8,
-        "rows_gap": 24,
-        "icons_style": "arrow",
-        "icons_shape": "none",
-        "section_width": "page-width",
-        "horizontal_alignment": "flex-start",
-        "gap": 28,
-        "padding-block-start": 48,
-        "padding-block-end": 48
+        "heading": "Best Sellers",
+        "collection": "best-sellers",
+        "view_all_label": "View all"
+      }
+    },
+    "fitroom_trending": {
+      "type": "fitroom-product-row",
+      "name": "Trending Now",
+      "settings": {
+        "heading": "Trending Now",
+        "collection": "trending-now",
+        "view_all_label": "View all"
+      }
+    },
+    "fitroom_editorial": {
+      "type": "fitroom-editorial-banner",
+      "name": "Made to Move banner",
+      "settings": {
+        "media_type": "image",
+        "image": "shopify://shop_images/bg2.png",
+        "heading": "Made to move",
+        "text": "Confidence in every move, from first stretch to last set.",
+        "button_label": "Shop the edit",
+        "link": "shopify://collections/new-arrivals"
+      }
+    },
+    "fitroom_sale": {
+      "type": "fitroom-product-row",
+      "name": "On Sale",
+      "settings": {
+        "heading": "On Sale",
+        "collection": "on-sale",
+        "view_all_label": "View all"
       }
     }
   },
   "order": [
     "hero_jVaWmY",
-    "product_list_fa6P9H"
+    "fitroom_new_arrivals",
+    "fitroom_promos",
+    "fitroom_best_sellers",
+    "fitroom_trending",
+    "fitroom_editorial",
+    "fitroom_sale"
   ]
 }

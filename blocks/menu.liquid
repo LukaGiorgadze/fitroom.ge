@@ -75,6 +75,28 @@
                 <a href="{{ link.url }}">
                   {{ link.title }}{% if link.data_sharing_opt_out_icon %}{{ link.data_sharing_opt_out_icon }}{% endif %}
                 </a>
+                {% if link.links != blank %}
+                  <ul class="menu__nested-list list-unstyled">
+                    {% for child_link in link.links %}
+                      <li class="menu__nested-item {{ block_settings.link_preset }}">
+                        <a href="{{ child_link.url }}">
+                          {{ child_link.title }}{% if child_link.data_sharing_opt_out_icon %}{{ child_link.data_sharing_opt_out_icon }}{% endif %}
+                        </a>
+                        {% if child_link.links != blank %}
+                          <ul class="menu__nested-list menu__nested-list--third-level list-unstyled">
+                            {% for grandchild_link in child_link.links %}
+                              <li class="menu__nested-item {{ block_settings.link_preset }}">
+                                <a href="{{ grandchild_link.url }}">
+                                  {{ grandchild_link.title }}{% if grandchild_link.data_sharing_opt_out_icon %}{{ grandchild_link.data_sharing_opt_out_icon }}{% endif %}
+                                </a>
+                              </li>
+                            {% endfor %}
+                          </ul>
+                        {% endif %}
+                      </li>
+                    {% endfor %}
+                  </ul>
+                {% endif %}
               </li>
             {% endfor %}
           </ul>
@@ -103,6 +125,18 @@
 
   .menu__item + .menu__item {
     margin-block-start: var(--spacing--size);
+  }
+
+  .menu__nested-list {
+    display: grid;
+    gap: calc(var(--spacing--size) * 0.7);
+    margin-block-start: calc(var(--spacing--size) * 0.7);
+    padding-inline-start: var(--padding-sm);
+  }
+
+  .menu__nested-list--third-level {
+    margin-block-start: calc(var(--spacing--size) * 0.55);
+    color: var(--color-foreground-muted);
   }
 
   .menu .menu__heading--empty {

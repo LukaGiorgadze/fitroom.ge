@@ -259,7 +259,7 @@ p:empty {
 .page-width-normal,
 .page-width-narrow,
 .page-width-content {
-  --page-margin: 16px;
+  --page-margin: 12px;
 }
 
 @media screen and (min-width: 750px) {
@@ -267,7 +267,7 @@ p:empty {
   .page-width-normal,
   .page-width-narrow,
   .page-width-content {
-    --page-margin: 40px;
+    --page-margin: 24px;
   }
 }
 
@@ -767,6 +767,40 @@ a {
     color var(--animation-speed) var(--animation-easing);
 }
 
+/* Reveal underlines only on header navigation links. */
+:is(
+    a.menu-list__link,
+    a.mega-menu__link:not(:has(.mega-menu__link-image)),
+    a.menu-drawer__menu-item,
+    a.fitroom-menu__link,
+    a.fitroom-mega-menu__primary-link,
+    a.fitroom-mega-menu__secondary-link
+  ) {
+  text-decoration-line: underline !important;
+  text-decoration-color: transparent !important;
+}
+
+:is(
+    a.menu-list__link,
+    a.mega-menu__link:not(:has(.mega-menu__link-image)),
+    a.menu-drawer__menu-item,
+    a.fitroom-menu__link,
+    a.fitroom-mega-menu__primary-link,
+    a.fitroom-mega-menu__secondary-link
+  ):is(:hover, :focus-visible) {
+  text-decoration-color: currentcolor !important;
+}
+
+/* Product titles underline on listing and recommendation pages, but not inside navigation. */
+a[ref='productTitleLink'] {
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+}
+
+a[ref='productTitleLink']:is(:hover, :focus-visible) {
+  text-decoration-color: currentcolor;
+}
+
 :is(h1, h2, h3, h4, h5, h6, p) > a:hover {
   color: rgb(var(--color-rgb, var(--color-foreground-rgb)) / 0.7);
 }
@@ -919,6 +953,211 @@ button.shopify-payment-button__button--unbranded:hover:not([disabled]) {
   --button-color: var(--color-primary-button-hover-text);
   --button-background-color: var(--color-primary-button-hover-background);
   --button-border-color: var(--color-primary-button-hover-border);
+}
+
+/* Fitroom homepage CTA treatment: white by default, black with an underline on interaction. */
+#MainContent[data-template='index']
+  :is(
+    .hero--fitroom-editorial .button-custom,
+    .fitroom-promos__button,
+    .fitroom-editorial-banner__button,
+    .fitroom-product-row__gallery button.quick-add__button
+  ) {
+  background: #fff;
+  border-color: #fff;
+  color: #111;
+  scale: 1 !important;
+  transform: none !important;
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.24em;
+  transition-property: background-color, color, text-decoration-color, opacity;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
+
+#MainContent[data-template='index']
+  :is(
+    .hero--fitroom-editorial .button-custom,
+    .fitroom-promos__button,
+    .fitroom-editorial-banner__button,
+    .fitroom-product-row__gallery button.quick-add__button
+  ):is(:hover, :focus-visible) {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+  scale: 1 !important;
+  transform: none !important;
+  text-decoration-color: currentcolor;
+}
+
+#MainContent[data-template='index']
+  :is(
+    .hero--fitroom-editorial .button-custom,
+    .fitroom-promos__button,
+    .fitroom-editorial-banner__button,
+    .fitroom-product-row__gallery button.quick-add__button
+  ):active {
+  scale: 1 !important;
+  transform: none !important;
+}
+
+/* Keep every standard product card visually aligned with the homepage cards. */
+#MainContent .product-card .card-gallery slideshow-arrows {
+  mix-blend-mode: normal;
+}
+
+#MainContent
+  .product-card
+  .card-gallery
+  slideshow-arrows
+  .slideshow-control {
+  display: grid;
+  width: 38px;
+  min-width: 38px;
+  height: 44px;
+  min-height: 44px;
+  margin-inline: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: rgb(255 255 255 / 88%);
+  color: #111;
+  opacity: 0;
+  animation: none !important;
+  place-items: center;
+  transition: background-color 120ms ease-out, color 120ms ease-out, opacity 120ms ease-out;
+}
+
+#MainContent
+  .product-card
+  .card-gallery
+  slideshow-arrows
+  .slideshow-control
+  :is(.svg-wrapper, svg) {
+  width: 16px;
+  height: 16px;
+}
+
+#MainContent
+  .product-card
+  .card-gallery:hover
+  slideshow-arrows
+  .slideshow-control,
+#MainContent
+  .product-card
+  .card-gallery
+  slideshow-arrows
+  .slideshow-control:focus-visible {
+  opacity: 1;
+}
+
+#MainContent
+  .product-card
+  .card-gallery
+  slideshow-arrows
+  .slideshow-control:is(:hover, :focus-visible) {
+  background: #111;
+  color: #fff;
+}
+
+#MainContent .product-card .card-gallery .quick-add {
+  --quick-add-display: flex;
+  --quick-add-mobile-display: flex;
+  --quick-add-mobile-opacity: 1;
+}
+
+#MainContent
+  .product-card
+  .card-gallery
+  button.quick-add__button.quick-add__button--choose {
+  inset-inline: 12px;
+  inset-block-end: 12px;
+  width: auto;
+  max-width: none;
+  height: 48px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 0;
+  justify-content: center;
+  background: #fff;
+  color: #111;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  opacity: 0;
+  scale: 1 !important;
+  transform: none !important;
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 0.08em;
+  text-transform: uppercase;
+  text-underline-offset: 0.24em;
+  transition-property: background-color, color, text-decoration-color, opacity;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
+
+#MainContent
+  .product-card
+  .card-gallery
+  .quick-add__button.quick-add__button--choose
+  > .add-to-cart-icon {
+  display: none;
+}
+
+#MainContent
+  .product-card
+  .card-gallery:hover
+  button.quick-add__button.quick-add__button--choose,
+#MainContent
+  .product-card
+  .card-gallery
+  button.quick-add__button.quick-add__button--choose:focus-visible {
+  opacity: 1;
+}
+
+#MainContent
+  .product-card
+  .card-gallery
+  button.quick-add__button.quick-add__button--choose:is(:hover, :focus-visible) {
+  background: #111;
+  color: #fff;
+  text-decoration-color: currentcolor;
+}
+
+#MainContent
+  product-card:focus-within
+  .card-gallery:not(:hover)
+  button.quick-add__button.quick-add__button--choose:not(:focus-visible) {
+  opacity: 0;
+}
+
+@media screen and (max-width: 749px) {
+  #MainContent
+    .product-card
+    .card-gallery
+    slideshow-arrows
+    .slideshow-control {
+    width: 32px;
+    min-width: 32px;
+    height: 40px;
+    min-height: 40px;
+    opacity: 1;
+  }
+
+  #MainContent
+    .product-card
+    .card-gallery
+    button.quick-add__button.quick-add__button--choose {
+    inset-inline: 8px;
+    inset-block-end: 8px;
+    height: 42px;
+    padding-inline: 10px;
+    font-size: 0.625rem;
+    opacity: 1;
+  }
 }
 
 /* Needed to override the default Shopify styles */

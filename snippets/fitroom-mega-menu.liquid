@@ -150,7 +150,7 @@
     padding-inline: 16px;
     padding-block: var(--header-padding);
     font-family: var(--font-body--family);
-    font-size: 0.8125rem;
+    font-size: 0.9375rem;
     font-weight: 500;
     letter-spacing: 0.02em;
     line-height: 1;
@@ -216,10 +216,7 @@
       position: fixed;
       z-index: calc(var(--layer-header-menu) - 1);
       inset: var(--header-group-height) 0 0;
-      background: rgb(0 0 0 / 20%);
-      backdrop-filter: blur(2px);
-      -webkit-backdrop-filter: blur(2px);
-
+      background: rgb(0 0 0 / 40%);
       pointer-events: none;
     }
   }
@@ -272,7 +269,7 @@
     margin-inline: -12px;
     padding-inline: 12px;
     padding-block: 9px;
-    font-size: 0.9375rem;
+    font-size: 1rem;
     font-weight: 600;
     line-height: 1.35;
   }
@@ -291,7 +288,7 @@
     padding-inline: 8px;
     padding-block: 6px;
     color: rgb(17 17 17 / 62%);
-    font-size: 0.8125rem;
+    font-size: 1rem;
     line-height: 1.4;
   }
 
@@ -380,12 +377,6 @@
     display: grid;
     align-content: start;
     min-width: 0;
-  }
-
-  .fitroom-mega-menu__product-card:hover .fitroom-mega-menu__product-title,
-  .fitroom-mega-menu__product-card:focus-visible .fitroom-mega-menu__product-title {
-    text-decoration: underline;
-    text-underline-offset: 0.25em;
   }
 
   .fitroom-mega-menu__product-image-wrapper {

@@ -41,7 +41,7 @@
     "type_font_h6": "subheading",
     "type_size_h6": "12",
     "type_line_height_h6": "display-loose",
-    "page_width": "narrow",
+    "page_width": "normal",
     "page_transition_enabled": false,
     "transition_to_main_product": false,
     "card_hover_effect": "none",
@@ -81,9 +81,10 @@
     "color_palette": {
       "background": "#ffffff",
       "foreground": "#000000",
-      "color1": "#333333",
+      "color1": "#23232C",
       "color2": "#EEF1EA",
-      "color3": "#e7e7e7"
+      "color3": "#e7e7e7",
+      "color4": "#111111"
     }
   },
   "presets": {
@@ -120,7 +121,7 @@
       "type_font_h6": "subheading",
       "type_size_h6": "12",
       "type_line_height_h6": "display-loose",
-      "page_width": "narrow",
+      "page_width": "normal",
       "page_transition_enabled": false,
       "transition_to_main_product": false,
       "card_hover_effect": "none",
@@ -159,9 +160,10 @@
       "color_palette": {
         "background": "#ffffff",
         "foreground": "#000000",
-        "color1": "#333333",
+        "color1": "#23232C",
         "color2": "#EEF1EA",
-        "color3": "#DFDFDF"
+        "color3": "#DFDFDF",
+        "color4": "#111111"
       }
     }
   }

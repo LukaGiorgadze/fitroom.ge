@@ -25,7 +25,16 @@
     {% case section.settings.layout_type %}
       {% when 'grid' %}
         .product-grid--{{ section.id }}:is(.product-grid--grid) {
-          --product-grid-columns-desktop: repeat(auto-fill, minmax({{ product_card_size }}, 1fr));
+          --product-grid-columns-desktop: repeat(
+            auto-fill,
+            minmax(
+              max(
+                {{ product_card_size }},
+                calc((100% - {{ section.settings.columns_gap_horizontal }}px * 3) / 4)
+              ),
+              1fr
+            )
+          );
         }
 
 
@@ -62,9 +71,9 @@
         }
     {% endcase %}
 
-    /* When zoomed out, fit as many 100px-wide columns as possible */
+    /* Keep alternate grid views within the same four-column maximum. */
     .product-grid--{{ section.id }}[product-grid-view='zoom-out'] {
-      --product-grid-columns-desktop: repeat(auto-fill, minmax(6.25rem, 1fr));
+      --product-grid-columns-desktop: repeat(4, minmax(0, 1fr));
     }
 
     .product-grid--{{ section.id }}[product-grid-view='zoom-out'] .product-grid-view-zoom-out--details {
@@ -249,10 +258,7 @@
   }
 
   [product-grid-view='zoom-out'] {
-    --product-grid-columns-desktop: repeat(
-      10,
-      minmax(clamp(50px, calc(100% - 9 * var(--product-grid-gap)) / 10, 80px), 1fr)
-    );
+    --product-grid-columns-desktop: repeat(4, minmax(0, 1fr));
   }
 
   @media (prefers-reduced-motion: no-preference) {

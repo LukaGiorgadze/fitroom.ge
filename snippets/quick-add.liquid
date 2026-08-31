@@ -4,10 +4,11 @@
   @param {object} product - The product object
   @param {string} section_id - The section ID
   @param {object} [block] - The block object
+  @param {boolean} [force_choose] - Always open the quick-view modal instead of adding directly
 {%- enddoc -%}
 
 {% liquid
-  assign product_form_id = 'QuickAdd-ProductForm-' | append: product.id | append: '-' | append: block.id
+  assign product_form_id = 'QuickAdd-ProductForm-' | append: product.id | append: '-' | append: section_id | append: '-' | append: block.id
   assign add_to_cart_text = 'actions.add' | t
   assign choose_options_text = 'actions.choose' | t
   # Logic to determine which variant to use (matching swatch selection logic from product-card)
@@ -50,6 +51,12 @@
   endif
 
   if uses_selling_plans
+    assign initial_button = 'choose'
+    assign render_add = false
+    assign render_choose = true
+  endif
+
+  if force_choose
     assign initial_button = 'choose'
     assign render_add = false
     assign render_choose = true
