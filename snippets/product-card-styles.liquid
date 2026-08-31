@@ -53,16 +53,37 @@
   .product-card__sizes {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--padding-xs) var(--padding-sm);
+    justify-content: flex-end;
+    gap: 4px;
     color: rgb(var(--color-foreground-rgb) / var(--opacity-60));
-    font-size: 0.75rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     line-height: 1.2;
     text-transform: uppercase;
   }
 
   .product-card__size {
-    min-width: 1.25rem;
+    min-width: 1.5rem;
+  }
+
+  .product-card__content:has(> product-price + .product-card__sizes) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .product-card__content:has(> product-price + .product-card__sizes) > :not(product-price):not(.product-card__sizes) {
+    grid-column: 1 / -1;
+  }
+
+  .product-card__content > product-price + .product-card__sizes {
+    grid-column: 2;
+    align-self: center;
+  }
+
+  .product-card__content:has(> product-price + .product-card__sizes) > product-price {
+    grid-column: 1;
+    align-self: center;
+    min-width: 0;
   }
 
   @media screen and (max-width: 749px) {

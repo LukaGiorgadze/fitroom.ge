@@ -37,7 +37,10 @@
           </a>
 
           {% if link.links != blank %}
-            <div class="fitroom-mega-menu">
+            <div
+              class="fitroom-mega-menu"
+              style="--fitroom-mega-menu-border-color: {{ settings.color_palette.color3 }};"
+            >
               <div class="fitroom-mega-menu__inner">
                 <div class="fitroom-mega-menu__navigation">
                   <p class="fitroom-mega-menu__eyebrow">Shop {{ link.title }}</p>
@@ -189,7 +192,7 @@
     display: block;
     max-height: calc(100svh - var(--header-height));
     overflow-y: auto;
-    border-top: 1px solid var(--color-border);
+    border-top: 1px solid var(--fitroom-mega-menu-border-color);
     background: #fff;
     color: #111;
     opacity: 0;
@@ -204,6 +207,21 @@
     opacity: 1;
     pointer-events: auto;
     visibility: visible;
+  }
+
+  @media screen and (min-width: 750px) and (hover: hover) {
+    body:has(.fitroom-menu__item--has-mega:hover)::after,
+    body:has(.fitroom-menu__item--has-mega:focus-within)::after {
+      content: '';
+      position: fixed;
+      z-index: calc(var(--layer-header-menu) - 1);
+      inset: var(--header-group-height) 0 0;
+      background: rgb(0 0 0 / 20%);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+
+      pointer-events: none;
+    }
   }
 
   .fitroom-mega-menu__inner {
@@ -280,7 +298,6 @@
   .fitroom-mega-menu__primary-link:hover,
   .fitroom-mega-menu__primary-link:focus-visible,
   .fitroom-mega-menu__primary-link[data-active='true'] {
-    color: rgb(17 17 17 / 58%);
     text-decoration: underline;
     text-underline-offset: 0.28em;
   }
@@ -288,7 +305,6 @@
   .fitroom-mega-menu__secondary-link:hover,
   .fitroom-mega-menu__secondary-link:focus-visible,
   .fitroom-mega-menu__secondary-link[data-active='true'] {
-    color: #111;
     text-decoration: underline;
     text-underline-offset: 0.28em;
   }
