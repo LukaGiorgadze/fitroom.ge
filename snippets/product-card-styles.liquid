@@ -50,6 +50,21 @@
     --cursor: pointer;
   }
 
+  .product-card__sizes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--padding-xs) var(--padding-sm);
+    color: rgb(var(--color-foreground-rgb) / var(--opacity-60));
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.2;
+    text-transform: uppercase;
+  }
+
+  .product-card__size {
+    min-width: 1.25rem;
+  }
+
   @media screen and (max-width: 749px) {
     .product-card slideshow-arrows .slideshow-control {
       display: none;

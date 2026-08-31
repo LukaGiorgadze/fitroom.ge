@@ -1,0 +1,25 @@
+{%- doc -%}
+  Renders a compact list of product sizes on standard product cards.
+
+  @param {object} product - The product whose size option should be rendered.
+{%- enddoc -%}
+
+{% liquid
+  assign size_option = null
+
+  for product_option in product.options_with_values
+    assign option_name = product_option.name | downcase | strip
+    if option_name == 'size' or option_name contains 'ზომ'
+      assign size_option = product_option
+      break
+    endif
+  endfor
+%}
+
+{% if size_option != blank %}
+  <div class="product-card__sizes" aria-label="Available sizes">
+    {% for size_value in size_option.values %}
+      <span class="product-card__size">{{ size_value }}</span>
+    {% endfor %}
+  </div>
+{% endif %}

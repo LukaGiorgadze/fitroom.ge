@@ -1,5 +1,13 @@
 {% assign product = closest.product %}
 
+{% liquid
+  assign sale_percentage = 0
+  if product.compare_at_price > product.price and product.compare_at_price > 0
+    assign sale_difference = product.compare_at_price | minus: product.price
+    assign sale_percentage = sale_difference | times: 100.0 | divided_by: product.compare_at_price | round
+  endif
+%}
+
 {% capture children %}
   {% unless product == blank %}
     {%- if product.available == false or product.compare_at_price > product.price -%}
@@ -19,7 +27,7 @@
           {%- if product.available == false -%}
             {{ 'content.product_badge_sold_out' | t }}
           {%- elsif product.compare_at_price > product.price -%}
-            {{ 'content.product_badge_sale' | t }}
+            -{{ sale_percentage }}%
           {%- endif -%}
         </div>
       </div>

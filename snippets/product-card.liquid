@@ -114,6 +114,9 @@
     "
   >
     {{ children }}
+    {% unless onboarding %}
+      {% render 'product-card-sizes', product: product %}
+    {% endunless %}
   </div>
 </product-card>
 

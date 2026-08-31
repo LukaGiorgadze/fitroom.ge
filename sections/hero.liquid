@@ -30,6 +30,13 @@
     assign media_count = media_count | plus: 1
   endif
 
+  # Temporary Fitroom campaign video stored with the theme until it is moved to Shopify Files.
+  if section.settings.fitroom_editorial_style
+    assign media_1 = 'fitroom_theme_video'
+    assign media_2 = 'none'
+    assign media_count = 1
+  endif
+
   if section.settings.custom_mobile_media
     # Mobile media checks
     # For each media slot, check if the media is not blank and the media type matches the slot
@@ -113,6 +120,22 @@
 %}
 
 {% capture media_slot_1 %}
+  {%- if media_1 == 'fitroom_theme_video' -%}
+    <div class="{{ media_wrapper_desktop_class }}">
+      <video
+        class="hero__media"
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="metadata"
+        data-testid="hero-fitroom-theme-video"
+      >
+        <source src="{{ 'fitroom-hero-temp.mp4' | asset_url }}" type="video/mp4">
+      </video>
+    </div>
+  {%- endif -%}
+
   {%- if media_1 == 'image' and media_1_mobile == 'image' -%}
     {%- comment -%} Both desktop and mobile are images. Assume similar images, and this is art direction: use picture element. {%- endcomment -%}
     <picture
