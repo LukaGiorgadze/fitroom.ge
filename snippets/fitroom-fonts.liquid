@@ -1,0 +1,94 @@
+{% comment %}
+  Fitroom brand fonts.
+
+  Poppins is the storefront default. FiraGO is intentionally opt-in until
+  Georgian uppercase typography is introduced. Apply the utility class below
+  only to those future labels: `fitroom-georgian-uppercase`.
+{% endcomment %}
+
+{% style %}
+  @font-face {
+    font-family: 'Poppins';
+    src: url('{{ 'fitroom-poppins-regular.ttf' | asset_url }}') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Poppins';
+    src: url('{{ 'fitroom-poppins-italic.ttf' | asset_url }}') format('truetype');
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Poppins';
+    src: url('{{ 'fitroom-poppins-medium.ttf' | asset_url }}') format('truetype');
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Poppins';
+    src: url('{{ 'fitroom-poppins-semibold.ttf' | asset_url }}') format('truetype');
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Poppins';
+    src: url('{{ 'fitroom-poppins-bold.ttf' | asset_url }}') format('truetype');
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'FiraGO';
+    src: url('{{ 'fitroom-firago-regular.woff2' | asset_url }}') format('woff2');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'FiraGO';
+    src: url('{{ 'fitroom-firago-medium.woff2' | asset_url }}') format('woff2');
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'FiraGO';
+    src: url('{{ 'fitroom-firago-semibold.woff2' | asset_url }}') format('woff2');
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'FiraGO';
+    src: url('{{ 'fitroom-firago-bold.woff2' | asset_url }}') format('woff2');
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+  }
+
+  :root {
+    --font-body--family: 'Poppins', sans-serif;
+    --font-subheading--family: 'Poppins', sans-serif;
+    --font-heading--family: 'Poppins', sans-serif;
+    --font-accent--family: 'Poppins', sans-serif;
+    --font-fitroom-georgian-uppercase: 'FiraGO', 'Poppins', sans-serif;
+  }
+
+  .fitroom-georgian-uppercase {
+    font-family: var(--font-fitroom-georgian-uppercase);
+    font-feature-settings: "case" on;
+  }
+{% endstyle %}
