@@ -62,6 +62,9 @@
       </div>
     {% endif %}
   {% else %}
+    {% if block_settings.fitroom_mega_menu %}
+      {% render 'fitroom-mega-menu', menu: block_settings.menu, block: block %}
+    {% else %}
     {% liquid
       assign block_settings = block.settings
       assign menu_content_type = block_settings.menu_style | default: 'text'
@@ -216,6 +219,7 @@
         fetchpriority="low"
       ></script>
     </header-menu>
+    {% endif %}
 {% endcase %}
 
 {% style %}
@@ -821,6 +825,12 @@
       "id": "menu",
       "label": "t:settings.menu",
       "default": "main-menu"
+    },
+    {
+      "type": "checkbox",
+      "id": "fitroom_mega_menu",
+      "label": "Use Fitroom mega menu",
+      "default": false
     },
     {
       "type": "header",

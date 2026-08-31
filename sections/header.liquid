@@ -489,7 +489,7 @@
     .button-secondary,
     .header-actions__action {
       /* reset style from base.css */
-      transition: color var(--header-content-transition-timing), border-color var(--header-content-transition-timing);
+      transition: none;
     }
   }
 
@@ -516,8 +516,7 @@
   .header[transparent] {
     --language-button-background-color: transparent;
     --language-button-border-color: transparent;
-    --header-content-transition-timing: calc(var(--submenu-animation-speed) - var(--animation-speed-fast))
-      var(--animation-speed-fast) var(--ease-out-cubic);
+    --header-content-transition-timing: 0s;
 
     --closed-underlay-height: 0px;
 
@@ -531,6 +530,14 @@
     right: 0;
 
     z-index: var(--layer-overlay);
+
+    @media screen and (min-width: 750px) and (hover: hover) {
+      &:hover {
+        --header-logo-display: unset;
+        --header-logo-inverse-display: unset;
+        --closed-underlay-height: 100%;
+      }
+    }
 
     &[transparent='not-sticky'][data-sticky-state='active'],
     &:has(.menu-list__list-item > .menu-list__link:not([aria-haspopup]):hover) {
@@ -546,7 +553,7 @@
     }
 
     /** For transparent header, apply transparent text color to rows when menu is not hovered */
-    &:not([data-sticky-state='active']):not(:has(.menu-list__link:hover)):not(:has(header-menu[aria-expanded='true']))
+    &:not([data-sticky-state='active']):not(:hover):not(:has(.menu-list__link:hover)):not(:has(header-menu[aria-expanded='true']))
       .header__row {
       --color-foreground: var(--color-transparent-text);
       --color-foreground-rgb: var(--color-transparent-text-rgb);
@@ -558,7 +565,7 @@
 
     /* Swap the cart bubble in transparent state only when using the default
        style. Custom bubble colors apply unchanged across header states. */
-    &[data-bubble-style='default']:not([data-sticky-state='active']):not(:has(.menu-list__link:hover)):not(
+    &[data-bubble-style='default']:not([data-sticky-state='active']):not(:hover):not(:has(.menu-list__link:hover)):not(
         :has(header-menu[aria-expanded='true'])
       )
       .header__row {
@@ -578,7 +585,7 @@
       --color-background-rgb: inherit;
       --color-border: inherit;
       --color-border-rgb: inherit;
-      --header-content-transition-timing: var(--submenu-animation-speed) var(--ease-out-cubic);
+      --header-content-transition-timing: 0s;
     }
   }
 
@@ -633,7 +640,7 @@
   }
 
   .header[data-sticky-state] {
-    transition: opacity var(--animation-speed) var(--animation-easing);
+    transition: none;
     opacity: 1;
   }
 
@@ -666,7 +673,7 @@
       var(--color-background-top-row) 0 var(--top-row-height),
       var(--color-background-bottom-row) var(--top-row-height) var(--header-height)
     );
-    transition: height var(--animation-speed-slow) var(--ease-out-cubic);
+    transition: none;
   }
 
   .header__underlay-open {
@@ -677,7 +684,7 @@
       var(--color-submenu) var(--header-height) 100%
     );
     /* header-height is updated via js, the transition works automagically */
-    transition: height var(--submenu-animation-speed) var(--ease-out-cubic);
+    transition: none;
   }
 
   .header__underlay-open::after {
@@ -686,7 +693,7 @@
     inset: 0;
     box-shadow: var(--shadow-popover);
     clip-path: inset(var(--header-height) 0 -100px 0); /* stylelint-disable-line */
-    transition: height var(--submenu-animation-speed) var(--ease-out-cubic);
+    transition: none;
   }
 
   /* When top row has transparent background, swap underlay to merchant's chosen color at full opacity */
