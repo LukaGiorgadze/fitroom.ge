@@ -1,3 +1,11 @@
+# Fitroom theme — Horizon baseline
+
+This private repository is Fitroom's custom Shopify theme source. Development
+starts from a pristine Horizon 4.1.4 baseline. Project workflow and safety notes
+are documented in [FITROOM_THEME.md](FITROOM_THEME.md).
+
+The upstream Horizon documentation follows.
+
 # Horizon
 
 [Getting started](#getting-started) |
