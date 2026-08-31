@@ -186,24 +186,43 @@
     text-decoration: none;
   }
 
+  .fitroom-menu__item--has-mega > .fitroom-menu__link {
+    position: relative;
+  }
+
+  .fitroom-menu__item--has-mega > .fitroom-menu__link::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    height: calc(var(--header-padding) + 1px);
+  }
+
   .fitroom-mega-menu {
     position: absolute;
     z-index: var(--layer-header-menu);
     top: 100%;
     right: 0;
     left: 0;
-    display: none;
+    display: block;
     max-height: calc(100svh - var(--header-height));
     overflow-y: auto;
     border-top: 1px solid rgb(0 0 0 / 10%);
     background: #fff;
     color: #111;
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+    transition: opacity 80ms ease-out;
   }
 
   .fitroom-menu__item--has-mega:hover > .fitroom-mega-menu,
   .fitroom-menu__item--has-mega:focus-within > .fitroom-mega-menu,
   .fitroom-mega-menu:hover {
-    display: block;
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
   }
 
   .fitroom-mega-menu__inner {
