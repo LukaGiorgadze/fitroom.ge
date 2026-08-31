@@ -1,5 +1,5 @@
 import { Component } from '@theme/component';
-import { onDocumentLoaded, changeMetaThemeColor, setHeaderMenuStyle } from '@theme/utilities';
+import { onDocumentLoaded, changeMetaThemeColor, mediaQueryLarge, setHeaderMenuStyle } from '@theme/utilities';
 import {
   getScrollTop,
   getScrollEventTarget,
@@ -121,6 +121,20 @@ class HeaderComponent extends Component {
   };
 
   /**
+   * Restores the correct menu variant whenever the viewport crosses the
+   * mobile/desktop breakpoint. This avoids a squeezed mobile drawer state
+   * persisting after the viewport is widened again.
+   */
+  #handleMenuBreakpointChange = () => {
+    if (mediaQueryLarge.matches) {
+      this.#menuDrawerHiddenWidth = null;
+      this.querySelector('overflow-list')?.removeAttribute('minimum-reached');
+    }
+
+    setHeaderMenuStyle();
+  };
+
+  /**
    * Updates the visibility of the menu and drawer
    * @param {boolean} hideMenu - Whether to hide the menu and show the drawer
    */
@@ -225,6 +239,8 @@ class HeaderComponent extends Component {
     super.connectedCallback();
     this.#resizeObserver.observe(this);
     this.addEventListener('overflowMinimum', this.#handleOverflowMinimum);
+    mediaQueryLarge.addEventListener('change', this.#handleMenuBreakpointChange);
+    setHeaderMenuStyle();
 
     const stickyMode = this.getAttribute('sticky');
     if (stickyMode) {
@@ -244,6 +260,7 @@ class HeaderComponent extends Component {
     this.#resizeObserver.disconnect();
     this.#intersectionObserver?.disconnect();
     this.removeEventListener('overflowMinimum', this.#handleOverflowMinimum);
+    mediaQueryLarge.removeEventListener('change', this.#handleMenuBreakpointChange);
     scrollContainerMediaQuery.removeEventListener('change', this.#handleBreakpointChange);
     this.#scrollContainer?.removeEventListener('scroll', this.#handleWindowScroll);
     this.#scrollContainer = null;

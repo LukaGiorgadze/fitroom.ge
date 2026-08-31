@@ -5,28 +5,15 @@
   @param {object} block - Header menu block.
 {%- enddoc -%}
 
-{% liquid
-  assign sets_collection = collections['sets']
-  assign sets_image = sets_collection.image
-  if sets_image == blank
-    assign sets_image = sets_collection.products.first.featured_image
-  endif
-  if sets_image == blank
-    assign sets_image = all_products['set-whole-black'].featured_image
-  endif
-
-  assign jumpsuits_collection = collections['jumpsuits']
-  assign jumpsuits_image = jumpsuits_collection.image
-  if jumpsuits_image == blank
-    assign jumpsuits_image = jumpsuits_collection.products.first.featured_image
-  endif
-  if jumpsuits_image == blank
-    assign jumpsuits_image = all_products['jumpsuit-black'].featured_image
-  endif
-%}
+<script
+  src="{{ 'fitroom-mega-menu.js' | asset_url }}"
+  type="module"
+  fetchpriority="low"
+></script>
 
 <div
   class="fitroom-header-menu header-menu"
+  ref="headerMenu"
   {{ block.shopify_attributes }}
 >
   <nav
@@ -56,10 +43,13 @@
                   <p class="fitroom-mega-menu__eyebrow">Shop {{ link.title }}</p>
                   <div class="fitroom-mega-menu__groups">
                     {% for child_link in link.links %}
+                      {% assign panel_key = link.handle | append: '-' | append: child_link.handle %}
                       <div class="fitroom-mega-menu__group">
                         <a
                           href="{{ child_link.url }}"
                           class="fitroom-mega-menu__primary-link"
+                          data-fitroom-menu-trigger="{{ panel_key }}"
+                          aria-controls="FitroomMegaMenuPanel-{{ panel_key }}"
                           {% if child_link.current %}
                             aria-current="page"
                           {% endif %}
@@ -70,10 +60,13 @@
                         {% if child_link.links != blank %}
                           <ul class="fitroom-mega-menu__nested list-unstyled" role="list">
                             {% for grandchild_link in child_link.links %}
+                              {% assign nested_panel_key = panel_key | append: '-' | append: grandchild_link.handle %}
                               <li>
                                 <a
                                   href="{{ grandchild_link.url }}"
                                   class="fitroom-mega-menu__secondary-link"
+                                  data-fitroom-menu-trigger="{{ nested_panel_key }}"
+                                  aria-controls="FitroomMegaMenuPanel-{{ nested_panel_key }}"
                                   {% if grandchild_link.current %}
                                     aria-current="page"
                                   {% endif %}
@@ -89,44 +82,24 @@
                   </div>
                 </div>
 
-                <div class="fitroom-mega-menu__media">
-                  <a href="{{ sets_collection.url }}" class="fitroom-mega-menu__card">
-                    <div class="fitroom-mega-menu__image-wrapper">
-                      {% if sets_image != blank %}
-                        {{
-                          sets_image
-                          | image_url: width: 900
-                          | image_tag:
-                            widths: '360, 540, 720, 900',
-                            sizes: '(min-width: 1200px) 24vw, 34vw',
-                            loading: 'lazy',
-                            class: 'fitroom-mega-menu__image'
-                        }}
-                      {% else %}
-                        {{ 'collection-apparel-1' | placeholder_svg_tag: 'fitroom-mega-menu__image placeholder-svg' }}
-                      {% endif %}
-                    </div>
-                    <span class="fitroom-mega-menu__card-label">Workout Sets</span>
-                  </a>
+                <div class="fitroom-mega-menu__products">
+                  {% for child_link in link.links %}
+                    {% assign panel_key = link.handle | append: '-' | append: child_link.handle %}
+                    {% render 'fitroom-mega-menu-products',
+                      navigation_link: child_link,
+                      panel_key: panel_key,
+                      active: forloop.first
+                    %}
 
-                  <a href="{{ jumpsuits_collection.url }}" class="fitroom-mega-menu__card">
-                    <div class="fitroom-mega-menu__image-wrapper">
-                      {% if jumpsuits_image != blank %}
-                        {{
-                          jumpsuits_image
-                          | image_url: width: 900
-                          | image_tag:
-                            widths: '360, 540, 720, 900',
-                            sizes: '(min-width: 1200px) 24vw, 34vw',
-                            loading: 'lazy',
-                            class: 'fitroom-mega-menu__image'
-                        }}
-                      {% else %}
-                        {{ 'collection-apparel-2' | placeholder_svg_tag: 'fitroom-mega-menu__image placeholder-svg' }}
-                      {% endif %}
-                    </div>
-                    <span class="fitroom-mega-menu__card-label">Jumpsuits</span>
-                  </a>
+                    {% for grandchild_link in child_link.links %}
+                      {% assign nested_panel_key = panel_key | append: '-' | append: grandchild_link.handle %}
+                      {% render 'fitroom-mega-menu-products',
+                        navigation_link: grandchild_link,
+                        panel_key: nested_panel_key,
+                        active: false
+                      %}
+                    {% endfor %}
+                  {% endfor %}
                 </div>
               </div>
             </div>
@@ -216,7 +189,7 @@
     display: block;
     max-height: calc(100svh - var(--header-height));
     overflow-y: auto;
-    border-top: 1px solid rgb(0 0 0 / 10%);
+    border-top: 1px solid var(--color-border);
     background: #fff;
     color: #111;
     opacity: 0;
@@ -235,11 +208,11 @@
 
   .fitroom-mega-menu__inner {
     display: grid;
-    grid-template-columns: minmax(300px, 0.85fr) minmax(520px, 1.4fr);
-    gap: clamp(48px, 6vw, 112px);
+    grid-template-columns: minmax(220px, 0.28fr) minmax(0, 1fr);
+    gap: clamp(36px, 4vw, 72px);
     width: 100%;
-    min-height: 410px;
-    padding: 36px clamp(28px, 4vw, 76px) 42px;
+    min-height: 500px;
+    padding: 32px clamp(28px, 4vw, 76px) 38px;
   }
 
   .fitroom-mega-menu__navigation {
@@ -258,19 +231,19 @@
 
   .fitroom-mega-menu__groups {
     display: grid;
-    grid-template-columns: repeat(2, minmax(120px, 1fr));
-    gap: 26px 42px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
   }
 
   .fitroom-mega-menu__group {
     display: grid;
     align-content: start;
-    gap: 11px;
+    gap: 0;
   }
 
   .fitroom-mega-menu__primary-link,
   .fitroom-mega-menu__secondary-link,
-  .fitroom-mega-menu__card {
+  .fitroom-mega-menu__product-card {
     color: #111;
     text-decoration: none;
   }
@@ -278,9 +251,9 @@
   .fitroom-mega-menu__primary-link {
     display: block;
     width: fit-content;
-    margin-inline: -8px;
-    padding-inline: 8px;
-    padding-block: 3px;
+    margin-inline: -12px;
+    padding-inline: 12px;
+    padding-block: 9px;
     font-size: 0.9375rem;
     font-weight: 600;
     line-height: 1.35;
@@ -288,9 +261,9 @@
 
   .fitroom-mega-menu__nested {
     display: grid;
-    gap: 8px;
+    gap: 0;
     margin: 0;
-    padding: 0;
+    padding: 0 0 4px 12px;
   }
 
   .fitroom-mega-menu__secondary-link {
@@ -298,7 +271,7 @@
     width: fit-content;
     margin-inline: -8px;
     padding-inline: 8px;
-    padding-block: 3px;
+    padding-block: 6px;
     color: rgb(17 17 17 / 62%);
     font-size: 0.8125rem;
     line-height: 1.4;
@@ -306,40 +279,106 @@
 
   .fitroom-mega-menu__primary-link:hover,
   .fitroom-mega-menu__primary-link:focus-visible,
-  .fitroom-mega-menu__card:hover,
-  .fitroom-mega-menu__card:focus-visible {
+  .fitroom-mega-menu__primary-link[data-active='true'] {
     color: rgb(17 17 17 / 58%);
     text-decoration: underline;
     text-underline-offset: 0.28em;
   }
 
   .fitroom-mega-menu__secondary-link:hover,
-  .fitroom-mega-menu__secondary-link:focus-visible {
+  .fitroom-mega-menu__secondary-link:focus-visible,
+  .fitroom-mega-menu__secondary-link[data-active='true'] {
     color: #111;
     text-decoration: underline;
     text-underline-offset: 0.28em;
   }
 
-  .fitroom-mega-menu__media {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
-  }
-
-  .fitroom-mega-menu__card {
-    display: grid;
-    align-content: start;
-    gap: 11px;
+  .fitroom-mega-menu__products {
     min-width: 0;
   }
 
-  .fitroom-mega-menu__image-wrapper {
-    height: 300px;
+  .fitroom-mega-menu__product-panel[hidden] {
+    display: none;
+  }
+
+  .fitroom-mega-menu__panel-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 52px;
+    margin-bottom: 18px;
+  }
+
+  .fitroom-mega-menu__panel-eyebrow,
+  .fitroom-mega-menu__panel-title {
+    margin: 0;
+  }
+
+  .fitroom-mega-menu__panel-eyebrow {
+    margin-bottom: 5px;
+    color: rgb(17 17 17 / 52%);
+    font-size: 0.625rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .fitroom-mega-menu__panel-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .fitroom-mega-menu__view-all {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 12px 24px;
+    background: #111;
+    color: #fff;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .fitroom-mega-menu__view-all:hover,
+  .fitroom-mega-menu__view-all:focus-visible {
+    background: #2b2b2b;
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .fitroom-mega-menu__product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(10px, 1vw, 18px);
+  }
+
+  .fitroom-mega-menu__product-card {
+    display: grid;
+    align-content: start;
+    min-width: 0;
+  }
+
+  .fitroom-mega-menu__product-card:hover .fitroom-mega-menu__product-title,
+  .fitroom-mega-menu__product-card:focus-visible .fitroom-mega-menu__product-title {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .fitroom-mega-menu__product-image-wrapper {
+    height: clamp(230px, 21vw, 340px);
     overflow: hidden;
     background: #f2f2f2;
   }
 
-  .fitroom-mega-menu__image {
+  .fitroom-mega-menu__product-image {
     display: block;
     width: 100%;
     height: 100%;
@@ -347,21 +386,51 @@
     object-position: center top;
   }
 
-  .fitroom-mega-menu__card-label {
-    font-size: 0.8125rem;
+  .fitroom-mega-menu__product-title {
+    display: -webkit-box;
+    margin-top: 10px;
+    overflow: hidden;
+    font-size: 0.75rem;
     font-weight: 500;
-    letter-spacing: 0.01em;
+    line-height: 1.35;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .fitroom-mega-menu__product-price {
+    margin-top: 5px;
+    color: rgb(17 17 17 / 72%);
+    font-size: 0.6875rem;
+    line-height: 1.25;
+  }
+
+  .fitroom-mega-menu__product-price s {
+    margin-right: 5px;
+    color: rgb(17 17 17 / 42%);
+  }
+
+  .fitroom-mega-menu__empty-panel {
+    display: grid;
+    min-height: 340px;
+    place-items: center;
+    background: #f5f5f5;
+    color: rgb(17 17 17 / 58%);
+    font-size: 0.8125rem;
   }
 
   @media screen and (max-width: 1100px) {
     .fitroom-mega-menu__inner {
-      grid-template-columns: minmax(280px, 0.85fr) minmax(400px, 1.15fr);
-      gap: 40px;
+      grid-template-columns: minmax(210px, 0.3fr) minmax(0, 1fr);
+      gap: 28px;
       padding-inline: 28px;
     }
 
-    .fitroom-mega-menu__image-wrapper {
+    .fitroom-mega-menu__product-image-wrapper {
       height: 250px;
+    }
+
+    .fitroom-mega-menu__view-all {
+      padding-inline: 18px;
     }
   }
 {% endstylesheet %}

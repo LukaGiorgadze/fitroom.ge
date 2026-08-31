@@ -1,0 +1,70 @@
+{%- doc -%}
+  Renders one four-product panel for the Fitroom mega menu.
+
+  @param {link} navigation_link - Menu link used to resolve a collection.
+  @param {string} panel_key - Unique key shared with the navigation trigger.
+  @param {boolean} [active] - Whether this panel is initially visible.
+{%- enddoc -%}
+
+{% liquid
+  assign featured_collection = navigation_link.object
+  if featured_collection == blank or featured_collection.products == blank
+    assign collection_handle = navigation_link.url | split: '?' | first | split: '/' | last
+    assign featured_collection = collections[collection_handle]
+  endif
+
+  assign view_all_url = featured_collection.url | default: navigation_link.url
+%}
+
+<section
+  id="FitroomMegaMenuPanel-{{ panel_key }}"
+  class="fitroom-mega-menu__product-panel"
+  data-fitroom-product-panel="{{ panel_key }}"
+  aria-label="Featured products from {{ navigation_link.title | escape }}"
+  {% unless active %}
+    hidden
+  {% endunless %}
+>
+  <div class="fitroom-mega-menu__panel-header">
+    <div>
+      <p class="fitroom-mega-menu__panel-eyebrow">Featured products</p>
+      <p class="fitroom-mega-menu__panel-title">{{ navigation_link.title }}</p>
+    </div>
+    <a href="{{ view_all_url }}" class="fitroom-mega-menu__view-all">View all products</a>
+  </div>
+
+  {% if featured_collection.products != blank %}
+    <div class="fitroom-mega-menu__product-grid">
+      {% for product in featured_collection.products limit: 4 %}
+        <a href="{{ product.url }}" class="fitroom-mega-menu__product-card">
+          <div class="fitroom-mega-menu__product-image-wrapper">
+            {% if product.featured_image != blank %}
+              {{
+                product.featured_image
+                | image_url: width: 700
+                | image_tag:
+                  widths: '240, 360, 480, 700',
+                  sizes: '(min-width: 1200px) 17vw, 20vw',
+                  loading: 'lazy',
+                  class: 'fitroom-mega-menu__product-image'
+              }}
+            {% else %}
+              {{ 'product-apparel-1' | placeholder_svg_tag: 'fitroom-mega-menu__product-image placeholder-svg' }}
+            {% endif %}
+          </div>
+          <span class="fitroom-mega-menu__product-title">{{ product.title }}</span>
+          <span class="fitroom-mega-menu__product-price">
+            {% if product.compare_at_price > product.price %}
+              <s>{{ product.compare_at_price | money }}</s>
+            {% endif %}
+            {{ product.price | money }}
+          </span>
+        </a>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="fitroom-mega-menu__empty-panel">
+      Products for this category are coming soon.
+    </div>
+  {% endif %}
+</section>

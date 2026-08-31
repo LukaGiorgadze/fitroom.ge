@@ -589,6 +589,24 @@
     }
   }
 
+  @media screen and (max-width: 749px) {
+    /* Touch browsers can retain :hover after a tap. Keep the transparent
+       mobile header in its intended inverse color state regardless. */
+    .header[transparent]:not([data-sticky-state='active']) .header__row {
+      --color-foreground: var(--color-transparent-text);
+      --color-foreground-rgb: var(--color-transparent-text-rgb);
+      --color-border: var(--color-transparent-text);
+      --color-border-rgb: var(--color-transparent-text-rgb);
+      --color-primary-button-background: var(--color-transparent-text);
+      --color-primary-button-text: var(--color-transparent-text-contrast);
+    }
+
+    .header[transparent][data-bubble-style='default']:not([data-sticky-state='active']) .header__row {
+      --cart-bubble-background: var(--color-transparent-text, var(--cart-bubble-background-fallback));
+      --cart-bubble-text: var(--color-transparent-text-contrast, var(--cart-bubble-text-fallback));
+    }
+  }
+
   /* When top row has transparent background, make it inherit colors from header component */
   [data-transparent-background='top']:hover .header__row--top,
   [data-transparent-background='top']:focus-within .header__row--top,
