@@ -114,6 +114,11 @@
 </div>
 
 {% stylesheet %}
+  :root {
+    --fitroom-mega-menu-fade-duration: 80ms;
+    --fitroom-mega-menu-fade-easing: ease-out;
+  }
+
   .fitroom-header-menu,
   .fitroom-menu,
   .fitroom-menu__list,
@@ -198,7 +203,9 @@
     opacity: 0;
     pointer-events: none;
     visibility: hidden;
-    transition: opacity 80ms ease-out;
+    transition:
+      opacity var(--fitroom-mega-menu-fade-duration) var(--fitroom-mega-menu-fade-easing),
+      visibility 0s linear var(--fitroom-mega-menu-fade-duration);
   }
 
   .fitroom-menu__item--has-mega:hover > .fitroom-mega-menu,
@@ -207,17 +214,24 @@
     opacity: 1;
     pointer-events: auto;
     visibility: visible;
+    transition-delay: 0s;
   }
 
   @media screen and (min-width: 750px) and (hover: hover) {
-    body:has(.fitroom-menu__item--has-mega:hover)::after,
-    body:has(.fitroom-menu__item--has-mega:focus-within)::after {
+    body::after {
       content: '';
       position: fixed;
       z-index: calc(var(--layer-header-menu) - 1);
       inset: var(--header-group-height) 0 0;
       background: rgb(0 0 0 / 40%);
+      opacity: 0;
       pointer-events: none;
+      transition: opacity var(--fitroom-mega-menu-fade-duration) var(--fitroom-mega-menu-fade-easing);
+    }
+
+    body:has(.fitroom-menu__item--has-mega:hover)::after,
+    body:has(.fitroom-menu__item--has-mega:focus-within)::after {
+      opacity: 1;
     }
   }
 
