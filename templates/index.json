@@ -192,7 +192,7 @@
       "name": "On Sale",
       "settings": {
         "heading": "On Sale",
-        "collection": "on-sale",
+        "collection": "clearance-and-sale",
         "view_all_label": "View all"
       }
     }
