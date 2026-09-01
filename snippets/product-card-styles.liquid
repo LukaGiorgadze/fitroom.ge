@@ -42,11 +42,17 @@
   }
 
   #MainContent .product-card .product-card__content > product-price {
+    margin-block-start: 0.25rem;
     font-family: var(--font-body--family);
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     font-weight: var(--font-body--weight);
-    line-height: 1.2;
+    line-height: 1.35;
     letter-spacing: normal;
+  }
+
+  #MainContent .product-card .product-card__content > product-price.text-block > *:not(.tax-note) {
+    font-size: inherit;
+    line-height: inherit;
   }
 
   #MainContent .product-card .product-card__content > product-price .compare-at-price {
@@ -78,9 +84,9 @@
     justify-content: flex-end;
     gap: 5px;
     color: rgb(var(--color-foreground-rgb) / var(--opacity-60));
-    font-size: 0.6875rem;
+    font-size: 0.9375rem;
     font-weight: 500;
-    line-height: 1.2;
+    line-height: 1.35;
     text-transform: uppercase;
   }
 
@@ -100,6 +106,7 @@
   .product-card__content > product-price + .product-card__sizes {
     grid-column: 2;
     align-self: center;
+    margin-block-start: 0.25rem;
   }
 
   .product-card__content:has(> product-price + .product-card__sizes) > product-price {
@@ -115,11 +122,11 @@
     }
 
     #MainContent .product-card .product-card__content > product-price {
-      font-size: 0.75rem;
+      font-size: 0.8125rem;
     }
 
     #MainContent .product-card .product-card__sizes {
-      font-size: 0.625rem;
+      font-size: 0.8125rem;
     }
 
     .product-card slideshow-arrows .slideshow-control {
