@@ -1,46 +1,69 @@
+{% # theme-check-disable TranslationKeyExists %}
 {% liquid
   assign contact_form_id = 'FitroomContactForm-' | append: section.id
-  assign map_query = section.settings.map_query | default: section.settings.address
+  assign contact_heading = section.settings.heading
+  assign contact_intro = section.settings.intro
+  assign contact_address = section.settings.address
+
+  if contact_heading == blank
+    assign contact_heading = 'sections.fitroom-contact.heading' | t
+  endif
+
+  if contact_intro == blank
+    assign contact_intro = 'sections.fitroom-contact.intro' | t
+  endif
+
+  if contact_address == blank
+    assign contact_address = 'sections.fitroom-contact.address' | t
+  endif
+
+  assign map_query = section.settings.map_query | default: contact_address
   assign phone_href = section.settings.phone | remove: ' ' | remove: '-' | remove: '(' | remove: ')'
 %}
 
 <section class="fitroom-contact section section--page-width" aria-labelledby="FitroomContactTitle-{{ section.id }}">
   <header class="fitroom-contact__intro">
-    <p class="fitroom-contact__eyebrow">Customer care</p>
+    <p class="fitroom-contact__eyebrow">{{ 'sections.fitroom-contact.customer_care' | t }}</p>
     <h1 id="FitroomContactTitle-{{ section.id }}" class="fitroom-contact__title">
-      {{ section.settings.heading | escape }}
+      {{ contact_heading | escape }}
     </h1>
-    <p class="fitroom-contact__lead">{{ section.settings.intro | escape }}</p>
+    <p class="fitroom-contact__lead">{{ contact_intro | escape }}</p>
   </header>
 
   <div class="fitroom-contact__main">
-    <aside class="fitroom-contact__details" aria-label="Contact details">
+    <aside
+      class="fitroom-contact__details"
+      aria-label="{{ 'sections.fitroom-contact.contact_details' | t | escape }}"
+    >
       <div class="fitroom-contact__detail">
-        <p class="fitroom-contact__label">Email</p>
+        <p class="fitroom-contact__label">{{ 'sections.fitroom-contact.email' | t }}</p>
         <a href="mailto:{{ section.settings.email | escape }}">{{ section.settings.email | escape }}</a>
       </div>
 
       <div class="fitroom-contact__detail">
-        <p class="fitroom-contact__label">Phone</p>
+        <p class="fitroom-contact__label">{{ 'sections.fitroom-contact.phone' | t }}</p>
         <a href="tel:{{ phone_href | escape }}">{{ section.settings.phone | escape }}</a>
       </div>
 
       <div class="fitroom-contact__detail">
-        <p class="fitroom-contact__label">Visit us</p>
-        <address>{{ section.settings.address | escape }}</address>
+        <p class="fitroom-contact__label">{{ 'sections.fitroom-contact.visit_us' | t }}</p>
+        <address>{{ contact_address | escape }}</address>
         <a
           class="fitroom-contact__directions"
           href="https://www.google.com/maps/search/?api=1&query={{ map_query | url_encode }}"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Get directions <span aria-hidden="true">↗</span>
+          {{ 'sections.fitroom-contact.get_directions' | t }} <span aria-hidden="true">↗</span>
         </a>
       </div>
 
       <div class="fitroom-contact__detail fitroom-contact__social-detail">
-        <p class="fitroom-contact__label">Follow us</p>
-        <nav class="fitroom-contact__socials" aria-label="Fitroom on social media">
+        <p class="fitroom-contact__label">{{ 'sections.fitroom-contact.follow_us' | t }}</p>
+        <nav
+          class="fitroom-contact__socials"
+          aria-label="{{ 'sections.fitroom-contact.social_media_label' | t | escape }}"
+        >
           {% if section.settings.facebook_url != blank %}
             <a href="{{ section.settings.facebook_url }}" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -88,8 +111,8 @@
     </aside>
 
     <div class="fitroom-contact__form-panel">
-      <h2>Send us a message</h2>
-      <p>Complete the form and our team will get back to you as soon as possible.</p>
+      <h2>{{ 'sections.fitroom-contact.send_message_heading' | t }}</h2>
+      <p>{{ 'sections.fitroom-contact.form_intro' | t }}</p>
 
       {% comment %}
         Shopify routes this native contact form to the Sender email configured in Settings > Notifications.
@@ -98,7 +121,7 @@
         {%- if form.posted_successfully? -%}
           <div class="fitroom-contact__notice fitroom-contact__notice--success" tabindex="-1" autofocus>
             {{ 'icon-checkmark.svg' | inline_asset_content }}
-            <p>Thank you. Your message has been sent.</p>
+            <p>{{ 'sections.fitroom-contact.success' | t }}</p>
           </div>
         {%- elsif form.errors -%}
           <div class="fitroom-contact__notice fitroom-contact__notice--error" tabindex="-1" autofocus>
@@ -109,19 +132,21 @@
 
         <div class="fitroom-contact__field-row">
           <div class="fitroom-contact__field">
-            <label for="{{ contact_form_id }}-name">Name</label>
+            <label for="{{ contact_form_id }}-name">{{ 'sections.fitroom-contact.name' | t }}</label>
             <input
               id="{{ contact_form_id }}-name"
               type="text"
               name="contact[name]"
               autocomplete="name"
               value="{% if form.name %}{{ form.name }}{% elsif customer %}{{ customer.name }}{% endif %}"
-              placeholder="Your name"
+              placeholder="{{ 'sections.fitroom-contact.name_placeholder' | t | escape }}"
             >
           </div>
 
           <div class="fitroom-contact__field">
-            <label for="{{ contact_form_id }}-email">Email <span aria-hidden="true">*</span></label>
+            <label for="{{ contact_form_id }}-email">
+              {{- 'sections.fitroom-contact.email' | t }} <span aria-hidden="true">*</span>
+            </label>
             <input
               id="{{ contact_form_id }}-email"
               type="email"
@@ -130,7 +155,7 @@
               spellcheck="false"
               autocapitalize="off"
               value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}"
-              placeholder="you@example.com"
+              placeholder="{{ 'sections.fitroom-contact.email_placeholder' | t | escape }}"
               aria-required="true"
               required
               {% if form.errors contains 'email' %}
@@ -141,30 +166,37 @@
         </div>
 
         <div class="fitroom-contact__field">
-          <label for="{{ contact_form_id }}-phone">Phone <span>(optional)</span></label>
+          <label for="{{ contact_form_id }}-phone">
+            {{- 'sections.fitroom-contact.phone' | t }}
+            <span>({{ 'sections.fitroom-contact.optional' | t }})</span>
+          </label>
           <input
             id="{{ contact_form_id }}-phone"
             type="tel"
             name="contact[phone]"
             autocomplete="tel"
             value="{% if form.phone %}{{ form.phone }}{% elsif customer %}{{ customer.phone }}{% endif %}"
-            placeholder="Your phone number"
+            placeholder="{{ 'sections.fitroom-contact.phone_placeholder' | t | escape }}"
           >
         </div>
 
         <div class="fitroom-contact__field">
-          <label for="{{ contact_form_id }}-body">Message <span aria-hidden="true">*</span></label>
+          <label for="{{ contact_form_id }}-body">
+            {{- 'sections.fitroom-contact.message' | t }} <span aria-hidden="true">*</span>
+          </label>
           <textarea
             id="{{ contact_form_id }}-body"
             name="contact[body]"
             rows="7"
-            placeholder="How can we help?"
+            placeholder="{{ 'sections.fitroom-contact.message_placeholder' | t | escape }}"
             aria-required="true"
             required
           >{{- form.body -}}</textarea>
         </div>
 
-        <button class="button fitroom-contact__submit" type="submit">Send message</button>
+        <button class="button fitroom-contact__submit" type="submit">
+          {{- 'sections.fitroom-contact.send_message_button' | t -}}
+        </button>
       {%- endform -%}
     </div>
   </div>
@@ -172,16 +204,16 @@
   <div class="fitroom-contact__map-block">
     <div class="fitroom-contact__map-heading">
       <div>
-        <p class="fitroom-contact__eyebrow">Our location</p>
-        <h2>Visit Fitroom</h2>
+        <p class="fitroom-contact__eyebrow">{{ 'sections.fitroom-contact.our_location' | t }}</p>
+        <h2>{{ 'sections.fitroom-contact.visit_fitroom' | t }}</h2>
       </div>
-      <p>{{ section.settings.address | escape }}</p>
+      <p>{{ contact_address | escape }}</p>
     </div>
 
     <div class="fitroom-contact__map">
       <iframe
         src="https://www.google.com/maps?q={{ map_query | url_encode }}&output=embed"
-        title="Map showing Fitroom at {{ section.settings.address | escape }}"
+        title="{{ 'sections.fitroom-contact.map_title' | t: address: contact_address | escape }}"
         width="1200"
         height="520"
         loading="lazy"
@@ -191,6 +223,7 @@
     </div>
   </div>
 </section>
+{% # theme-check-enable TranslationKeyExists %}
 
 {% stylesheet %}
   .fitroom-contact {
@@ -546,14 +579,12 @@
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
-      "default": "Contact"
+      "label": "Heading override"
     },
     {
       "type": "textarea",
       "id": "intro",
-      "label": "Introduction",
-      "default": "Questions about an order, sizing, or a product? Our team is here to help."
+      "label": "Introduction override"
     },
     {
       "type": "text",
@@ -570,8 +601,7 @@
     {
       "type": "text",
       "id": "address",
-      "label": "Address",
-      "default": "24 Alexander Kazbegi Avenue, Tbilisi, Georgia"
+      "label": "Address override"
     },
     {
       "type": "text",
@@ -609,6 +639,62 @@
     {
       "name": "Fitroom contact"
     }
-  ]
+  ],
+  "locales": {
+    "en": {
+      "customer_care": "Customer care",
+      "heading": "Contact",
+      "intro": "Questions about an order, sizing, or a product? Our team is here to help.",
+      "contact_details": "Contact details",
+      "email": "Email",
+      "phone": "Phone",
+      "visit_us": "Visit us",
+      "address": "24 Alexander Kazbegi Avenue, Tbilisi, Georgia",
+      "get_directions": "Get directions",
+      "follow_us": "Follow us",
+      "social_media_label": "Fitroom on social media",
+      "send_message_heading": "Send us a message",
+      "form_intro": "Complete the form and our team will get back to you as soon as possible.",
+      "success": "Thank you. Your message has been sent.",
+      "name": "Name",
+      "name_placeholder": "Your name",
+      "email_placeholder": "you@example.com",
+      "optional": "optional",
+      "phone_placeholder": "Your phone number",
+      "message": "Message",
+      "message_placeholder": "How can we help?",
+      "send_message_button": "Send message",
+      "our_location": "Our location",
+      "visit_fitroom": "Visit Fitroom",
+      "map_title": "Map showing Fitroom at {{ address }}"
+    },
+    "ka": {
+      "customer_care": "მომხმარებელთა მხარდაჭერა",
+      "heading": "კონტაქტი",
+      "intro": "გაქვთ შეკვეთასთან, ზომასთან ან პროდუქტთან დაკავშირებული შეკითხვა? ჩვენი გუნდი მზად არის დაგეხმაროთ.",
+      "contact_details": "საკონტაქტო ინფორმაცია",
+      "email": "ელფოსტა",
+      "phone": "ტელეფონი",
+      "visit_us": "გვესტუმრეთ",
+      "address": "ალექსანდრე ყაზბეგის გამზირი 24, თბილისი, საქართველო",
+      "get_directions": "მარშრუტის ნახვა",
+      "follow_us": "გამოგვყევით",
+      "social_media_label": "Fitroom სოციალურ ქსელებში",
+      "send_message_heading": "მოგვწერეთ",
+      "form_intro": "შეავსეთ ფორმა და ჩვენი გუნდი უმოკლეს დროში დაგიკავშირდებათ.",
+      "success": "გმადლობთ. თქვენი შეტყობინება გაიგზავნა.",
+      "name": "სახელი",
+      "name_placeholder": "თქვენი სახელი",
+      "email_placeholder": "you@example.com",
+      "optional": "არასავალდებულო",
+      "phone_placeholder": "თქვენი ტელეფონის ნომერი",
+      "message": "შეტყობინება",
+      "message_placeholder": "როგორ შეგვიძლია დაგეხმაროთ?",
+      "send_message_button": "გაგზავნა",
+      "our_location": "ჩვენი მდებარეობა",
+      "visit_fitroom": "ეწვიეთ Fitroom-ს",
+      "map_title": "რუკაზე ნაჩვენებია Fitroom-ის მდებარეობა: {{ address }}"
+    }
+  }
 }
 {% endschema %}
