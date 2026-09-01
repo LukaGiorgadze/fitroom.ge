@@ -136,7 +136,7 @@
             "heading": "Power in every set",
             "text": "Built to move with you, from warm-up to finish.",
             "button_label": "Shop workout sets",
-            "link": "shopify://collections/sets"
+            "link": "shopify://collections/workout-sets"
           }
         },
         "promo_jumpsuits": {
@@ -146,7 +146,7 @@
             "heading": "One piece. All day.",
             "text": "Sculpted comfort with effortless confidence.",
             "button_label": "Shop jumpsuits",
-            "link": "shopify://collections/jumpsuits"
+            "link": "shopify://collections/jumpsuits-and-dresses"
           }
         }
       },
@@ -192,7 +192,7 @@
       "name": "On Sale",
       "settings": {
         "heading": "On Sale",
-        "collection": "on-sale",
+        "collection": "clearance-and-sale",
         "view_all_label": "View all"
       }
     }
