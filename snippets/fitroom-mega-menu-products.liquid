@@ -30,7 +30,6 @@
       <p class="fitroom-mega-menu__panel-eyebrow">Featured products</p>
       <p class="fitroom-mega-menu__panel-title">{{ navigation_link.title }}</p>
     </div>
-    <a href="{{ view_all_url }}" class="fitroom-mega-menu__view-all">View all products</a>
   </div>
 
   {% if featured_collection.products != blank %}
@@ -67,4 +66,6 @@
       Products for this category are coming soon.
     </div>
   {% endif %}
+
+  <a href="{{ view_all_url }}" class="fitroom-mega-menu__view-all">View all products</a>
 </section>
