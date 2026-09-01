@@ -1,0 +1,438 @@
+{% liquid
+  assign content_type = section.settings.content_type
+
+  if content_type == 'auto'
+    case page.handle
+      when 'about-fitroom'
+        assign content_type = 'about'
+      when 'faqs'
+        assign content_type = 'faq'
+      when 'size-guide-sets'
+        assign content_type = 'sets'
+      when 'size-guide-waist-hip-length'
+        assign content_type = 'waist'
+      when 'size-guide-super-push-up-leggings'
+        assign content_type = 'pushup'
+    endcase
+  endif
+%}
+
+<section
+  class="fitroom-content-page fitroom-content-page--{{ content_type }} section section--page-width"
+  aria-labelledby="FitroomContentPageTitle-{{ section.id }}"
+>
+  <header class="fitroom-content-page__header">
+    <h1 id="FitroomContentPageTitle-{{ section.id }}" class="fitroom-content-page__title">
+      {{ page.title | escape }}
+    </h1>
+  </header>
+
+  <div class="fitroom-content-page__body">
+    {% case content_type %}
+      {% when 'about' %}
+        <div class="fitroom-content-page__about-intro">
+          <p><strong>Fitroom</strong> is a sportswear and fitness accessories brand. We bring people in the fitness community together and help them feel ready to move.</p>
+          <p>We create clothing that is functional, comfortable, and stylish. Our goal is to give you support and motivation for training, everyday movement, and feeling your best.</p>
+          <p>Fitroom started during the COVID-19 pandemic, when more people began working out at home. We wanted to create clothing that feels comfortable at home and performs well during training.</p>
+          <p>Our Fitroom family includes our team, athletes, and customers. We care about every person who chooses Fitroom and want everyone to feel confident, comfortable, and supported.</p>
+        </div>
+
+        <div class="fitroom-content-page__features">
+          <article class="fitroom-content-page__feature">
+            <img
+              src="https://ik.imagekit.io/vn49p9jmnnv7g/sober/rocket_5RTHnVkFv.svg"
+              alt=""
+              width="56"
+              height="56"
+              loading="lazy"
+            >
+            <h2>Worldwide delivery</h2>
+            <p>We deliver worldwide, so you can shop Fitroom wherever you are.</p>
+          </article>
+          <article class="fitroom-content-page__feature">
+            <img
+              src="https://ik.imagekit.io/vn49p9jmnnv7g/sober/social_N6LfStkC2.svg"
+              alt=""
+              width="56"
+              height="56"
+              loading="lazy"
+            >
+            <h2>Personal support</h2>
+            <p>Our team is here to help you with any question and make your shopping experience easy.</p>
+          </article>
+          <article class="fitroom-content-page__feature">
+            <img
+              src="https://ik.imagekit.io/vn49p9jmnnv7g/sober/partnership_Mnpr3q64B.svg"
+              alt=""
+              width="56"
+              height="56"
+              loading="lazy"
+            >
+            <h2>Healthy living</h2>
+            <p>We support a healthy lifestyle through regular movement, good nutrition, and enough rest.</p>
+          </article>
+        </div>
+
+      {% when 'faq' %}
+        <div class="fitroom-content-page__faq">
+          <details open>
+            <summary>How do I make a purchase?</summary>
+            <div class="fitroom-content-page__answer">
+              <p>To purchase an item, first create an account. Then add your chosen item from the catalogue to your cart, review the order details, and complete the payment process.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Where do you deliver?</summary>
+            <div class="fitroom-content-page__answer">
+              <p>Fitroom delivers worldwide, including across the United States and Georgia. Delivery options and delivery times vary by location. See our <a href="{{ routes.root_url }}policies/shipping-policy">Shipping &amp; Payment</a> policy for details.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How can I pay?</summary>
+            <div class="fitroom-content-page__answer">
+              <p>You can pay for your order with Visa, Mastercard, or PayPal.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I return or exchange a product?</summary>
+            <div class="fitroom-content-page__answer">
+              <p>Yes. Products may be returned or exchanged. Please see our <a href="{{ routes.root_url }}policies/refund-policy">Returns &amp; Refunds</a> policy for full details.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I find my size?</summary>
+            <div class="fitroom-content-page__answer">
+              <p>A size chart is available on each product page. You can also contact our team through <a href="https://www.facebook.com/fitroom.ge" target="_blank" rel="noopener noreferrer">Facebook</a>, <a href="https://www.instagram.com/fitroom.ge/" target="_blank" rel="noopener noreferrer">Instagram</a>, or <a href="https://www.tiktok.com/@fitroom.ge" target="_blank" rel="noopener noreferrer">TikTok</a> for help choosing the right size.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What if the product does not fit or I do not like it?</summary>
+            <div class="fitroom-content-page__answer">
+              <p>You can return or exchange an item that does not fit or meet your expectations. Return shipping is the customer&rsquo;s responsibility. Please see our <a href="{{ routes.root_url }}policies/refund-policy">Returns &amp; Refunds</a> policy for details.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What are Push-up leggings?</summary>
+            <div class="fitroom-content-page__answer">
+              <p>Push-up leggings are designed to enhance and round the shape of the glutes for a more defined silhouette.</p>
+            </div>
+          </details>
+        </div>
+
+      {% when 'sets' %}
+        <div class="fitroom-content-page__table-wrap" tabindex="0" role="region" aria-label="Sets size guide table">
+          <table>
+            <caption class="visually-hidden">Recommended set size by height and weight</caption>
+            <thead>
+              <tr>
+                <th scope="col">Height / Weight</th>
+                <th scope="col">45 kg</th><th scope="col">47.5 kg</th><th scope="col">50 kg</th><th scope="col">52.5 kg</th>
+                <th scope="col">55 kg</th><th scope="col">57.5 kg</th><th scope="col">60 kg</th><th scope="col">62.5 kg</th>
+                <th scope="col">65 kg</th><th scope="col">67.5 kg</th><th scope="col">70 kg</th><th scope="col">75 kg</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">155 cm</th><td>S</td><td>S</td><td>S</td><td>S</td><td>M</td><td>M</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+              <tr><th scope="row">160 cm</th><td>S</td><td>S</td><td>S</td><td>S</td><td>M</td><td>M</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+              <tr><th scope="row">165 cm</th><td>S</td><td>S</td><td>S</td><td>S</td><td>M</td><td>M</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+              <tr><th scope="row">170 cm</th><td>S</td><td>S</td><td>S</td><td>S</td><td>M</td><td>M</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+              <tr><th scope="row">175 cm</th><td>S</td><td>S</td><td>S</td><td>M</td><td>M</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fitroom-content-page__note">This size guide is approximately 90% accurate. For help choosing your size, please contact our team.</p>
+
+      {% when 'pushup' %}
+        <div class="fitroom-content-page__table-wrap" tabindex="0" role="region" aria-label="Super Push-up leggings size guide table">
+          <table>
+            <caption class="visually-hidden">Recommended Super Push-up leggings size by height and weight</caption>
+            <thead>
+              <tr>
+                <th scope="col">Height / Weight</th>
+                <th scope="col">45 kg</th><th scope="col">47.5 kg</th><th scope="col">50 kg</th><th scope="col">52.5 kg</th>
+                <th scope="col">55 kg</th><th scope="col">57.5 kg</th><th scope="col">60 kg</th><th scope="col">62.5 kg</th>
+                <th scope="col">65 kg</th><th scope="col">67.5 kg</th><th scope="col">70 kg</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">155 cm</th><td>S</td><td>S</td><td>S</td><td>S</td><td>M</td><td>L</td><td>L</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+              <tr><th scope="row">160 cm</th><td>S</td><td>S</td><td>S</td><td>S</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+              <tr><th scope="row">165 cm</th><td>S</td><td>S</td><td>S</td><td>S</td><td>M</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+              <tr><th scope="row">170 cm</th><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td></tr>
+              <tr><th scope="row">175 cm</th><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>L</td><td>L</td><td>L</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fitroom-content-page__note">This size guide is approximately 90% accurate. For help choosing your size, please contact our team.</p>
+
+      {% when 'waist' %}
+        <div class="fitroom-content-page__table-wrap fitroom-content-page__table-wrap--compact" tabindex="0" role="region" aria-label="Waist, hips and length size guide table">
+          <table>
+            <caption class="visually-hidden">Garment measurements by size</caption>
+            <thead>
+              <tr>
+                <th scope="col">Size</th>
+                <th scope="col">Waist (cm)</th>
+                <th scope="col">Hips (cm)</th>
+                <th scope="col">Length (cm)</th>
+                <th scope="col">Thigh (cm)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">XS</th><td>58 to 92</td><td>73.5</td><td>48</td><td>48</td></tr>
+              <tr><th scope="row">S</th><td>62 to 96</td><td>77.5</td><td>48.5</td><td>50</td></tr>
+              <tr><th scope="row">M</th><td>66 to 100</td><td>81.5</td><td>49</td><td>52</td></tr>
+              <tr><th scope="row">L</th><td>72 to 106</td><td>87.5</td><td>49.8</td><td>55</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      {% else %}
+        <div class="rte">{{ page.content }}</div>
+    {% endcase %}
+  </div>
+</section>
+
+{% stylesheet %}
+  .fitroom-content-page {
+    padding-block: clamp(3.5rem, 7vw, 8rem);
+  }
+
+  .fitroom-content-page__header {
+    margin-block-end: clamp(2.5rem, 5vw, 5rem);
+  }
+
+  .fitroom-content-page__title {
+    max-width: 15ch;
+    margin: 0;
+    font-family: var(--font-heading--family);
+    font-size: clamp(3.25rem, 7vw, 7.5rem);
+    font-style: var(--font-heading--style);
+    font-weight: 800;
+    line-height: 0.88;
+    letter-spacing: -0.055em;
+    text-wrap: balance;
+  }
+
+  .fitroom-content-page--sets .fitroom-content-page__title,
+  .fitroom-content-page--pushup .fitroom-content-page__title,
+  .fitroom-content-page--waist .fitroom-content-page__title {
+    font-size: clamp(3.1rem, 6vw, 6.5rem);
+  }
+
+  .fitroom-content-page__body {
+    border-block-start: 2px solid var(--color-foreground);
+  }
+
+  .fitroom-content-page__about-intro {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem clamp(2rem, 6vw, 7rem);
+    padding-block: clamp(2rem, 4vw, 4rem);
+  }
+
+  .fitroom-content-page__about-intro p {
+    max-width: 40rem;
+    margin: 0;
+    font-size: clamp(1.15rem, 1.65vw, 1.55rem);
+    line-height: 1.55;
+  }
+
+  .fitroom-content-page__features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-block: 1px solid rgb(var(--color-foreground-rgb) / 0.22);
+  }
+
+  .fitroom-content-page__feature {
+    padding: clamp(1.75rem, 3vw, 3rem);
+  }
+
+  .fitroom-content-page__feature + .fitroom-content-page__feature {
+    border-inline-start: 1px solid rgb(var(--color-foreground-rgb) / 0.22);
+  }
+
+  .fitroom-content-page__feature img {
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-block-end: 2rem;
+  }
+
+  .fitroom-content-page__feature h2 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(1.35rem, 2vw, 1.85rem);
+  }
+
+  .fitroom-content-page__feature p {
+    max-width: 30rem;
+    margin: 0;
+    line-height: 1.55;
+  }
+
+  .fitroom-content-page__faq details {
+    margin: 0;
+    border-block-end: 2px solid var(--color-foreground);
+  }
+
+  .fitroom-content-page__faq summary {
+    display: flex;
+    min-height: 6rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: clamp(1.4rem, 2.25vw, 2rem) 0;
+    font-family: var(--font-heading--family);
+    font-size: clamp(1.3rem, 1.7vw, 1.8rem);
+    font-weight: 700;
+    line-height: 1.15;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .fitroom-content-page__faq summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .fitroom-content-page__faq summary::after {
+    content: '+';
+    display: grid;
+    flex: 0 0 2.75rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border: 1.5px solid currentcolor;
+    font-size: 1.75rem;
+    font-weight: 400;
+    line-height: 1;
+    transition: color 120ms ease, background-color 120ms ease;
+  }
+
+  .fitroom-content-page__faq details[open] summary::after {
+    content: '\2212';
+  }
+
+  .fitroom-content-page__faq summary:is(:hover, :focus-visible)::after {
+    color: var(--color-background);
+    background: var(--color-foreground);
+  }
+
+  .fitroom-content-page__answer {
+    max-width: 58rem;
+    padding: 0 0 clamp(1.75rem, 3vw, 3rem);
+    font-size: clamp(1.05rem, 1.3vw, 1.25rem);
+    line-height: 1.65;
+  }
+
+  .fitroom-content-page__answer p {
+    margin: 0;
+  }
+
+  .fitroom-content-page__answer a:is(:hover, :focus-visible) {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .fitroom-content-page__table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-block-end: 1px solid var(--color-foreground);
+    scrollbar-width: thin;
+  }
+
+  .fitroom-content-page__table-wrap:focus-visible {
+    outline: 2px solid var(--color-foreground);
+    outline-offset: 4px;
+  }
+
+  .fitroom-content-page__table-wrap table {
+    width: 100%;
+    min-width: 66rem;
+    border-collapse: collapse;
+    font-size: clamp(0.9rem, 1.1vw, 1.05rem);
+  }
+
+  .fitroom-content-page__table-wrap--compact table {
+    min-width: 44rem;
+  }
+
+  .fitroom-content-page__table-wrap :is(th, td) {
+    min-width: 4.5rem;
+    padding: clamp(1rem, 1.75vw, 1.5rem) 0.8rem;
+    border-inline-end: 1px solid rgb(var(--color-background-rgb) / 0.25);
+    text-align: center;
+  }
+
+  .fitroom-content-page__table-wrap thead th {
+    color: var(--color-background);
+    background: var(--color-foreground);
+    font-weight: 700;
+  }
+
+  .fitroom-content-page__table-wrap tbody :is(th, td) {
+    border-block-end: 1px solid rgb(var(--color-foreground-rgb) / 0.16);
+  }
+
+  .fitroom-content-page__table-wrap tbody th {
+    font-weight: 700;
+    text-align: start;
+  }
+
+  .fitroom-content-page__table-wrap tbody tr:hover {
+    background: rgb(var(--color-foreground-rgb) / 0.055);
+  }
+
+  .fitroom-content-page__note {
+    max-width: 45rem;
+    margin: 1.5rem 0 0;
+    color: rgb(var(--color-foreground-rgb) / 0.7);
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  @media screen and (max-width: 749px) {
+    .fitroom-content-page__about-intro,
+    .fitroom-content-page__features {
+      grid-template-columns: 1fr;
+    }
+
+    .fitroom-content-page__features {
+      border-block-end: 0;
+    }
+
+    .fitroom-content-page__feature + .fitroom-content-page__feature {
+      border-block-start: 1px solid rgb(var(--color-foreground-rgb) / 0.22);
+      border-inline-start: 0;
+    }
+
+    .fitroom-content-page__feature {
+      padding-inline: 0;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Fitroom content page",
+  "settings": [
+    {
+      "type": "select",
+      "id": "content_type",
+      "label": "Page content",
+      "options": [
+        { "value": "auto", "label": "Automatic from page handle" },
+        { "value": "about", "label": "About Fitroom" },
+        { "value": "faq", "label": "Frequently Asked Questions" },
+        { "value": "sets", "label": "Sets size guide" },
+        { "value": "waist", "label": "Waist, hips and length guide" },
+        { "value": "pushup", "label": "Super Push-up size guide" }
+      ],
+      "default": "auto"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fitroom content page"
+    }
+  ]
+}
+{% endschema %}

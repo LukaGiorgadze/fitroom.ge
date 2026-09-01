@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "fitroom-content-page",
+      "settings": {
+        "content_type": "waist"
+      }
+    }
+  },
+  "order": ["main"]
+}
