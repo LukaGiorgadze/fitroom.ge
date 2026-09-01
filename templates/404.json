@@ -16,11 +16,11 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<h1>Page not found</h1>",
+            "text": "<h1>Wrong turn. Keep moving.</h1>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
-            "type_preset": "h3",
+            "type_preset": "h1",
             "font": "var(--font-body--family)",
             "font_size": "",
             "line_height": "normal",
@@ -41,7 +41,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p>The link may be incorrect, or the page has been removed. </p>",
+            "text": "<p>The page you’re looking for is no longer here. Explore the latest from Fitroom instead.</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -66,7 +66,7 @@
           "type": "button",
           "name": "t:names.button",
           "settings": {
-            "label": "Continue shopping",
+            "label": "Shop all products",
             "link": "shopify://collections/all",
             "open_in_new_tab": false,
             "style_class": "button",
@@ -86,12 +86,13 @@
       "settings": {
         "content_direction": "column",
         "section_width": "page-width",
-        "section_height": "small",
+        "section_height": "medium",
         "horizontal_alignment_flex_direction_column": "center",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 20,
-        "padding-block-start": 100,
-        "padding-block-end": 100
+        "gap": 18,
+        "shortcut_menu": "main-menu",
+        "padding-block-start": 72,
+        "padding-block-end": 72
       }
     },
     "product_list_iA96Tq": {
@@ -132,7 +133,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Discover something new</p>",
+                "text": "<p>Picked for you</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
