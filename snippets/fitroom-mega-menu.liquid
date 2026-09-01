@@ -38,7 +38,7 @@
 
           {% if link.links != blank %}
             <div
-              class="fitroom-mega-menu"
+              class="fitroom-mega-menu fitroom-mega-menu--{{ link.title | handleize }}"
               style="--fitroom-mega-menu-border-color: {{ settings.color_palette.color3 }};"
             >
               <div class="fitroom-mega-menu__inner">
@@ -306,6 +306,27 @@
     line-height: 1.4;
   }
 
+  /* Keep the longer Women navigation visible without changing its typography. */
+  .fitroom-mega-menu--woman .fitroom-mega-menu__eyebrow {
+    margin-bottom: 14px;
+  }
+
+  .fitroom-mega-menu--woman .fitroom-mega-menu__groups {
+    gap: 0;
+  }
+
+  .fitroom-mega-menu--woman .fitroom-mega-menu__primary-link {
+    padding-block: 5px;
+  }
+
+  .fitroom-mega-menu--woman .fitroom-mega-menu__nested {
+    padding-block-end: 2px;
+  }
+
+  .fitroom-mega-menu--woman .fitroom-mega-menu__secondary-link {
+    padding-block: 3px;
+  }
+
   .fitroom-mega-menu__primary-link:hover,
   .fitroom-mega-menu__primary-link:focus-visible,
   .fitroom-mega-menu__primary-link[data-active='true'] {
@@ -455,7 +476,7 @@
 
   .fitroom-mega-menu__empty-panel {
     display: grid;
-    min-height: 340px;
+    min-height: 403px;
     place-items: center;
     background: #f5f5f5;
     color: rgb(17 17 17 / 58%);

@@ -677,8 +677,11 @@
 
   @media screen and (min-width: 750px) {
     .dialog-thumbnails-list {
+      --thumbnail-width: clamp(72px, 5vw, 88px);
+
       position: fixed;
       flex-direction: column;
+      gap: 10px;
       inset: 50% var(--margin-lg) auto auto;
       right: 0;
       max-height: calc(100vh - 200px);
