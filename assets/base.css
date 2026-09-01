@@ -296,6 +296,7 @@ p:empty {
 /* Policy pages */
 .shopify-policy__container {
   width: min(100%, var(--narrow-page-width));
+  max-width: var(--narrow-page-width) !important;
   margin-inline: auto;
   padding: clamp(3rem, 8vw, 8rem) var(--page-margin) clamp(4rem, 8vw, 9rem);
 }
