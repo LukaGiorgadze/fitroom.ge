@@ -35,6 +35,17 @@
   {% if featured_collection.products != blank %}
     <div class="fitroom-mega-menu__product-grid">
       {% for product in featured_collection.products limit: 4 %}
+        {% liquid
+          assign size_option = blank
+
+          for product_option in product.options_with_values
+            assign option_name = product_option.name | downcase | strip
+            if option_name == 'size' or option_name contains 'ზომ'
+              assign size_option = product_option
+              break
+            endif
+          endfor
+        %}
         <a href="{{ product.url }}" class="fitroom-mega-menu__product-card">
           <div class="fitroom-mega-menu__product-image-wrapper">
             {% if product.featured_image != blank %}
@@ -52,11 +63,20 @@
             {% endif %}
           </div>
           <span class="fitroom-mega-menu__product-title">{{ product.title }}</span>
-          <span class="fitroom-mega-menu__product-price">
-            {% if product.compare_at_price > product.price %}
-              <s>{{ product.compare_at_price | money }}</s>
+          <span class="fitroom-mega-menu__product-meta">
+            <span class="fitroom-mega-menu__product-price">
+              {% if product.compare_at_price > product.price %}
+                <s>{{ product.compare_at_price | money }}</s>
+              {% endif %}
+              {{ product.price | money }}
+            </span>
+            {% if size_option != blank %}
+              <span class="fitroom-mega-menu__product-sizes" aria-label="Available sizes">
+                {% for size_value in size_option.values %}
+                  <span class="fitroom-mega-menu__product-size">{{ size_value }}</span>
+                {% endfor %}
+              </span>
             {% endif %}
-            {{ product.price | money }}
           </span>
         </a>
       {% endfor %}

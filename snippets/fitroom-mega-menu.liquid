@@ -410,23 +410,47 @@
     display: -webkit-box;
     margin-top: 10px;
     overflow: hidden;
-    font-size: 0.75rem;
+    font-size: 0.9375rem;
     font-weight: 500;
     line-height: 1.35;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
   }
 
+  .fitroom-mega-menu__product-meta {
+    display: flex;
+    min-height: 1.5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 9px;
+  }
+
   .fitroom-mega-menu__product-price {
-    margin-top: 5px;
-    color: rgb(17 17 17 / 72%);
-    font-size: 0.6875rem;
-    line-height: 1.25;
+    color: currentColor;
+    font-size: 0.9375rem;
+    line-height: 1.35;
   }
 
   .fitroom-mega-menu__product-price s {
     margin-right: 5px;
     color: rgb(17 17 17 / 42%);
+  }
+
+  .fitroom-mega-menu__product-sizes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 5px;
+    color: rgb(17 17 17 / 60%);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.35;
+    text-transform: uppercase;
+  }
+
+  .fitroom-mega-menu__product-size {
+    min-width: 1.25rem;
   }
 
   .fitroom-mega-menu__empty-panel {
@@ -451,6 +475,14 @@
 
     .fitroom-mega-menu__view-all {
       padding-inline: 18px;
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .fitroom-mega-menu__product-title,
+    .fitroom-mega-menu__product-price,
+    .fitroom-mega-menu__product-sizes {
+      font-size: 0.8125rem;
     }
   }
 {% endstylesheet %}
