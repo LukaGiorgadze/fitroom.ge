@@ -13,17 +13,22 @@
     display: contents;
   }
 
-  /* Inputs inside the quick-add modal use the global Input Fields settings,
-     not any per-block overrides set on the product page. */
+  /* Keep quick-add controls aligned with the product page's modern treatment. */
+  .quick-add-modal {
+    --variant-picker-button-radius: var(--fitroom-control-radius);
+    --style-border-radius-buttons-primary: var(--fitroom-control-radius);
+    --style-border-radius-buttons-secondary: var(--fitroom-control-radius);
+  }
+
   .quick-add-modal .quantity-selector-wrapper {
     --color-input-background: inherit;
     --color-input-text: inherit;
     --color-input-text-rgb: inherit;
     --color-input-border: inherit;
     --style-border-width-inputs: inherit;
-    --style-border-radius-inputs: inherit;
-    --style-border-radius-buttons-primary: var(--style-border-radius-inputs);
-    --style-border-radius-buttons-secondary: var(--style-border-radius-inputs);
+    --style-border-radius-inputs: var(--fitroom-control-radius);
+    --style-border-radius-buttons-primary: var(--fitroom-control-radius);
+    --style-border-radius-buttons-secondary: var(--fitroom-control-radius);
   }
 
   .quick-add-modal .product-details .quantity-selector {
