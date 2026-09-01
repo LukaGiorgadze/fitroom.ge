@@ -289,8 +289,103 @@ p:empty {
 }
 
 .page-width-content {
-  --page-content-width: var(--normal-content-width);
+  --page-content-width: var(--narrow-page-width);
   --page-width: calc(var(--page-content-width) + (var(--page-margin) * 2));
+}
+
+/* Policy pages */
+.shopify-policy__container {
+  width: min(100%, var(--narrow-page-width));
+  margin-inline: auto;
+  padding: clamp(3rem, 8vw, 8rem) var(--page-margin) clamp(4rem, 8vw, 9rem);
+}
+
+.shopify-policy__title h1 {
+  max-width: 11ch;
+  margin: 0;
+  color: var(--color-foreground);
+  font-family: var(--font-heading--family);
+  font-size: clamp(3.5rem, 8vw, 8.5rem);
+  font-style: var(--font-heading--style);
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.06em;
+  text-wrap: balance;
+}
+
+.shopify-policy__body {
+  margin-block-start: clamp(2.5rem, 5vw, 5rem);
+  border-block-start: 2px solid var(--color-foreground);
+}
+
+.shopify-policy__body .rte {
+  max-width: none;
+  color: var(--color-foreground);
+}
+
+.shopify-policy__body .rte > h2 {
+  margin: 0;
+  padding-block: clamp(1.75rem, 3vw, 2.75rem) clamp(0.75rem, 1.5vw, 1.25rem);
+  border-block-end: 2px solid var(--color-foreground);
+  font-family: var(--font-heading--family);
+  font-size: clamp(1.9rem, 3.25vw, 3.25rem);
+  font-style: var(--font-heading--style);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.shopify-policy__body .rte > h3 {
+  margin: clamp(2.25rem, 5vw, 4.5rem) 0 1rem;
+  font-family: var(--font-heading--family);
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  font-style: var(--font-heading--style);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.shopify-policy__body .rte > h2 + h3 {
+  margin-block-start: clamp(1.75rem, 3vw, 2.75rem);
+}
+
+.shopify-policy__body .rte > p,
+.shopify-policy__body .rte > ul,
+.shopify-policy__body .rte > ol {
+  max-width: 72rem;
+  margin-block: 0 1.15rem;
+  color: rgb(var(--color-foreground-rgb) / 0.72);
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  line-height: 1.65;
+}
+
+.shopify-policy__body .rte > h3 + p {
+  margin-block-start: 0;
+}
+
+.shopify-policy__body .rte strong {
+  color: var(--color-foreground);
+}
+
+.shopify-policy__body .rte a {
+  color: var(--color-foreground);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+@media screen and (max-width: 749px) {
+  .shopify-policy__container {
+    padding-block-start: 3rem;
+  }
+
+  .shopify-policy__title h1 {
+    max-width: 9ch;
+    font-size: clamp(3.25rem, 16vw, 5.5rem);
+  }
+
+  .shopify-policy__body .rte > h2 {
+    padding-inline: 0;
+  }
 }
 
 /* Section width full vs. page
