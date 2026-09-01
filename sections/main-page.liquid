@@ -1,4 +1,19 @@
 {% liquid
+  assign page_layout_class = ''
+
+  case page.handle
+    when 'faqs'
+      assign page_layout_class = ' main-page--editorial main-page--faq'
+    when 'about-fitroom'
+      assign page_layout_class = ' main-page--editorial main-page--about'
+    when 'size-guide-sets'
+      assign page_layout_class = ' main-page--editorial main-page--size-guide'
+    when 'size-guide-super-push-up-leggings'
+      assign page_layout_class = ' main-page--editorial main-page--size-guide'
+    when 'size-guide-waist-hip-length'
+      assign page_layout_class = ' main-page--editorial main-page--size-guide main-page--size-guide-compact'
+  endcase
+
   if section.settings.background_color != blank
     render 'contrast-override', background_color: section.settings.background_color, section_id: section.id
   endif
@@ -7,7 +22,7 @@
 <div
   class="section-background{% if section.settings.background_color != blank %} color-custom-{{ section.id }}{% endif %}"
 ></div>
-<div class="section page-width-content{% if section.settings.background_color != blank %} color-custom-{{ section.id }}{% endif %}{% if page.handle == 'faqs' %} main-page--faq{% endif %}">
+<div class="section page-width-content{% if section.settings.background_color != blank %} color-custom-{{ section.id }}{% endif %}{{ page_layout_class }}">
   <div
     class="
       spacing-style
@@ -26,17 +41,22 @@
 </div>
 
 {% stylesheet %}
-  .main-page--faq .section-content-wrapper {
+  .main-page--editorial .section-content-wrapper {
     gap: clamp(2.5rem, 5vw, 5rem);
   }
 
-  .main-page--faq .text-block h1 {
+  .main-page--editorial .text-block h1 {
     max-width: 12ch;
     font-size: clamp(3.5rem, 7vw, 7.5rem);
     font-weight: 800;
     line-height: 0.88;
     letter-spacing: -0.055em;
     text-wrap: balance;
+  }
+
+  .main-page--size-guide .text-block h1 {
+    max-width: 15ch;
+    font-size: clamp(3.25rem, 6vw, 6.5rem);
   }
 
   .main-page--faq .page-content {
@@ -113,12 +133,145 @@
     text-underline-offset: 0.2em;
   }
 
+  .main-page--size-guide .page-content,
+  .main-page--about .page-content {
+    width: 100%;
+    border-block-start: 2px solid var(--color-foreground);
+  }
+
+  .main-page--size-guide .page-content rte-formatter,
+  .main-page--about .page-content rte-formatter {
+    display: block;
+  }
+
+  .main-page--size-guide .page-content rte-formatter {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+  }
+
+  .main-page--size-guide .page-content table {
+    width: 100%;
+    min-width: 66rem;
+    margin: 0;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .main-page--size-guide-compact .page-content table {
+    min-width: 44rem;
+  }
+
+  .main-page--size-guide .page-content thead {
+    color: var(--color-background);
+    background: var(--color-foreground);
+  }
+
+  .main-page--size-guide .page-content th,
+  .main-page--size-guide .page-content td {
+    height: clamp(4.25rem, 6vw, 5.5rem);
+    padding: 1rem clamp(0.8rem, 1.5vw, 1.4rem);
+    border: 0;
+    border-block-end: 1px solid rgb(var(--color-foreground-rgb) / 0.18);
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .main-page--size-guide .page-content thead th {
+    border-block-end: 0;
+    font-size: clamp(0.8rem, 1vw, 1rem);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .main-page--size-guide .page-content tbody th {
+    color: var(--color-foreground);
+    background: var(--color-background);
+    font-weight: 700;
+    text-align: start;
+  }
+
+  .main-page--size-guide .page-content tbody td {
+    color: rgb(var(--color-foreground-rgb) / 0.72);
+    font-size: clamp(1rem, 1.3vw, 1.2rem);
+    font-weight: 600;
+    transition: color 120ms ease, background-color 120ms ease;
+  }
+
+  .main-page--size-guide .page-content tbody tr:hover :is(th, td) {
+    color: var(--color-foreground);
+    background: rgb(var(--color-foreground-rgb) / 0.045);
+  }
+
+  .main-page--size-guide .page-content p {
+    max-width: 60rem;
+    margin: 0;
+    padding-block: clamp(1.5rem, 3vw, 2.5rem);
+    color: rgb(var(--color-foreground-rgb) / 0.62);
+    font-size: clamp(0.95rem, 1.1vw, 1.1rem);
+    line-height: 1.6;
+  }
+
+  .main-page--about .page-content {
+    padding-block-start: clamp(2rem, 4vw, 4rem);
+    color: rgb(var(--color-foreground-rgb) / 0.72);
+    font-size: clamp(1.05rem, 1.35vw, 1.3rem);
+    line-height: 1.65;
+  }
+
+  .main-page--about .page-content rte-formatter > :is(p, strong) {
+    max-width: 72rem;
+  }
+
+  .main-page--about .page-content rte-formatter > strong:first-child {
+    display: block;
+    margin-block-end: 1rem;
+    color: var(--color-foreground);
+    font-family: var(--font-heading--family);
+    font-size: clamp(1.8rem, 3.2vw, 3.4rem);
+    font-style: var(--font-heading--style);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+
+  .main-page--about .page-content p {
+    margin-block: 0 1.35rem;
+  }
+
+  .main-page--about .page-content .fitroom-page-icon {
+    display: block;
+    width: 3.75rem;
+    height: 3.75rem;
+    margin-block: clamp(3rem, 6vw, 6rem) 1.25rem;
+    padding: 0.75rem;
+    border: 1.5px solid var(--color-foreground);
+    object-fit: contain;
+  }
+
+  .main-page--about .page-content p .fitroom-page-icon {
+    margin-block-end: 0;
+  }
+
+  .main-page--about .page-content h3 {
+    max-width: 22ch;
+    margin: 0 0 1rem;
+    color: var(--color-foreground);
+    font-family: var(--font-heading--family);
+    font-size: clamp(1.75rem, 3vw, 3rem);
+    font-style: var(--font-heading--style);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.035em;
+  }
+
   @media screen and (max-width: 749px) {
-    .main-page--faq .section-content-wrapper {
+    .main-page--editorial .section-content-wrapper {
       gap: 2.5rem;
     }
 
-    .main-page--faq .text-block h1 {
+    .main-page--editorial .text-block h1 {
       max-width: 10ch;
       font-size: clamp(3.25rem, 16vw, 5.5rem);
     }
@@ -138,6 +291,25 @@
 
     .main-page--faq .page-content section {
       padding-inline-end: 0;
+      font-size: 1rem;
+    }
+
+    .main-page--size-guide .page-content table {
+      min-width: 62rem;
+    }
+
+    .main-page--size-guide-compact .page-content table {
+      min-width: 38rem;
+    }
+
+    .main-page--size-guide .page-content th,
+    .main-page--size-guide .page-content td {
+      height: 4rem;
+      padding-inline: 0.85rem;
+    }
+
+    .main-page--about .page-content {
+      padding-block-start: 2rem;
       font-size: 1rem;
     }
   }
