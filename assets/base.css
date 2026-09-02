@@ -1232,6 +1232,11 @@ button.shopify-payment-button__button--unbranded:hover:not([disabled]) {
 }
 
 @media screen and (max-width: 749px) {
+  /* Mobile cards link directly to the product page; reserve Quick View for desktop. */
+  #MainContent button.quick-add__button.quick-add__button--choose {
+    display: none !important;
+  }
+
   #MainContent
     .product-card
     .card-gallery
