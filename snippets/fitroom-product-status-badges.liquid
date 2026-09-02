@@ -2,6 +2,7 @@
   Renders merchandising badges from product collection membership.
 
   Products in the `best-sellers` collection receive a Best Seller badge.
+  Products in the `new-arrivals` collection receive a New Arrival badge.
   Products in the `trending-now` collection receive a Trending badge.
 
   @param {product} product - Product whose merchandising status is rendered.
@@ -15,12 +16,17 @@
 {% liquid
   assign collection_handles = product.collections | map: 'handle'
   assign is_best_seller = false
+  assign is_new_arrival = false
   assign is_trending = false
   assign show_commerce_badge = false
   assign badge_sale_percentage = sale_percentage | default: 0
 
   if collection_handles contains 'best-sellers'
     assign is_best_seller = true
+  endif
+
+  if collection_handles contains 'new-arrivals'
+    assign is_new_arrival = true
   endif
 
   if collection_handles contains 'trending-now'
@@ -40,7 +46,7 @@
 
   assign badge_position = position | default: 'top-right'
   assign show_badges = false
-  if is_best_seller or is_trending or show_commerce_badge
+  if is_best_seller or is_new_arrival or is_trending or show_commerce_badge
     assign show_badges = true
   endif
 %}
@@ -67,6 +73,11 @@
     {% if is_best_seller %}
       <span class="product-badges__badge product-badges__badge--rectangle fitroom-product-status-badges__badge fitroom-product-status-badges__badge--best-seller">
         Best Seller
+      </span>
+    {% endif %}
+    {% if is_new_arrival %}
+      <span class="product-badges__badge product-badges__badge--rectangle fitroom-product-status-badges__badge fitroom-product-status-badges__badge--new-arrival">
+        New Arrival
       </span>
     {% endif %}
     {% if is_trending %}
