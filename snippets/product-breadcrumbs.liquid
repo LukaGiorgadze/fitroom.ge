@@ -1,6 +1,13 @@
+{%- doc -%}
+  Renders the product-page breadcrumb navigation and structured data.
+
+  @param {product} product - Product shown on the page.
+  @param {collection} [current_collection] - Collection from the current product URL, when present.
+{%- enddoc -%}
+
 {%- liquid
-  assign breadcrumb_product = closest.product
-  assign breadcrumb_collection = collection
+  assign breadcrumb_product = product
+  assign breadcrumb_collection = current_collection
 
   if breadcrumb_collection == blank and breadcrumb_product != blank
     assign merchandising_collection_handles = 'all,frontpage,new-arrivals,best-sellers,trending-now,sale' | split: ','
@@ -77,8 +84,12 @@
 
 {% stylesheet %}
   .product-breadcrumbs {
+    grid-column: 1 / -1;
+    order: -1;
     width: 100%;
     min-width: 0;
+    padding-block: clamp(0.75rem, 1vw, 1rem);
+    border-bottom: 1px solid rgb(var(--color-foreground-rgb) / 0.1);
     color: rgb(var(--color-foreground-rgb) / 0.58);
     font-size: 0.75rem;
     line-height: 1.3;
@@ -122,12 +133,10 @@
     text-overflow: ellipsis;
     white-space: nowrap;
   }
-{% endstylesheet %}
 
-{% schema %}
-{
-  "name": "Product breadcrumbs",
-  "tag": null,
-  "settings": []
-}
-{% endschema %}
+  @media screen and (max-width: 749px) {
+    .product-breadcrumbs {
+      padding-inline: var(--page-margin);
+    }
+  }
+{% endstylesheet %}

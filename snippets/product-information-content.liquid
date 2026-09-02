@@ -101,6 +101,10 @@
     view-event-payload="{{ product | standard_event_data: 'view' | escape }}"
     {% # theme-check-enable UnknownFilter %}
   >
+    {% if request.page_type == 'product' %}
+      {% render 'product-breadcrumbs', product: product, current_collection: collection %}
+    {% endif %}
+
     {% assign render_order_array = render_order | split: ',' %}
     {% capture media %}
       <div
