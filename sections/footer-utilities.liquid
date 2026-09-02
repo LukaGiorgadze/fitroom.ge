@@ -92,6 +92,16 @@
       justify-self: end;
       text-align: right;
     }
+
+    /* 4 blocks: Copyright left; policies, language, and socials grouped across the right */
+    .utilities--blocks-4 {
+      grid-template-columns: 1fr auto auto auto;
+    }
+
+    .utilities--blocks-4 > *:nth-child(n + 2) {
+      justify-self: end;
+      text-align: right;
+    }
   }
 {% endstylesheet %}
 
@@ -100,7 +110,7 @@
   "name": "t:names.policies_and_links",
   "tag": "div",
   "class": "footer-utilities",
-  "max_blocks": 3,
+  "max_blocks": 4,
   "enabled_on": {
     "groups": ["footer"]
   },
@@ -184,6 +194,9 @@
     },
     {
       "type": "footer-policy-list"
+    },
+    {
+      "type": "footer-language-switcher"
     },
     {
       "type": "social-links"

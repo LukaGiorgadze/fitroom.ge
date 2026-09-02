@@ -183,8 +183,8 @@
         "image": "shopify://shop_images/bg2.png",
         "heading": "Made to move",
         "text": "Confidence in every move, from first stretch to last set.",
-        "button_label": "Shop the edit",
-        "link": "shopify://collections/new-arrivals"
+        "button_label": "Shop all",
+        "link": "shopify://collections/all"
       }
     },
     "fitroom_sale": {

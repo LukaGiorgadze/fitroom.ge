@@ -1,6 +1,6 @@
 <nav
   class="fitroom-socials social-icons__wrapper--{{ block.id }}"
-  aria-label="Fitroom on social media"
+  aria-label="{{ 'fitroom.social.navigation_label' | t | escape }}"
   {{ block.shopify_attributes }}
 >
   {% if block.settings.icon_color != blank %}
@@ -59,6 +59,11 @@
             endcase
         endcase
 
+        assign platform_label = platform | capitalize
+        if platform == 'twitter'
+          assign platform_label = 'X'
+        endif
+
         if platform == 'facebook' or platform == 'instagram' or platform == 'tiktok' or platform == 'twitter' or platform == 'linkedin'
           assign use_fitroom_icon = true
         endif
@@ -92,7 +97,7 @@
             href="{{ link_url }}"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Fitroom on {% if platform == 'twitter' %}X{% else %}{{ platform | capitalize }}{% endif %}"
+            aria-label="{{ 'fitroom.social.profile_label' | t: platform: platform_label | escape }}"
             {% unless has_profile %}
               {% if request.design_mode %}
                 onclick="return false;"
@@ -100,7 +105,7 @@
               {% endif %}
             {% endunless %}
           >
-            <span class="fitroom-socials__label">{{ platform | capitalize }}</span>
+            <span class="fitroom-socials__label">{{ platform_label }}</span>
             {% if render_icon %}
               {% if use_fitroom_icon %}
                 <svg

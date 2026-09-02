@@ -1,0 +1,173 @@
+<div
+  class="footer-language-switcher"
+  {{ block.shopify_attributes }}
+>
+  <details class="footer-language-switcher__details">
+    <summary
+      class="footer-language-switcher__trigger"
+      aria-label="{{ 'content.language' | t | escape }}"
+    >
+      <span aria-hidden="true">
+        {% render 'fitroom-language-flag', iso_code: localization.language.iso_code %}
+      </span>
+      <span>{{ localization.language.endonym_name | capitalize }}</span>
+      <span class="footer-language-switcher__caret svg-wrapper" aria-hidden="true">
+        {{- 'icon-caret.svg' | inline_asset_content -}}
+      </span>
+    </summary>
+    <ul class="footer-language-switcher__menu list-unstyled">
+      {% for language in localization.available_languages %}
+        {% liquid
+          assign localized_path = request.path
+
+          if localization.language.root_url != '/'
+            assign localized_path = localized_path | remove_first: localization.language.root_url
+          endif
+
+          if localized_path == blank
+            assign localized_path = '/'
+          endif
+
+          if language.root_url == '/'
+            assign language_url = localized_path
+          elsif localized_path == '/'
+            assign language_url = language.root_url
+          else
+            assign language_url = language.root_url | append: localized_path
+          endif
+        %}
+        <li>
+          <a
+            class="footer-language-switcher__option"
+            href="{{ language_url }}"
+            hreflang="{{ language.iso_code }}"
+            lang="{{ language.iso_code }}"
+            {% if language.iso_code == localization.language.iso_code %}
+              aria-current="true"
+            {% endif %}
+          >
+            <span aria-hidden="true">
+              {% render 'fitroom-language-flag', iso_code: language.iso_code %}
+            </span>
+            <span>{{ language.endonym_name | capitalize }}</span>
+            {% if language.iso_code == localization.language.iso_code %}
+              <span class="footer-language-switcher__check svg-wrapper" aria-hidden="true">
+                {{- 'icon-checkmark.svg' | inline_asset_content -}}
+              </span>
+            {% endif %}
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </details>
+</div>
+
+{% stylesheet %}
+  .footer-language-switcher {
+    display: flex;
+    color: var(--color-utilities, var(--color-foreground-muted));
+  }
+
+  .footer-language-switcher__details {
+    position: relative;
+  }
+
+  .footer-language-switcher__trigger {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 38px 8px 14px;
+    border: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-30));
+    border-radius: var(--style-border-radius-buttons-secondary);
+    color: inherit;
+    background: transparent;
+    font-size: 0.75rem;
+    line-height: 1.2;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .footer-language-switcher__trigger::-webkit-details-marker {
+    display: none;
+  }
+
+  .footer-language-switcher__trigger:hover,
+  .footer-language-switcher__details[open] .footer-language-switcher__trigger {
+    color: var(--color-foreground);
+    border-color: rgb(var(--color-foreground-rgb) / var(--opacity-60));
+    background: rgb(var(--color-foreground-rgb) / var(--opacity-8));
+  }
+
+  .footer-language-switcher__trigger:focus-visible {
+    outline: var(--focus-outline-width) solid currentcolor;
+    outline-offset: 2px;
+  }
+
+  .footer-language-switcher__menu {
+    position: absolute;
+    z-index: var(--layer-raised);
+    right: 0;
+    bottom: calc(100% + 8px);
+    min-width: 180px;
+    padding: 6px;
+    border: 1px solid rgb(var(--color-foreground-rgb) / var(--opacity-20));
+    border-radius: var(--style-border-radius-popover);
+    background: var(--color-background);
+    box-shadow: var(--shadow-popover);
+  }
+
+  .footer-language-switcher__option {
+    display: grid;
+    grid-template-columns: 22px 1fr 16px;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 9px 10px;
+    border-radius: calc(var(--style-border-radius-popover) - 8px);
+    color: var(--color-foreground);
+    font-size: 0.8125rem;
+    text-align: left;
+    text-decoration: none;
+  }
+
+  .footer-language-switcher__option:hover,
+  .footer-language-switcher__option:focus-visible,
+  .footer-language-switcher__option[aria-current='true'] {
+    background: rgb(var(--color-foreground-rgb) / var(--opacity-10));
+    text-decoration: none;
+  }
+
+  .footer-language-switcher__check {
+    width: 14px;
+    height: 14px;
+  }
+
+  .footer-language-switcher__caret {
+    position: absolute;
+    right: 13px;
+    width: 12px;
+    height: 12px;
+    pointer-events: none;
+    transition: transform var(--animation-speed) var(--animation-easing);
+  }
+
+  .footer-language-switcher__details[open] .footer-language-switcher__caret {
+    transform: rotate(180deg);
+  }
+
+  @media screen and (max-width: 749px) {
+    .footer-language-switcher__menu {
+      right: 50%;
+      transform: translateX(50%);
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Language switcher",
+  "tag": null,
+  "settings": []
+}
+{% endschema %}

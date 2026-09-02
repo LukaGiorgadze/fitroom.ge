@@ -1124,5 +1124,52 @@
     "storytelling": "Tarinankerronta",
     "text": "Teksti",
     "blog_post": "Blogipostaus"
+  },
+  "fitroom": {
+    "names": {
+      "contact": "Fitroom contact",
+      "content_page": "Fitroom content page",
+      "editorial_banner": "Fitroom editorial banner",
+      "product_row": "Fitroom product row",
+      "promo_banner": "Promo banner",
+      "promo_banners": "Fitroom promo banners"
+    },
+    "settings": {
+      "address_override": "Address override",
+      "button_label": "Button label",
+      "contact_email": "Contact email",
+      "facebook_url": "Facebook URL",
+      "fitroom_editorial_styling": "Fitroom editorial styling",
+      "heading_override": "Heading override",
+      "instagram_url": "Instagram URL",
+      "introduction_override": "Introduction override",
+      "linkedin_url": "LinkedIn URL",
+      "map_search_query": "Map search query",
+      "page_content": "Page content",
+      "phone": "Phone",
+      "shortcut_menu": "Shortcut menu",
+      "tiktok_url": "TikTok URL",
+      "use_fitroom_mega_menu": "Use Fitroom mega menu",
+      "view_all_label": "View all label",
+      "x_url": "X URL"
+    },
+    "options": {
+      "about_fitroom": "About Fitroom",
+      "automatic_from_page_handle": "Automatic from page handle",
+      "frequently_asked_questions": "Frequently Asked Questions",
+      "sets_size_guide": "Sets size guide",
+      "super_pushup_size_guide": "Super Push-up size guide",
+      "waist_hips_length_guide": "Waist, hips and length guide"
+    },
+    "defaults": {
+      "editorial_button": "Shop the edit",
+      "editorial_heading": "Made to move",
+      "editorial_text": "Confidence in every move, from first stretch to last set.",
+      "product_row_heading": "Featured products",
+      "product_row_view_all": "View all",
+      "promo_button": "Explore",
+      "promo_heading": "Move your way",
+      "promo_text": "Designed for movement. Made for every day."
+    }
   }
 }
