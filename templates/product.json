@@ -103,6 +103,11 @@
                 "padding-inline-end": 0
               },
               "blocks": {
+                "product_breadcrumbs": {
+                  "type": "product-breadcrumbs",
+                  "settings": {},
+                  "blocks": {}
+                },
                 "text_xpVMaM": {
                   "type": "text",
                   "name": "t:names.title",
@@ -151,6 +156,7 @@
                 }
               },
               "block_order": [
+                "product_breadcrumbs",
                 "text_xpVMaM",
                 "price_tVjtKg"
               ]
