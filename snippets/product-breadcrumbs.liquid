@@ -7,43 +7,113 @@
 
 {%- liquid
   assign breadcrumb_product = product
-  assign breadcrumb_collection = current_collection
+  assign breadcrumb_parent_title = blank
+  assign breadcrumb_parent_url = blank
+  assign breadcrumb_collection_title = blank
+  assign breadcrumb_collection_url = blank
+  assign breadcrumb_match_priority = 0
+  assign product_collection_handles = breadcrumb_product.collections | map: 'handle'
+  assign navigation_menu = linklists['main-menu']
 
-  if breadcrumb_collection == blank and breadcrumb_product != blank
-    assign merchandising_collection_handles = 'all,frontpage,new-arrivals,best-sellers,trending-now,sale' | split: ','
+  if breadcrumb_product != blank and navigation_menu != blank
+    for top_link in navigation_menu.links
+      for child_link in top_link.links
+        if child_link.type == 'collection_link'
+          assign linked_collection_handle = child_link.object.handle
+          assign candidate_priority = 0
 
-    for product_collection in breadcrumb_product.collections
-      unless merchandising_collection_handles contains product_collection.handle
-        assign breadcrumb_collection = product_collection
-        break
-      endunless
+          if product_collection_handles contains linked_collection_handle
+            if current_collection.handle == linked_collection_handle
+              assign candidate_priority = 50
+            elsif breadcrumb_product.handle contains linked_collection_handle
+              assign candidate_priority = 20
+            else
+              assign candidate_priority = 10
+            endif
+          endif
+
+          if candidate_priority > breadcrumb_match_priority
+            assign breadcrumb_match_priority = candidate_priority
+            assign breadcrumb_parent_title = blank
+            assign breadcrumb_parent_url = blank
+            assign breadcrumb_collection_title = child_link.object.title | default: child_link.title
+            assign breadcrumb_collection_url = child_link.url
+          endif
+        endif
+
+        for grandchild_link in child_link.links
+          if grandchild_link.type == 'collection_link'
+            assign linked_collection_handle = grandchild_link.object.handle
+            assign candidate_priority = 0
+
+            if product_collection_handles contains linked_collection_handle
+              if current_collection.handle == linked_collection_handle
+                assign candidate_priority = 50
+              elsif breadcrumb_product.handle contains linked_collection_handle
+                assign candidate_priority = 40
+              else
+                assign candidate_priority = 30
+              endif
+            endif
+
+            if candidate_priority > breadcrumb_match_priority
+              assign breadcrumb_match_priority = candidate_priority
+              assign breadcrumb_parent_title = child_link.title
+              assign breadcrumb_parent_url = child_link.url
+              assign breadcrumb_collection_title = grandchild_link.object.title | default: grandchild_link.title
+              assign breadcrumb_collection_url = grandchild_link.url
+            endif
+          endif
+        endfor
+      endfor
     endfor
+  endif
 
-    if breadcrumb_collection == blank
-      assign breadcrumb_collection = breadcrumb_product.collections | first
+  if breadcrumb_collection_url == blank
+    assign breadcrumb_collection = current_collection
+
+    if breadcrumb_collection == blank and breadcrumb_product != blank
+      assign merchandising_collection_handles = 'all,frontpage,new-arrivals,best-sellers,trending-now,sale' | split: ','
+
+      for product_collection in breadcrumb_product.collections
+        unless merchandising_collection_handles contains product_collection.handle
+          assign breadcrumb_collection = product_collection
+          break
+        endunless
+      endfor
+
+      if breadcrumb_collection == blank
+        assign breadcrumb_collection = breadcrumb_product.collections | first
+      endif
+    endif
+
+    if breadcrumb_collection != blank
+      assign breadcrumb_collection_title = breadcrumb_collection.title
+      assign breadcrumb_collection_url = breadcrumb_collection.url
+    else
+      assign breadcrumb_collection_title = 'fitroom.not_found.shop_all' | t
+      assign breadcrumb_collection_url = routes.all_products_collection_url
     endif
   endif
 
-  if breadcrumb_collection != blank
-    assign breadcrumb_collection_title = breadcrumb_collection.title
-    assign breadcrumb_collection_url = breadcrumb_collection.url
-  else
-    assign breadcrumb_collection_title = 'fitroom.not_found.shop_all' | t
-    assign breadcrumb_collection_url = routes.all_products_collection_url
+  assign breadcrumb_collection_position = 1
+  if breadcrumb_parent_title != blank
+    assign breadcrumb_collection_position = 2
   endif
-
-  assign breadcrumb_home_title = 'fitroom.not_found.home' | t
-  assign breadcrumb_home_url = shop.url | append: routes.root_url
+  assign breadcrumb_product_position = breadcrumb_collection_position | plus: 1
+  assign breadcrumb_parent_absolute_url = shop.url | append: breadcrumb_parent_url
   assign breadcrumb_collection_absolute_url = shop.url | append: breadcrumb_collection_url
 -%}
 
 {%- if breadcrumb_product != blank -%}
   <nav class="product-breadcrumbs" aria-label="Breadcrumb">
     <ol class="product-breadcrumbs__list" role="list">
-      <li class="product-breadcrumbs__item">
-        <a href="{{ routes.root_url }}">{{ breadcrumb_home_title }}</a>
-      </li>
-      <li class="product-breadcrumbs__separator" aria-hidden="true">/</li>
+      {% if breadcrumb_parent_title != blank %}
+        <li class="product-breadcrumbs__item">
+          <a href="{{ breadcrumb_parent_url }}">{{ breadcrumb_parent_title }}</a>
+        </li>
+        <li class="product-breadcrumbs__separator" aria-hidden="true">/</li>
+      {% endif %}
       <li class="product-breadcrumbs__item">
         <a href="{{ breadcrumb_collection_url }}">{{ breadcrumb_collection_title }}</a>
       </li>
@@ -59,21 +129,23 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
+        {% if breadcrumb_parent_title != blank %}
         {
           "@type": "ListItem",
           "position": 1,
-          "name": {{ breadcrumb_home_title | json }},
-          "item": {{ breadcrumb_home_url | json }}
+          "name": {{ breadcrumb_parent_title | json }},
+          "item": {{ breadcrumb_parent_absolute_url | json }}
         },
+        {% endif %}
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": {{ breadcrumb_collection_position }},
           "name": {{ breadcrumb_collection_title | json }},
           "item": {{ breadcrumb_collection_absolute_url | json }}
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": {{ breadcrumb_product_position }},
           "name": {{ breadcrumb_product.title | json }},
           "item": {{ canonical_url | json }}
         }
