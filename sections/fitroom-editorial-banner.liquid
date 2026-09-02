@@ -7,6 +7,7 @@
 
 <section
   class="fitroom-editorial-banner"
+  data-fitroom-editorial-banner
   aria-labelledby="FitroomEditorialBanner-{{ section.id }}"
 >
   <div class="fitroom-editorial-banner__media">
@@ -50,11 +51,32 @@
       <p class="fitroom-editorial-banner__text">{{ section.settings.text | escape }}</p>
     {% endif %}
 
-    {% if section.settings.button_label != blank and section.settings.link != blank %}
-      <a class="fitroom-editorial-banner__button" href="{{ section.settings.link }}">
-        {{ section.settings.button_label | escape }}
-      </a>
-    {% endif %}
+    <div class="fitroom-editorial-banner__actions">
+      {% if section.settings.button_label != blank and section.settings.link != blank %}
+        <a class="fitroom-editorial-banner__button" href="{{ section.settings.link }}">
+          {{ section.settings.button_label | escape }}
+        </a>
+      {% endif %}
+
+      {% if use_video %}
+        <button
+          class="fitroom-editorial-banner__sound-toggle"
+          type="button"
+          aria-label="Turn sound on"
+          aria-pressed="false"
+          data-fitroom-video-sound-toggle
+        >
+          <svg class="fitroom-editorial-banner__sound-icon fitroom-editorial-banner__sound-icon--muted" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6.5 8.5H3v7h3.5L11 19V5Z" />
+            <path d="m16 9 5 6m0-6-5 6" />
+          </svg>
+          <svg class="fitroom-editorial-banner__sound-icon fitroom-editorial-banner__sound-icon--on" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6.5 8.5H3v7h3.5L11 19V5Z" />
+            <path d="M15 9.5a4 4 0 0 1 0 5M17.5 7a7.5 7.5 0 0 1 0 10" />
+          </svg>
+        </button>
+      {% endif %}
+    </div>
   </div>
 </section>
 
@@ -119,13 +141,69 @@
     align-items: center;
     justify-content: center;
     padding: 13px 26px;
-    background: #fff;
-    color: #111;
+    background: transparent;
+    color: #fff;
     font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-decoration: none;
     text-transform: uppercase;
+  }
+
+  .fitroom-editorial-banner__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .fitroom-editorial-banner__sound-toggle {
+    display: inline-grid;
+    width: 50px;
+    height: 50px;
+    flex: 0 0 auto;
+    place-items: center;
+    padding: 0;
+    border: 1px solid rgb(255 255 255 / 48%);
+    border-radius: 0;
+    background: rgb(15 15 15 / 20%);
+    color: #fff;
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    cursor: pointer;
+    transition:
+      background 180ms ease,
+      color 180ms ease;
+  }
+
+  .fitroom-editorial-banner__sound-toggle:hover {
+    border-color: rgb(255 255 255 / 75%);
+    background: rgb(15 15 15 / 34%);
+    color: #fff;
+  }
+
+  .fitroom-editorial-banner__sound-toggle:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+  }
+
+  .fitroom-editorial-banner__sound-icon {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentcolor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+  }
+
+  .fitroom-editorial-banner__sound-icon--on,
+  .fitroom-editorial-banner__sound-toggle.is-sound-on .fitroom-editorial-banner__sound-icon--muted {
+    display: none;
+  }
+
+  .fitroom-editorial-banner__sound-toggle.is-sound-on .fitroom-editorial-banner__sound-icon--on {
+    display: block;
   }
 
   @media screen and (max-width: 749px) {
@@ -142,6 +220,28 @@
     }
   }
 {% endstylesheet %}
+
+{% javascript %}
+  if (!window.fitroomEditorialSoundToggleInitialized) {
+    window.fitroomEditorialSoundToggleInitialized = true;
+
+    document.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-fitroom-video-sound-toggle]');
+      if (!button) return;
+
+      const section = button.closest('[data-fitroom-editorial-banner]');
+      const video = section?.querySelector('video');
+      if (!video) return;
+
+      video.muted = !video.muted;
+      button.classList.toggle('is-sound-on', !video.muted);
+      button.setAttribute('aria-pressed', String(!video.muted));
+      button.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
+
+      if (!video.muted) video.play();
+    });
+  }
+{% endjavascript %}
 
 {% schema %}
 {
