@@ -254,6 +254,14 @@
     "recipient_form_fields_visible": "Polja obrazca prejemnika so zdaj vidna",
     "recipient_form_fields_hidden": "Polja obrazca prejemnika so zdaj skrita",
     "recipient_form_error": "Pri pošiljanju obrazca je prišlo do napake",
+    "discount_apply_error": "Failed to apply discount",
+    "discount_remove_error": "Failed to remove discount",
+    "discount_invalid": "Invalid discount code",
+    "discount_shipping_not_applicable": "Discount not applicable for shipping",
+    "cart_note_update_error": "Failed to update cart note",
+    "cart_update_error": "Failed to update cart",
+    "add_to_cart_error": "Add to cart failed",
+    "add_to_cart_network_error": "Network error while adding to cart",
     "product_custom_property_character_count": "Uporabljeno št. znakov: {{ used_chars }}/{{ max_chars }}",
     "terms_and_policies": "Pogoji in pravilniki",
     "pagination": {
@@ -456,7 +464,37 @@
     },
     "social": {
       "navigation_label": "Fitroom on social media",
-      "profile_label": "Fitroom on {{ platform }}"
+      "profile_label": "Fitroom on {{ platform }}",
+      "platforms": {
+        "bluesky": "Bluesky",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "linkedin": "LinkedIn",
+        "pinterest": "Pinterest",
+        "snapchat": "Snapchat",
+        "threads": "Threads",
+        "tiktok": "TikTok",
+        "tumblr": "Tumblr",
+        "vimeo": "Vimeo",
+        "x": "X",
+        "youtube": "YouTube"
+      }
+    },
+    "app_promo": {
+      "screenshots_label": "Fitroom app screenshots",
+      "meal_scanner_alt": "Fitroom meal scanner",
+      "calorie_dashboard_alt": "Fitroom calorie dashboard",
+      "meal_analysis_alt": "Fitroom meal analysis result",
+      "edit_ingredient_alt": "Editing a meal ingredient in Fitroom",
+      "progress_dashboard_alt": "Fitroom progress dashboard",
+      "nutrition_goal_alt": "Setting a nutrition goal in Fitroom",
+      "stores_label": "Fitroom app stores",
+      "app_store_label": "Download Fitroom from the App Store",
+      "google_play_label": "Get Fitroom on Google Play"
+    },
+    "editorial": {
+      "sound_on": "Turn sound on",
+      "sound_off": "Turn sound off"
     }
   }
 }

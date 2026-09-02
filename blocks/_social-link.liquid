@@ -20,6 +20,16 @@
     if url_parts.size > 1 and url_parts[1] != ''
       assign has_profile = true
     endif
+
+    case platform
+      when 'facebook', 'instagram', 'youtube', 'tiktok', 'threads', 'linkedin', 'bluesky', 'snapchat', 'pinterest', 'tumblr', 'vimeo'
+        assign platform_translation_key = 'fitroom.social.platforms.' | append: platform
+        assign platform_label = platform_translation_key | t
+      when 'twitter', 'x'
+        assign platform_label = 'fitroom.social.platforms.x' | t
+      else
+        assign platform_label = platform | capitalize
+    endcase
   endif
 %}
 
@@ -37,7 +47,7 @@
       href="{{ block_settings.link }}"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="{{ platform | capitalize }}"
+      aria-label="{{ platform_label | escape }}"
       {% unless has_profile %}
         {% if request.design_mode %}
           onclick="return false;"
@@ -45,7 +55,7 @@
         {% endif %}
       {% endunless %}
     >
-      <span class="social-icons__icon-label">{{ platform | capitalize }}</span>
+      <span class="social-icons__icon-label">{{ platform_label }}</span>
       <svg
         class="social-icons__icon icon-default"
         aria-hidden="true"

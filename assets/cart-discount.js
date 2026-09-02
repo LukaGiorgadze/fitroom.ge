@@ -137,7 +137,7 @@ class CartDiscount extends Component {
       if (error instanceof Error && error.name !== 'AbortError') {
         this.dispatchEvent(
           new CartErrorEvent({
-            error: error.message || 'Failed to apply discount',
+            error: Theme.translations.discount_apply_error,
             code: 'SERVICE_UNAVAILABLE',
           })
         );
@@ -211,7 +211,7 @@ class CartDiscount extends Component {
       if (error instanceof Error && error.name !== 'AbortError') {
         this.dispatchEvent(
           new CartErrorEvent({
-            error: error.message || 'Failed to remove discount',
+            error: Theme.translations.discount_remove_error,
             code: 'SERVICE_UNAVAILABLE',
           })
         );
@@ -232,7 +232,10 @@ class CartDiscount extends Component {
     cartDiscountError.classList.remove('hidden');
     target.classList.remove('hidden');
 
-    const errorMessage = type === 'discount_code' ? 'Invalid discount code' : 'Discount not applicable for shipping';
+    const errorMessage =
+      type === 'discount_code'
+        ? Theme.translations.discount_invalid
+        : Theme.translations.discount_shipping_not_applicable;
     this.dispatchEvent(
       new CartErrorEvent({
         error: errorMessage,

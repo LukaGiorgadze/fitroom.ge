@@ -997,6 +997,13 @@
     "goal_for_every_customer": "<p>Notre objectif est que chaque client soit entièrement satisfait de son achat. Si ce n’est pas le cas, faites-le-nous savoir et nous ferons de notre mieux pour trouver une solution avec vous.</p>",
     "home_to_shirts": "<p>Accueil → Chemises</p>",
     "intentional_design": "<h2>Conception intentionnelle</h2>",
+    "create_with_intention_extended": "<p>We create with intention. Our products solve real problems with clean design and honest materials.</p>",
+    "quality_first": "<h2>Quality first</h2>",
+    "quality_first_extended": "<p>We obsess over the details and strive to deliver the best products at the best prices, every time.</p>",
+    "customer_care": "<h2>Customer care</h2>",
+    "customer_care_extended": "<p>We're always on your side: keeping our loyal customers happy is our top priority and number one goal.</p>",
+    "find_your_perfect_fit": "<h2>Find your perfect fit</h2>",
+    "discover_best_of_both_worlds": "<p>Discover the best of both worlds</p>",
     "introducing_p": "<p><em>Présentation</em></p>",
     "latest_products": "<p>Découvrez nos derniers produits, conçus spécialement pour la saison. Achetez vos favoris avant qu’ils ne disparaissent !</p>",
     "made_local_and_global": "<p>Nos produits sont fabriqués localement et dans le monde entier. Nous sélectionnons soigneusement nos partenaires de fabrication pour garantir que nos produits sont de haute qualité et d’un juste rapport qualité-prix.</p>",
@@ -1132,7 +1139,8 @@
       "editorial_banner": "Fitroom editorial banner",
       "product_row": "Fitroom product row",
       "promo_banner": "Promo banner",
-      "promo_banners": "Fitroom promo banners"
+      "promo_banners": "Fitroom promo banners",
+      "language_switcher": "Language switcher"
     },
     "settings": {
       "address_override": "Address override",
@@ -1151,7 +1159,8 @@
       "tiktok_url": "TikTok URL",
       "use_fitroom_mega_menu": "Use Fitroom mega menu",
       "view_all_label": "View all label",
-      "x_url": "X URL"
+      "x_url": "X URL",
+      "show_app_previews": "Show Fitroom app previews"
     },
     "options": {
       "about_fitroom": "About Fitroom",

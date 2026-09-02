@@ -997,6 +997,13 @@
     "goal_for_every_customer": "<p>すべてのお客様にご購入いただいた商品に完全にご満足いただくことが私たちの目標です。万が一ご満足いただけない場合は、お知らせください。ご満足いただけるよう最善を尽くします。</p>",
     "home_to_shirts": "<p>ホーム → シャツ</p>",
     "intentional_design": "<h2>意図的なデザイン</h2>",
+    "create_with_intention_extended": "<p>We create with intention. Our products solve real problems with clean design and honest materials.</p>",
+    "quality_first": "<h2>Quality first</h2>",
+    "quality_first_extended": "<p>We obsess over the details and strive to deliver the best products at the best prices, every time.</p>",
+    "customer_care": "<h2>Customer care</h2>",
+    "customer_care_extended": "<p>We're always on your side: keeping our loyal customers happy is our top priority and number one goal.</p>",
+    "find_your_perfect_fit": "<h2>Find your perfect fit</h2>",
+    "discover_best_of_both_worlds": "<p>Discover the best of both worlds</p>",
     "latest_products": "<p>この季節にぴったりの最新商品をご紹介します。売り切れる前にお気に入りを見つけてください！</p>",
     "made_local_and_global": "<p>私たちの商品は、国内および海外で製造されています。高品質で適正な価格の商品をお届けするため、製造パートナーを慎重に選定しています。</p>",
     "made_with_care_h2": "<h2>心を込めて作られました</h2>",
@@ -1132,7 +1139,8 @@
       "editorial_banner": "Fitroom editorial banner",
       "product_row": "Fitroom product row",
       "promo_banner": "Promo banner",
-      "promo_banners": "Fitroom promo banners"
+      "promo_banners": "Fitroom promo banners",
+      "language_switcher": "Language switcher"
     },
     "settings": {
       "address_override": "Address override",
@@ -1151,7 +1159,8 @@
       "tiktok_url": "TikTok URL",
       "use_fitroom_mega_menu": "Use Fitroom mega menu",
       "view_all_label": "View all label",
-      "x_url": "X URL"
+      "x_url": "X URL",
+      "show_app_previews": "Show Fitroom app previews"
     },
     "options": {
       "about_fitroom": "About Fitroom",

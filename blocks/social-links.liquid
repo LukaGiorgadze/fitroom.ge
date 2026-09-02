@@ -59,10 +59,34 @@
             endcase
         endcase
 
-        assign platform_label = platform | capitalize
-        if platform == 'twitter'
-          assign platform_label = 'X'
-        endif
+        case platform
+          when 'facebook'
+            assign platform_label = 'fitroom.social.platforms.facebook' | t
+          when 'instagram'
+            assign platform_label = 'fitroom.social.platforms.instagram' | t
+          when 'youtube'
+            assign platform_label = 'fitroom.social.platforms.youtube' | t
+          when 'tiktok'
+            assign platform_label = 'fitroom.social.platforms.tiktok' | t
+          when 'twitter'
+            assign platform_label = 'fitroom.social.platforms.x' | t
+          when 'threads'
+            assign platform_label = 'fitroom.social.platforms.threads' | t
+          when 'linkedin'
+            assign platform_label = 'fitroom.social.platforms.linkedin' | t
+          when 'bluesky'
+            assign platform_label = 'fitroom.social.platforms.bluesky' | t
+          when 'snapchat'
+            assign platform_label = 'fitroom.social.platforms.snapchat' | t
+          when 'pinterest'
+            assign platform_label = 'fitroom.social.platforms.pinterest' | t
+          when 'tumblr'
+            assign platform_label = 'fitroom.social.platforms.tumblr' | t
+          when 'vimeo'
+            assign platform_label = 'fitroom.social.platforms.vimeo' | t
+          else
+            assign platform_label = platform | capitalize
+        endcase
 
         if platform == 'facebook' or platform == 'instagram' or platform == 'tiktok' or platform == 'twitter' or platform == 'linkedin'
           assign use_fitroom_icon = true

@@ -309,7 +309,7 @@ class QuickOrderListComponent extends Component {
 
         this.dispatchEvent(
           new CartErrorEvent({
-            error: error?.message || 'Failed to update cart',
+            error: Theme.translations.cart_update_error,
             code: 'SERVICE_UNAVAILABLE',
           })
         );
@@ -461,7 +461,7 @@ class QuickOrderListComponent extends Component {
 
         this.dispatchEvent(
           new CartErrorEvent({
-            error: error?.message || 'Failed to update cart',
+            error: Theme.translations.cart_update_error,
             code: 'SERVICE_UNAVAILABLE',
           })
         );
@@ -571,8 +571,8 @@ class QuickOrderListComponent extends Component {
   #showSuccessMessage(quantityAdded) {
     this.#clearErrorMessage();
 
-    const oneItemText = Theme?.translations?.items_added_to_cart_one || '1 item added to cart';
-    const itemsText = Theme?.translations?.items_added_to_cart_other || '{{ count }} items added to cart';
+    const oneItemText = Theme.translations.items_added_to_cart_one;
+    const itemsText = Theme.translations.items_added_to_cart_other;
 
     const message = quantityAdded === 1 ? oneItemText : itemsText.replace('{{ count }}', quantityAdded.toString());
 

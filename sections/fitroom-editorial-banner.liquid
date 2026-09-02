@@ -62,9 +62,11 @@
         <button
           class="fitroom-editorial-banner__sound-toggle"
           type="button"
-          aria-label="Turn sound on"
+          aria-label="{{ 'fitroom.editorial.sound_on' | t | escape }}"
           aria-pressed="false"
           data-fitroom-video-sound-toggle
+          data-fitroom-sound-on-label="{{ 'fitroom.editorial.sound_on' | t | escape }}"
+          data-fitroom-sound-off-label="{{ 'fitroom.editorial.sound_off' | t | escape }}"
         >
           <svg class="fitroom-editorial-banner__sound-icon fitroom-editorial-banner__sound-icon--muted" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M11 5 6.5 8.5H3v7h3.5L11 19V5Z" />
@@ -236,7 +238,7 @@
       video.muted = !video.muted;
       button.classList.toggle('is-sound-on', !video.muted);
       button.setAttribute('aria-pressed', String(!video.muted));
-      button.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
+      button.setAttribute('aria-label', video.muted ? button.dataset.fitroomSoundOnLabel : button.dataset.fitroomSoundOffLabel);
 
       if (!video.muted) video.play();
     });

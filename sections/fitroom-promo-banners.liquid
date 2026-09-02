@@ -25,6 +25,21 @@
       >
         <div class="fitroom-promos__media">
           {% if is_app_promo %}
+          {% elsif block.settings.video_asset != blank %}
+            <video
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="metadata"
+              aria-hidden="true"
+              tabindex="-1"
+              {% if block.settings.image != blank %}
+                poster="{{ block.settings.image | image_url: width: 1800 }}"
+              {% endif %}
+            >
+              <source src="{{ block.settings.video_asset | asset_url }}" type="video/mp4">
+            </video>
           {% elsif block.settings.image != blank %}
             {{
               block.settings.image
@@ -46,7 +61,7 @@
           <fitroom-app-carousel
             class="fitroom-promos__app-previews"
             role="region"
-            aria-label="Fitroom app screenshots"
+            aria-label="{{ 'fitroom.app_promo.screenshots_label' | t | escape }}"
             tabindex="0"
           >
             <img
@@ -55,7 +70,7 @@
               height="783"
               loading="lazy"
               decoding="async"
-              alt="Fitroom meal scanner"
+              alt="{{ 'fitroom.app_promo.meal_scanner_alt' | t | escape }}"
             >
             <img
               class="fitroom-promos__app-preview--active"
@@ -64,7 +79,7 @@
               height="783"
               loading="lazy"
               decoding="async"
-              alt="Fitroom calorie dashboard"
+              alt="{{ 'fitroom.app_promo.calorie_dashboard_alt' | t | escape }}"
             >
             <img
               src="{{ 'fitroom-app-meal-result.webp' | asset_url }}"
@@ -72,7 +87,7 @@
               height="783"
               loading="lazy"
               decoding="async"
-              alt="Fitroom meal analysis result"
+              alt="{{ 'fitroom.app_promo.meal_analysis_alt' | t | escape }}"
             >
             {% comment %}
               <img
@@ -89,7 +104,7 @@
               height="783"
               loading="lazy"
               decoding="async"
-              alt="Editing a meal ingredient in Fitroom"
+              alt="{{ 'fitroom.app_promo.edit_ingredient_alt' | t | escape }}"
             >
             <img
               src="{{ 'fitroom-app-progress.webp' | asset_url }}"
@@ -97,7 +112,7 @@
               height="783"
               loading="lazy"
               decoding="async"
-              alt="Fitroom progress dashboard"
+              alt="{{ 'fitroom.app_promo.progress_dashboard_alt' | t | escape }}"
             >
             <img
               src="{{ 'fitroom-app-goal.webp' | asset_url }}"
@@ -105,7 +120,7 @@
               height="783"
               loading="lazy"
               decoding="async"
-              alt="Setting a nutrition goal in Fitroom"
+              alt="{{ 'fitroom.app_promo.nutrition_goal_alt' | t | escape }}"
             >
           </fitroom-app-carousel>
         {% endif %}
@@ -119,12 +134,12 @@
           {% endif %}
           {% if is_app_promo %}
             <div class="fitroom-promos__app-actions">
-              <div class="fitroom-promos__app-stores" aria-label="Fitroom app stores">
+              <div class="fitroom-promos__app-stores" aria-label="{{ 'fitroom.app_promo.stores_label' | t | escape }}">
                 <a
                   href="https://apps.apple.com/app/fitroom-calorie-tracker/id6785002301"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Download Fitroom from the App Store"
+                  aria-label="{{ 'fitroom.app_promo.app_store_label' | t | escape }}"
                 >
                   <img
                     src="{{ 'fitroom-apple-logo.svg' | asset_url }}"
@@ -138,7 +153,7 @@
                   href="https://play.google.com/store/apps/details?id=ge.fitroom.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Get Fitroom on Google Play"
+                  aria-label="{{ 'fitroom.app_promo.google_play_label' | t | escape }}"
                 >
                   <img
                     src="{{ 'fitroom-google-play-logo.svg' | asset_url }}"
@@ -197,7 +212,7 @@
     inset: 0;
   }
 
-  .fitroom-promos__media img,
+  .fitroom-promos__media :is(img, video),
   .fitroom-promos__placeholder {
     display: block;
     width: 100%;
@@ -318,7 +333,7 @@
     position: relative;
     flex: 0 0 auto;
     display: block;
-    width: 20%;
+    width: 21%;
     height: auto;
     border: 1px solid rgb(20 22 27 / 9%);
     border-radius: clamp(10px, 1vw, 16px);
@@ -330,7 +345,7 @@
   }
 
   .fitroom-promos__app-previews img + img {
-    margin-left: -4%;
+    margin-left: -5.2%;
   }
 
   .fitroom-promos__app-previews img:nth-child(1) {
@@ -519,9 +534,14 @@
           "label": "t:settings.image"
         },
         {
+          "type": "text",
+          "id": "video_asset",
+          "label": "Theme video asset filename"
+        },
+        {
           "type": "checkbox",
           "id": "app_preview",
-          "label": "Show Fitroom app previews",
+          "label": "t:fitroom.settings.show_app_previews",
           "default": false
         },
         {

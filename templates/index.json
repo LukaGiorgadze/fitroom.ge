@@ -143,6 +143,7 @@
           "type": "promo",
           "settings": {
             "image": "shopify://shop_images/fitroom-promo-jumpsuits.jpg",
+            "video_asset": "fitroom-promo-jumpsuits.mp4",
             "heading": "One piece. All day.",
             "text": "Sculpted comfort with effortless confidence.",
             "button_label": "Shop jumpsuits",

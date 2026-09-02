@@ -997,6 +997,13 @@
     "goal_for_every_customer": "<p>모든 고객이 구매에 완전히 만족하는 것이 저희의 목표입니다. 그렇지 않은 경우 저희에게 알려주시면 문제를 해결하기 위해 최선을 다하겠습니다.</p>",
     "home_to_shirts": "<p>홈 → 셔츠</p>",
     "intentional_design": "<h2>의도적인 디자인</h2>",
+    "create_with_intention_extended": "<p>We create with intention. Our products solve real problems with clean design and honest materials.</p>",
+    "quality_first": "<h2>Quality first</h2>",
+    "quality_first_extended": "<p>We obsess over the details and strive to deliver the best products at the best prices, every time.</p>",
+    "customer_care": "<h2>Customer care</h2>",
+    "customer_care_extended": "<p>We're always on your side: keeping our loyal customers happy is our top priority and number one goal.</p>",
+    "find_your_perfect_fit": "<h2>Find your perfect fit</h2>",
+    "discover_best_of_both_worlds": "<p>Discover the best of both worlds</p>",
     "introducing_p": "<p><em>소개합니다</em></p>",
     "latest_products": "<p>이번 시즌을 위해 특별히 제작된 최신 제품을 소개합니다. 품절되기 전에 마음에 드는 제품을 쇼핑하세요!</p>",
     "made_local_and_global": "<p>저희 제품은 국내 및 해외에서 제조됩니다. 저희는 제품의 높은 품질과 합리적인 가치를 보장하기 위해 제조 파트너를 신중하게 선택합니다.</p>",
@@ -1132,7 +1139,8 @@
       "editorial_banner": "Fitroom editorial banner",
       "product_row": "Fitroom product row",
       "promo_banner": "Promo banner",
-      "promo_banners": "Fitroom promo banners"
+      "promo_banners": "Fitroom promo banners",
+      "language_switcher": "Language switcher"
     },
     "settings": {
       "address_override": "Address override",
@@ -1151,7 +1159,8 @@
       "tiktok_url": "TikTok URL",
       "use_fitroom_mega_menu": "Use Fitroom mega menu",
       "view_all_label": "View all label",
-      "x_url": "X URL"
+      "x_url": "X URL",
+      "show_app_previews": "Show Fitroom app previews"
     },
     "options": {
       "about_fitroom": "About Fitroom",

@@ -997,6 +997,13 @@
     "goal_for_every_customer": "<p>我们的目标是让每位客户都对自己的购买感到完全满意。如果情况并非如此，请告知我们，我们将尽最大努力与您合作，妥善解决问题。</p>",
     "home_to_shirts": "<p>主页 → 衬衫</p>",
     "intentional_design": "<h2>精心设计</h2>",
+    "create_with_intention_extended": "<p>We create with intention. Our products solve real problems with clean design and honest materials.</p>",
+    "quality_first": "<h2>Quality first</h2>",
+    "quality_first_extended": "<p>We obsess over the details and strive to deliver the best products at the best prices, every time.</p>",
+    "customer_care": "<h2>Customer care</h2>",
+    "customer_care_extended": "<p>We're always on your side: keeping our loyal customers happy is our top priority and number one goal.</p>",
+    "find_your_perfect_fit": "<h2>Find your perfect fit</h2>",
+    "discover_best_of_both_worlds": "<p>Discover the best of both worlds</p>",
     "latest_products": "<p>隆重推出我们的最新产品，专为本季打造。在它们售罄前选购您的心仪产品吧！</p>",
     "made_local_and_global": "<p>我们的产品在本地和全球都有生产。我们精心挑选制造合作伙伴，以确保我们的产品质优价廉。</p>",
     "made_with_care_h2": "<h2>精心制作</h2>",
@@ -1132,7 +1139,8 @@
       "editorial_banner": "Fitroom editorial banner",
       "product_row": "Fitroom product row",
       "promo_banner": "Promo banner",
-      "promo_banners": "Fitroom promo banners"
+      "promo_banners": "Fitroom promo banners",
+      "language_switcher": "Language switcher"
     },
     "settings": {
       "address_override": "Address override",
@@ -1151,7 +1159,8 @@
       "tiktok_url": "TikTok URL",
       "use_fitroom_mega_menu": "Use Fitroom mega menu",
       "view_all_label": "View all label",
-      "x_url": "X URL"
+      "x_url": "X URL",
+      "show_app_previews": "Show Fitroom app previews"
     },
     "options": {
       "about_fitroom": "About Fitroom",
