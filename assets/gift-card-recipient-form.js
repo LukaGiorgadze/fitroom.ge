@@ -143,8 +143,7 @@ class GiftCardRecipientForm extends Component {
 
       // Announce to screen readers
       if (this.refs.liveRegion) {
-        this.refs.liveRegion.textContent =
-          Theme.translations?.recipient_form_fields_visible || 'Recipient form fields are now visible';
+        this.refs.liveRegion.textContent = Theme.translations.recipient_form_fields_visible;
       }
 
       // Focus first field for accessibility
@@ -155,8 +154,7 @@ class GiftCardRecipientForm extends Component {
 
       // Announce to screen readers
       if (this.refs.liveRegion) {
-        this.refs.liveRegion.textContent =
-          Theme.translations?.recipient_form_fields_hidden || 'Recipient form fields are now hidden';
+        this.refs.liveRegion.textContent = Theme.translations.recipient_form_fields_hidden;
       }
     }
 
@@ -319,7 +317,7 @@ class GiftCardRecipientForm extends Component {
 
     if (detail?.errors && typeof detail.errors === 'object') {
       // Structured field-level errors — display per-field messages and announce
-      this.#displayErrorMessage(error || 'There was an error', detail.errors);
+      this.#displayErrorMessage(error || Theme.translations.recipient_form_error, detail.errors);
     } else if (error) {
       // Generic INVALID error without structured payload — still announce to screen readers
       this.#displayErrorMessage(error, {});
@@ -372,8 +370,7 @@ class GiftCardRecipientForm extends Component {
 
     // Announce errors to screen readers
     if (this.refs.liveRegion) {
-      this.refs.liveRegion.textContent =
-        title || Theme.translations?.recipient_form_error || 'There was an error with the form submission';
+      this.refs.liveRegion.textContent = title || Theme.translations.recipient_form_error;
     }
   }
 

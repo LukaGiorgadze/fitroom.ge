@@ -82,8 +82,6 @@
     interpolate-size: allow-keywords;
 
     &:hover {
-      scale: 1.03;
-
       /* Hover stabilizer: extends hit area to maintain hover state */
       &::before {
         content: '';
@@ -91,10 +89,6 @@
         inset: -10px;
         z-index: -1;
       }
-    }
-
-    &:active {
-      scale: 0.99;
     }
 
     .quick-add[stay-visible] & {
@@ -179,7 +173,7 @@
 
   @media (prefers-reduced-motion: no-preference) {
     button.quick-add__button {
-      transition-property: scale, translate, opacity, width;
+      transition-property: opacity, width;
       transition-duration: var(--animation-speed);
       transition-timing-function: var(--ease-out-cubic);
     }

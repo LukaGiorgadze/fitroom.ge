@@ -1,0 +1,40 @@
+{% liquid
+  assign language_code = iso_code | split: '-' | first | downcase
+  assign language_flag = '🌐'
+
+  case language_code
+    when 'en'
+      assign language_flag = '🇬🇧'
+    when 'ka'
+      assign language_flag = '🇬🇪'
+    when 'de'
+      assign language_flag = '🇩🇪'
+    when 'fr'
+      assign language_flag = '🇫🇷'
+    when 'es'
+      assign language_flag = '🇪🇸'
+    when 'it'
+      assign language_flag = '🇮🇹'
+    when 'ru'
+      assign language_flag = '🇷🇺'
+    when 'tr'
+      assign language_flag = '🇹🇷'
+    when 'pt'
+      assign language_flag = '🇵🇹'
+    when 'nl'
+      assign language_flag = '🇳🇱'
+    when 'pl'
+      assign language_flag = '🇵🇱'
+    when 'uk'
+      assign language_flag = '🇺🇦'
+    when 'ar'
+      assign language_flag = '🇸🇦'
+    when 'zh'
+      assign language_flag = '🇨🇳'
+    when 'ja'
+      assign language_flag = '🇯🇵'
+    when 'ko'
+      assign language_flag = '🇰🇷'
+  endcase
+%}
+{{- language_flag -}}

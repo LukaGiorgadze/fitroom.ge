@@ -56,7 +56,7 @@ class CartNote extends Component {
       if (error instanceof Error && error.name !== 'AbortError') {
         this.dispatchEvent(
           new CartErrorEvent({
-            error: error.message || 'Failed to update cart note',
+            error: Theme.translations.cart_note_update_error,
             code: 'SERVICE_UNAVAILABLE',
           })
         );

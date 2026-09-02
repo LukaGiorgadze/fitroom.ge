@@ -172,6 +172,13 @@
     "goal_for_every_customer": "<p>ہمارا مقصد ہر کسٹمر کا اپنی خریداری سے مکمل طور پر مطمئن ہونا ہے۔ اگر ایسا نہیں ہے، تو ہمیں بتائیں اور ہم اسے درست کرنے کے لیے آپ کے ساتھ مل کر کام کرنے کی پوری کوشش کریں گے۔</p>",
     "home_to_shirts": "<p>ہوم → شرٹس</p>",
     "intentional_design": "<h2>بامقصد ڈیزائن</h2>",
+    "create_with_intention_extended": "<p>We create with intention. Our products solve real problems with clean design and honest materials.</p>",
+    "quality_first": "<h2>Quality first</h2>",
+    "quality_first_extended": "<p>We obsess over the details and strive to deliver the best products at the best prices, every time.</p>",
+    "customer_care": "<h2>Customer care</h2>",
+    "customer_care_extended": "<p>We're always on your side: keeping our loyal customers happy is our top priority and number one goal.</p>",
+    "find_your_perfect_fit": "<h2>Find your perfect fit</h2>",
+    "discover_best_of_both_worlds": "<p>Discover the best of both worlds</p>",
     "introducing_p": "<p><em>متعارف کروا رہے ہیں</em></p>",
     "latest_products": "<p>ہماری تازہ ترین پروڈکٹ متعارف کروا رہے ہیں، جو خاص طور پر اس موسم کے لیے بنائی گئی ہیں۔ اپنی پسندیدہ اشیاء کے ختم ہونے سے پہلے خریداری کریں!</p>",
     "made_local_and_global": "<p>ہماری پروڈکٹ مقامی اور عالمی دونوں سطح پر تیار کی جاتی ہیں۔ ہم احتیاط سے اپنے مینوفیکچرنگ پارٹنرز کا انتخاب کرتے ہیں تاکہ یقینی بنایا جا سکے کہ ہماری پروڈکٹ اعلیٰ معیار کی اور مناسب قیمت والی ہیں۔</p>",
@@ -1124,5 +1131,54 @@
     "when_will_order_arrive": "مجھے اپنا آرڈر کب ملے گا؟",
     "where_are_products_made": "آپ کی پروڈکٹ کہاں تیار کی جاتی ہے؟",
     "disclosures": "انکشافات"
+  },
+  "fitroom": {
+    "names": {
+      "contact": "Fitroom contact",
+      "content_page": "Fitroom content page",
+      "editorial_banner": "Fitroom editorial banner",
+      "product_row": "Fitroom product row",
+      "promo_banner": "Promo banner",
+      "promo_banners": "Fitroom promo banners",
+      "language_switcher": "Language switcher"
+    },
+    "settings": {
+      "address_override": "Address override",
+      "button_label": "Button label",
+      "contact_email": "Contact email",
+      "facebook_url": "Facebook URL",
+      "fitroom_editorial_styling": "Fitroom editorial styling",
+      "heading_override": "Heading override",
+      "instagram_url": "Instagram URL",
+      "introduction_override": "Introduction override",
+      "linkedin_url": "LinkedIn URL",
+      "map_search_query": "Map search query",
+      "page_content": "Page content",
+      "phone": "Phone",
+      "shortcut_menu": "Shortcut menu",
+      "tiktok_url": "TikTok URL",
+      "use_fitroom_mega_menu": "Use Fitroom mega menu",
+      "view_all_label": "View all label",
+      "x_url": "X URL",
+      "show_app_previews": "Show Fitroom app previews"
+    },
+    "options": {
+      "about_fitroom": "About Fitroom",
+      "automatic_from_page_handle": "Automatic from page handle",
+      "frequently_asked_questions": "Frequently Asked Questions",
+      "sets_size_guide": "Sets size guide",
+      "super_pushup_size_guide": "Super Push-up size guide",
+      "waist_hips_length_guide": "Waist, hips and length guide"
+    },
+    "defaults": {
+      "editorial_button": "Shop the edit",
+      "editorial_heading": "Made to move",
+      "editorial_text": "Confidence in every move, from first stretch to last set.",
+      "product_row_heading": "Featured products",
+      "product_row_view_all": "View all",
+      "promo_button": "Explore",
+      "promo_heading": "Move your way",
+      "promo_text": "Designed for movement. Made for every day."
+    }
   }
 }

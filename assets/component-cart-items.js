@@ -291,7 +291,7 @@ export class CartItemsComponent extends createViewEventElement(Component) {
 
         this.dispatchEvent(
           new CartErrorEvent({
-            error: error?.message || 'Failed to update cart',
+            error: Theme.translations.cart_update_error,
             code: 'SERVICE_UNAVAILABLE',
           })
         );
@@ -327,7 +327,7 @@ export class CartItemsComponent extends createViewEventElement(Component) {
 
     this.dispatchEvent(
       new CartErrorEvent({
-        error: parsedResponseText.errors || 'Cart update failed',
+        error: parsedResponseText.errors || Theme.translations.cart_update_error,
         code: 'INVALID',
       })
     );

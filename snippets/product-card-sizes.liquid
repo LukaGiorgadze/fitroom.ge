@@ -17,7 +17,7 @@
 %}
 
 {% if size_option != blank %}
-  <div class="product-card__sizes" aria-label="Available sizes">
+  <div class="product-card__sizes" aria-label="{{ 'fitroom.product.available_sizes' | t | escape }}">
     {% for size_value in size_option.values %}
       <span class="product-card__size">{{ size_value }}</span>
     {% endfor %}

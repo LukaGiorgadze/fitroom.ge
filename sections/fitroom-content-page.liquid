@@ -1,5 +1,7 @@
 {% liquid
   assign content_type = section.settings.content_type
+  assign shipping_policy_url = routes.root_url | append: 'policies/shipping-policy'
+  assign refund_policy_url = routes.root_url | append: 'policies/refund-policy'
 
   if content_type == 'auto'
     case page.handle
@@ -31,10 +33,10 @@
     {% case content_type %}
       {% when 'about' %}
         <div class="fitroom-content-page__about-intro">
-          <p><strong>Fitroom</strong> is a sportswear and fitness accessories brand. We bring people in the fitness community together and help them feel ready to move.</p>
-          <p>We create clothing that is functional, comfortable, and stylish. Our goal is to give you support and motivation for training, everyday movement, and feeling your best.</p>
-          <p>Fitroom started during the COVID-19 pandemic, when more people began working out at home. We wanted to create clothing that feels comfortable at home and performs well during training.</p>
-          <p>Our Fitroom family includes our team, athletes, and customers. We care about every person who chooses Fitroom and want everyone to feel confident, comfortable, and supported.</p>
+          <p>{{ 'fitroom.content_page.about.intro_1_html' | t }}</p>
+          <p>{{ 'fitroom.content_page.about.intro_2' | t }}</p>
+          <p>{{ 'fitroom.content_page.about.intro_3' | t }}</p>
+          <p>{{ 'fitroom.content_page.about.intro_4' | t }}</p>
         </div>
 
         <div class="fitroom-content-page__features">
@@ -46,8 +48,8 @@
               height="56"
               loading="lazy"
             >
-            <h2>Worldwide delivery</h2>
-            <p>We deliver worldwide, so you can shop Fitroom wherever you are.</p>
+            <h2>{{ 'fitroom.content_page.about.worldwide_delivery_heading' | t }}</h2>
+            <p>{{ 'fitroom.content_page.about.worldwide_delivery_text' | t }}</p>
           </article>
           <article class="fitroom-content-page__feature">
             <img
@@ -57,8 +59,8 @@
               height="56"
               loading="lazy"
             >
-            <h2>Personal support</h2>
-            <p>Our team is here to help you with any question and make your shopping experience easy.</p>
+            <h2>{{ 'fitroom.content_page.about.personal_support_heading' | t }}</h2>
+            <p>{{ 'fitroom.content_page.about.personal_support_text' | t }}</p>
           </article>
           <article class="fitroom-content-page__feature">
             <img
@@ -68,64 +70,76 @@
               height="56"
               loading="lazy"
             >
-            <h2>Healthy living</h2>
-            <p>We support a healthy lifestyle through regular movement, good nutrition, and enough rest.</p>
+            <h2>{{ 'fitroom.content_page.about.healthy_living_heading' | t }}</h2>
+            <p>{{ 'fitroom.content_page.about.healthy_living_text' | t }}</p>
           </article>
         </div>
 
       {% when 'faq' %}
         <div class="fitroom-content-page__faq">
           <details open>
-            <summary>How do I make a purchase?</summary>
+            <summary>{{ 'fitroom.content_page.faq.purchase_question' | t }}</summary>
             <div class="fitroom-content-page__answer">
-              <p>To purchase an item, first create an account. Then add your chosen item from the catalogue to your cart, review the order details, and complete the payment process.</p>
+              <p>{{ 'fitroom.content_page.faq.purchase_answer' | t }}</p>
             </div>
           </details>
           <details>
-            <summary>Where do you deliver?</summary>
+            <summary>{{ 'fitroom.content_page.faq.delivery_question' | t }}</summary>
             <div class="fitroom-content-page__answer">
-              <p>Fitroom delivers worldwide, including across the United States and Georgia. Delivery options and delivery times vary by location. See our <a href="{{ routes.root_url }}policies/shipping-policy">Shipping &amp; Payment</a> policy for details.</p>
+              <p>{{ 'fitroom.content_page.faq.delivery_answer_html' | t: shipping_url: shipping_policy_url }}</p>
             </div>
           </details>
           <details>
-            <summary>How can I pay?</summary>
+            <summary>{{ 'fitroom.content_page.faq.payment_question' | t }}</summary>
             <div class="fitroom-content-page__answer">
-              <p>You can pay for your order with Visa, Mastercard, or PayPal.</p>
+              <p>{{ 'fitroom.content_page.faq.payment_answer' | t }}</p>
             </div>
           </details>
           <details>
-            <summary>Can I return or exchange a product?</summary>
+            <summary>{{ 'fitroom.content_page.faq.returns_question' | t }}</summary>
             <div class="fitroom-content-page__answer">
-              <p>Yes. Products may be returned or exchanged. Please see our <a href="{{ routes.root_url }}policies/refund-policy">Returns &amp; Refunds</a> policy for full details.</p>
+              <p>{{ 'fitroom.content_page.faq.returns_answer_html' | t: refund_url: refund_policy_url }}</p>
             </div>
           </details>
           <details>
-            <summary>How do I find my size?</summary>
+            <summary>{{ 'fitroom.content_page.faq.size_question' | t }}</summary>
             <div class="fitroom-content-page__answer">
-              <p>A size chart is available on each product page. You can also contact our team through <a href="https://www.facebook.com/fitroom.ge" target="_blank" rel="noopener noreferrer">Facebook</a>, <a href="https://www.instagram.com/fitroom.ge/" target="_blank" rel="noopener noreferrer">Instagram</a>, or <a href="https://www.tiktok.com/@fitroom.ge" target="_blank" rel="noopener noreferrer">TikTok</a> for help choosing the right size.</p>
+              <p>
+                {{- 'fitroom.content_page.faq.size_answer_html'
+                  | t:
+                    facebook_url: 'https://www.facebook.com/fitroom.ge',
+                    instagram_url: 'https://www.instagram.com/fitroom.ge/',
+                    tiktok_url: 'https://www.tiktok.com/@fitroom.ge'
+                -}}
+              </p>
             </div>
           </details>
           <details>
-            <summary>What if the product does not fit or I do not like it?</summary>
+            <summary>{{ 'fitroom.content_page.faq.fit_question' | t }}</summary>
             <div class="fitroom-content-page__answer">
-              <p>You can return or exchange an item that does not fit or meet your expectations. Return shipping is the customer&rsquo;s responsibility. Please see our <a href="{{ routes.root_url }}policies/refund-policy">Returns &amp; Refunds</a> policy for details.</p>
+              <p>{{ 'fitroom.content_page.faq.fit_answer_html' | t: refund_url: refund_policy_url }}</p>
             </div>
           </details>
           <details>
-            <summary>What are Push-up leggings?</summary>
+            <summary>{{ 'fitroom.content_page.faq.pushup_question' | t }}</summary>
             <div class="fitroom-content-page__answer">
-              <p>Push-up leggings are designed to enhance and round the shape of the glutes for a more defined silhouette.</p>
+              <p>{{ 'fitroom.content_page.faq.pushup_answer' | t }}</p>
             </div>
           </details>
         </div>
 
       {% when 'sets' %}
-        <div class="fitroom-content-page__table-wrap" tabindex="0" role="region" aria-label="Sets size guide table">
+        <div
+          class="fitroom-content-page__table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="{{ 'fitroom.content_page.size_guide.sets_table_label' | t | escape }}"
+        >
           <table>
-            <caption class="visually-hidden">Recommended set size by height and weight</caption>
+            <caption class="visually-hidden">{{ 'fitroom.content_page.size_guide.sets_caption' | t }}</caption>
             <thead>
               <tr>
-                <th scope="col">Height / Weight</th>
+                <th scope="col">{{ 'fitroom.content_page.size_guide.height_weight' | t }}</th>
                 <th scope="col">45 kg</th><th scope="col">47.5 kg</th><th scope="col">50 kg</th><th scope="col">52.5 kg</th>
                 <th scope="col">55 kg</th><th scope="col">57.5 kg</th><th scope="col">60 kg</th><th scope="col">62.5 kg</th>
                 <th scope="col">65 kg</th><th scope="col">67.5 kg</th><th scope="col">70 kg</th><th scope="col">75 kg</th>
@@ -140,15 +154,20 @@
             </tbody>
           </table>
         </div>
-        <p class="fitroom-content-page__note">This size guide is approximately 90% accurate. For help choosing your size, please contact our team.</p>
+        <p class="fitroom-content-page__note">{{ 'fitroom.content_page.size_guide.accuracy_note' | t }}</p>
 
       {% when 'pushup' %}
-        <div class="fitroom-content-page__table-wrap" tabindex="0" role="region" aria-label="Super Push-up leggings size guide table">
+        <div
+          class="fitroom-content-page__table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="{{ 'fitroom.content_page.size_guide.pushup_table_label' | t | escape }}"
+        >
           <table>
-            <caption class="visually-hidden">Recommended Super Push-up leggings size by height and weight</caption>
+            <caption class="visually-hidden">{{ 'fitroom.content_page.size_guide.pushup_caption' | t }}</caption>
             <thead>
               <tr>
-                <th scope="col">Height / Weight</th>
+                <th scope="col">{{ 'fitroom.content_page.size_guide.height_weight' | t }}</th>
                 <th scope="col">45 kg</th><th scope="col">47.5 kg</th><th scope="col">50 kg</th><th scope="col">52.5 kg</th>
                 <th scope="col">55 kg</th><th scope="col">57.5 kg</th><th scope="col">60 kg</th><th scope="col">62.5 kg</th>
                 <th scope="col">65 kg</th><th scope="col">67.5 kg</th><th scope="col">70 kg</th>
@@ -163,26 +182,31 @@
             </tbody>
           </table>
         </div>
-        <p class="fitroom-content-page__note">This size guide is approximately 90% accurate. For help choosing your size, please contact our team.</p>
+        <p class="fitroom-content-page__note">{{ 'fitroom.content_page.size_guide.accuracy_note' | t }}</p>
 
       {% when 'waist' %}
-        <div class="fitroom-content-page__table-wrap fitroom-content-page__table-wrap--compact" tabindex="0" role="region" aria-label="Waist, hips and length size guide table">
+        <div
+          class="fitroom-content-page__table-wrap fitroom-content-page__table-wrap--compact"
+          tabindex="0"
+          role="region"
+          aria-label="{{ 'fitroom.content_page.size_guide.waist_table_label' | t | escape }}"
+        >
           <table>
-            <caption class="visually-hidden">Garment measurements by size</caption>
+            <caption class="visually-hidden">{{ 'fitroom.content_page.size_guide.waist_caption' | t }}</caption>
             <thead>
               <tr>
-                <th scope="col">Size</th>
-                <th scope="col">Waist (cm)</th>
-                <th scope="col">Hips (cm)</th>
-                <th scope="col">Length (cm)</th>
-                <th scope="col">Thigh (cm)</th>
+                <th scope="col">{{ 'fitroom.content_page.size_guide.size' | t }}</th>
+                <th scope="col">{{ 'fitroom.content_page.size_guide.waist' | t }}</th>
+                <th scope="col">{{ 'fitroom.content_page.size_guide.hips' | t }}</th>
+                <th scope="col">{{ 'fitroom.content_page.size_guide.length' | t }}</th>
+                <th scope="col">{{ 'fitroom.content_page.size_guide.thigh' | t }}</th>
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">XS</th><td>58 to 92</td><td>73.5</td><td>48</td><td>48</td></tr>
-              <tr><th scope="row">S</th><td>62 to 96</td><td>77.5</td><td>48.5</td><td>50</td></tr>
-              <tr><th scope="row">M</th><td>66 to 100</td><td>81.5</td><td>49</td><td>52</td></tr>
-              <tr><th scope="row">L</th><td>72 to 106</td><td>87.5</td><td>49.8</td><td>55</td></tr>
+              <tr><th scope="row">XS</th><td>58 {{ 'fields.separator' | t }} 92</td><td>73.5</td><td>48</td><td>48</td></tr>
+              <tr><th scope="row">S</th><td>62 {{ 'fields.separator' | t }} 96</td><td>77.5</td><td>48.5</td><td>50</td></tr>
+              <tr><th scope="row">M</th><td>66 {{ 'fields.separator' | t }} 100</td><td>81.5</td><td>49</td><td>52</td></tr>
+              <tr><th scope="row">L</th><td>72 {{ 'fields.separator' | t }} 106</td><td>87.5</td><td>49.8</td><td>55</td></tr>
             </tbody>
           </table>
         </div>
@@ -195,6 +219,9 @@
 
 {% stylesheet %}
   .fitroom-content-page {
+    /* Keep editorial pages aligned to the policy-page reading width. */
+    --page-content-width: var(--narrow-page-width);
+    --page-width: calc(var(--page-content-width) + (var(--page-margin) * 2));
     padding-block: clamp(3.5rem, 7vw, 8rem);
   }
 
@@ -412,26 +439,26 @@
 
 {% schema %}
 {
-  "name": "Fitroom content page",
+  "name": "t:fitroom.names.content_page",
   "settings": [
     {
       "type": "select",
       "id": "content_type",
-      "label": "Page content",
+      "label": "t:fitroom.settings.page_content",
       "options": [
-        { "value": "auto", "label": "Automatic from page handle" },
-        { "value": "about", "label": "About Fitroom" },
-        { "value": "faq", "label": "Frequently Asked Questions" },
-        { "value": "sets", "label": "Sets size guide" },
-        { "value": "waist", "label": "Waist, hips and length guide" },
-        { "value": "pushup", "label": "Super Push-up size guide" }
+        { "value": "auto", "label": "t:fitroom.options.automatic_from_page_handle" },
+        { "value": "about", "label": "t:fitroom.options.about_fitroom" },
+        { "value": "faq", "label": "t:fitroom.options.frequently_asked_questions" },
+        { "value": "sets", "label": "t:fitroom.options.sets_size_guide" },
+        { "value": "waist", "label": "t:fitroom.options.waist_hips_length_guide" },
+        { "value": "pushup", "label": "t:fitroom.options.super_pushup_size_guide" }
       ],
       "default": "auto"
     }
   ],
   "presets": [
     {
-      "name": "Fitroom content page"
+      "name": "t:fitroom.names.content_page"
     }
   ]
 }

@@ -132,17 +132,18 @@
         "promo_sets": {
           "type": "promo",
           "settings": {
-            "image": "shopify://shop_images/fitroom-promo-workout-sets.jpg",
-            "heading": "Power in every set",
-            "text": "Built to move with you, from warm-up to finish.",
-            "button_label": "Shop workout sets",
-            "link": "shopify://collections/workout-sets"
+            "app_preview": true,
+            "heading": "AI calorie tracker",
+            "text": "Count calories and macros from a food photo in seconds. Fitroom identifies foods, estimates portions, and lets you correct every result.",
+            "button_label": "Get Fitroom App",
+            "link": "https://app.fitroom.ge/en/"
           }
         },
         "promo_jumpsuits": {
           "type": "promo",
           "settings": {
             "image": "shopify://shop_images/fitroom-promo-jumpsuits.jpg",
+            "video_asset": "fitroom-promo-jumpsuits.mp4",
             "heading": "One piece. All day.",
             "text": "Sculpted comfort with effortless confidence.",
             "button_label": "Shop jumpsuits",
@@ -179,12 +180,13 @@
       "type": "fitroom-editorial-banner",
       "name": "Made to Move banner",
       "settings": {
-        "media_type": "image",
+        "media_type": "video",
         "image": "shopify://shop_images/bg2.png",
+        "video_url": "https://cdn.shopify.com/videos/c/vp/69c0b7f412ab44f195afb76702a9c850/69c0b7f412ab44f195afb76702a9c850.HD-720p-4.5Mbps-93297640.mp4",
         "heading": "Made to move",
-        "text": "Confidence in every move, from first stretch to last set.",
-        "button_label": "Shop the edit",
-        "link": "shopify://collections/new-arrivals"
+        "text": "Confidence that moves with you.",
+        "button_label": "Shop all",
+        "link": "shopify://collections/all"
       }
     },
     "fitroom_sale": {

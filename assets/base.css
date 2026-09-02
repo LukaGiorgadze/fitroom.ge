@@ -1118,12 +1118,13 @@ button.shopify-payment-button__button--unbranded:hover:not([disabled]) {
   padding: 0;
   border: 0;
   border-radius: 0;
-  background: rgb(255 255 255 / 88%);
+  background: transparent;
   color: #111;
   opacity: 0;
   animation: none !important;
   place-items: center;
-  transition: background-color 120ms ease-out, color 120ms ease-out, opacity 120ms ease-out;
+  box-shadow: none;
+  transition: color 120ms ease-out, opacity 120ms ease-out;
 }
 
 #MainContent
@@ -1154,8 +1155,8 @@ button.shopify-payment-button__button--unbranded:hover:not([disabled]) {
   .card-gallery
   slideshow-arrows
   .slideshow-control:is(:hover, :focus-visible) {
-  background: #111;
-  color: #fff;
+  background: transparent;
+  color: #111;
 }
 
 #MainContent .product-card .card-gallery .quick-add {

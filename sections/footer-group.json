@@ -205,6 +205,11 @@
             "case": "none"
           }
         },
+        "language_switcher": {
+          "type": "footer-language-switcher",
+          "settings": {
+          }
+        },
         "social_icons": {
           "type": "social-links",
           "settings": {
@@ -220,6 +225,7 @@
       "block_order": [
         "copyright",
         "policy_list",
+        "language_switcher",
         "social_icons"
       ],
       "settings": {

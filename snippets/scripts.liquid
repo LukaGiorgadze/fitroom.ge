@@ -57,6 +57,14 @@
   defer
 ></script>
 
+{% if shop.currency == 'GEL' and localization.country.iso_code != 'GE' and request.locale.iso_code != 'ka' %}
+  <script
+    src="{{ 'fitroom-currency.js' | asset_url }}"
+    defer
+    fetchpriority="low"
+  ></script>
+{% endif %}
+
 <script
   src="{{ 'view-transitions.js' | asset_url }}"
   async
@@ -291,6 +299,14 @@
       recipient_form_fields_visible: `{{ 'content.recipient_form_fields_visible' | t }}`,
       recipient_form_fields_hidden: `{{ 'content.recipient_form_fields_hidden' | t }}`,
       recipient_form_error: `{{ 'content.recipient_form_error' | t }}`,
+      discount_apply_error: `{{ 'content.discount_apply_error' | t }}`,
+      discount_remove_error: `{{ 'content.discount_remove_error' | t }}`,
+      discount_invalid: `{{ 'content.discount_invalid' | t }}`,
+      discount_shipping_not_applicable: `{{ 'content.discount_shipping_not_applicable' | t }}`,
+      cart_note_update_error: `{{ 'content.cart_note_update_error' | t }}`,
+      cart_update_error: `{{ 'content.cart_update_error' | t }}`,
+      add_to_cart_error: `{{ 'content.add_to_cart_error' | t }}`,
+      add_to_cart_network_error: `{{ 'content.add_to_cart_network_error' | t }}`,
       items_added_to_cart_one: `{{ 'content.items_added_to_cart.one' | t }}`,
       items_added_to_cart_other: `{{ 'content.items_added_to_cart.other' | t }}`,
       cart_count: `{{ 'accessibility.cart_count' | t }}`,

@@ -249,6 +249,14 @@
     "recipient_form_fields_visible": "Los campos de destinatario en el formulario ya son visibles",
     "recipient_form_fields_hidden": "Los campos de destinatario en el formulario ya no son visibles",
     "recipient_form_error": "Hubo un error al enviar el formulario",
+    "discount_apply_error": "Failed to apply discount",
+    "discount_remove_error": "Failed to remove discount",
+    "discount_invalid": "Invalid discount code",
+    "discount_shipping_not_applicable": "Discount not applicable for shipping",
+    "cart_note_update_error": "Failed to update cart note",
+    "cart_update_error": "Failed to update cart",
+    "add_to_cart_error": "Add to cart failed",
+    "add_to_cart_network_error": "Network error while adding to cart",
     "product_custom_property_character_count": "{{ used_chars }} de {{ max_chars }} caracteres utilizados",
     "terms_and_policies": "Términos y políticas",
     "pagination": {
@@ -349,6 +357,137 @@
       "post": "Publicar comentario",
       "success_moderated": "Comentario publicado y a la espera de moderación",
       "success": "Comentario publicado"
+    }
+  },
+  "fitroom": {
+    "contact": {
+      "customer_care": "Customer care",
+      "heading": "Contact",
+      "intro": "Questions about an order, sizing, or a product? Our team is here to help.",
+      "contact_details": "Contact details",
+      "email": "Email",
+      "phone": "Phone",
+      "visit_us": "Visit us",
+      "address": "24 Alexander Kazbegi Avenue, Tbilisi, Georgia",
+      "get_directions": "Get directions",
+      "follow_us": "Follow us",
+      "social_media_label": "Fitroom on social media",
+      "send_message_heading": "Send us a message",
+      "form_intro": "Complete the form and our team will get back to you as soon as possible.",
+      "success": "Thank you. Your message has been sent.",
+      "name": "Name",
+      "name_placeholder": "Your name",
+      "email_placeholder": "you@example.com",
+      "optional": "optional",
+      "phone_placeholder": "Your phone number",
+      "message": "Message",
+      "message_placeholder": "How can we help?",
+      "send_message_button": "Send message",
+      "our_location": "Our location",
+      "visit_fitroom": "Visit Fitroom",
+      "map_title": "Map showing Fitroom at {{ address }}"
+    },
+    "content_page": {
+      "about": {
+        "intro_1_html": "<strong>Fitroom</strong> is a sportswear and fitness accessories brand. We bring people in the fitness community together and help them feel ready to move.",
+        "intro_2": "We create clothing that is functional, comfortable, and stylish. Our goal is to give you support and motivation for training, everyday movement, and feeling your best.",
+        "intro_3": "Fitroom started during the COVID-19 pandemic, when more people began working out at home. We wanted to create clothing that feels comfortable at home and performs well during training.",
+        "intro_4": "Our Fitroom family includes our team, athletes, and customers. We care about every person who chooses Fitroom and want everyone to feel confident, comfortable, and supported.",
+        "worldwide_delivery_heading": "Worldwide delivery",
+        "worldwide_delivery_text": "We deliver worldwide, so you can shop Fitroom wherever you are.",
+        "personal_support_heading": "Personal support",
+        "personal_support_text": "Our team is here to help you with any question and make your shopping experience easy.",
+        "healthy_living_heading": "Healthy living",
+        "healthy_living_text": "We support a healthy lifestyle through regular movement, good nutrition, and enough rest."
+      },
+      "faq": {
+        "purchase_question": "How do I make a purchase?",
+        "purchase_answer": "To purchase an item, first create an account. Then add your chosen item from the catalogue to your cart, review the order details, and complete the payment process.",
+        "delivery_question": "Where do you deliver?",
+        "delivery_answer_html": "Fitroom delivers worldwide, including across the United States and Georgia. Delivery options and delivery times vary by location. See our <a href=\"{{ shipping_url }}\">Shipping &amp; Payment</a> policy for details.",
+        "payment_question": "How can I pay?",
+        "payment_answer": "You can pay for your order with Visa, Mastercard, or PayPal.",
+        "returns_question": "Can I return or exchange a product?",
+        "returns_answer_html": "Yes. Products may be returned or exchanged. Please see our <a href=\"{{ refund_url }}\">Returns &amp; Refunds</a> policy for full details.",
+        "size_question": "How do I find my size?",
+        "size_answer_html": "A size chart is available on each product page. You can also contact our team through <a href=\"{{ facebook_url }}\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook</a>, <a href=\"{{ instagram_url }}\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>, or <a href=\"{{ tiktok_url }}\" target=\"_blank\" rel=\"noopener noreferrer\">TikTok</a> for help choosing the right size.",
+        "fit_question": "What if the product does not fit or I do not like it?",
+        "fit_answer_html": "You can return or exchange an item that does not fit or meet your expectations. Return shipping is the customer’s responsibility. Please see our <a href=\"{{ refund_url }}\">Returns &amp; Refunds</a> policy for details.",
+        "pushup_question": "What are Push-up leggings?",
+        "pushup_answer": "Push-up leggings are designed to enhance and round the shape of the glutes for a more defined silhouette."
+      },
+      "size_guide": {
+        "sets_table_label": "Sets size guide table",
+        "sets_caption": "Recommended set size by height and weight",
+        "pushup_table_label": "Super Push-up leggings size guide table",
+        "pushup_caption": "Recommended Super Push-up leggings size by height and weight",
+        "waist_table_label": "Waist, hips and length size guide table",
+        "waist_caption": "Garment measurements by size",
+        "height_weight": "Height / Weight",
+        "size": "Size",
+        "waist": "Waist (cm)",
+        "hips": "Hips (cm)",
+        "length": "Length (cm)",
+        "thigh": "Thigh (cm)",
+        "accuracy_note": "This size guide is approximately 90% accurate. For help choosing your size, please contact our team."
+      }
+    },
+    "mega_menu": {
+      "panel_label": "Featured products from {{ collection_name }}",
+      "featured_products": "Featured products",
+      "empty": "Products for this category are coming soon.",
+      "view_all_products": "View all products"
+    },
+    "not_found": {
+      "helpful_links": "Helpful links",
+      "home": "Home",
+      "shop_all": "Shop all"
+    },
+    "product": {
+      "available_sizes": "Available sizes"
+    },
+    "product_row": {
+      "default_title": "this product row",
+      "previous_image": "Previous image for {{ product_name }}",
+      "next_image": "Next image for {{ product_name }}",
+      "select_collection": "Select a populated collection for {{ title }}."
+    },
+    "promotions": {
+      "label": "Promotions"
+    },
+    "social": {
+      "navigation_label": "Fitroom on social media",
+      "profile_label": "Fitroom on {{ platform }}",
+      "platforms": {
+        "bluesky": "Bluesky",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "linkedin": "LinkedIn",
+        "pinterest": "Pinterest",
+        "snapchat": "Snapchat",
+        "threads": "Threads",
+        "tiktok": "TikTok",
+        "tumblr": "Tumblr",
+        "vimeo": "Vimeo",
+        "x": "X",
+        "youtube": "YouTube"
+      }
+    },
+    "app_promo": {
+      "screenshots_label": "Fitroom app screenshots",
+      "meal_scanner_alt": "Fitroom meal scanner",
+      "calorie_dashboard_alt": "Fitroom calorie dashboard",
+      "meal_analysis_alt": "Fitroom meal analysis result",
+      "edit_ingredient_alt": "Editing a meal ingredient in Fitroom",
+      "progress_dashboard_alt": "Fitroom progress dashboard",
+      "nutrition_goal_alt": "Setting a nutrition goal in Fitroom",
+      "stores_label": "Fitroom app stores",
+      "app_store_label": "Download Fitroom from the App Store",
+      "google_play_label": "Get Fitroom on Google Play"
+    },
+    "editorial": {
+      "sound_on": "Turn sound on",
+      "sound_off": "Turn sound off"
     }
   }
 }
