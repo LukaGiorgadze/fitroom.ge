@@ -62,7 +62,7 @@
     "
   >
     {% if show_commerce_badge %}
-      <span class="product-badges__badge product-badges__badge--rectangle{% if product.available == false %} color-custom-badge-sold-out{% else %} color-custom-badge-sale{% endif %}">
+      <span class="product-badges__badge product-badges__badge--rectangle{% if product.available == false %} fitroom-product-status-badges__badge--sold-out color-custom-badge-sold-out{% else %} fitroom-product-status-badges__badge--sale-percentage color-custom-badge-sale{% endif %}">
         {% if product.available == false %}
           {{ 'content.product_badge_sold_out' | t }}
         {% else %}
