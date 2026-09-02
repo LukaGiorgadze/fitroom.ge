@@ -48,7 +48,6 @@
         %}
         <a href="{{ product.url }}" class="fitroom-mega-menu__product-card">
           <div class="fitroom-mega-menu__product-image-wrapper">
-            {% render 'fitroom-product-status-badges', product: product, position: 'top-right' %}
             {% if product.featured_image != blank %}
               {{
                 product.featured_image
