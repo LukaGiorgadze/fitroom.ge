@@ -1,6 +1,6 @@
 {% liquid
   assign use_video = false
-  if section.settings.media_type == 'video' and section.settings.video != blank
+  if section.settings.media_type == 'video' and section.settings.video_url != blank
     assign use_video = true
   endif
 %}
@@ -11,17 +11,16 @@
 >
   <div class="fitroom-editorial-banner__media">
     {% if use_video %}
-      {{
-        section.settings.video
-        | video_tag:
-          autoplay: true,
-          loop: true,
-          muted: true,
-          controls: false,
-          playsinline: true,
-          preload: 'metadata',
-          image_size: '2000x'
-      }}
+      <video
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="metadata"
+        aria-label="{{ section.settings.heading | escape }}"
+      >
+        <source src="{{ section.settings.video_url }}" type="video/mp4">
+      </video>
     {% elsif section.settings.image != blank %}
       {{
         section.settings.image
@@ -176,8 +175,8 @@
       "visible_if": "{{ section.settings.media_type == 'image' }}"
     },
     {
-      "type": "video",
-      "id": "video",
+      "type": "text",
+      "id": "video_url",
       "label": "t:settings.video",
       "visible_if": "{{ section.settings.media_type == 'video' }}"
     },

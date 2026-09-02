@@ -4,9 +4,28 @@
 >
   <div class="fitroom-promos__grid">
     {% for block in section.blocks %}
-      <article class="fitroom-promos__card" {{ block.shopify_attributes }}>
+      {% liquid
+        assign is_app_promo = false
+        if block.settings.app_preview or block.settings.link contains 'app.fitroom.ge'
+          assign is_app_promo = true
+        endif
+
+        assign promo_link = block.settings.link
+        if is_app_promo
+          if request.locale.iso_code == 'ka'
+            assign promo_link = 'https://app.fitroom.ge/ka'
+          else
+            assign promo_link = 'https://app.fitroom.ge/en/'
+          endif
+        endif
+      %}
+      <article
+        class="fitroom-promos__card{% if is_app_promo %} fitroom-promos__card--app{% endif %}"
+        {{ block.shopify_attributes }}
+      >
         <div class="fitroom-promos__media">
-          {% if block.settings.image != blank %}
+          {% if is_app_promo %}
+          {% elsif block.settings.image != blank %}
             {{
               block.settings.image
               | image_url: width: 1800
@@ -23,6 +42,74 @@
         </div>
         <div class="fitroom-promos__overlay"></div>
 
+        {% if is_app_promo %}
+          <fitroom-app-carousel
+            class="fitroom-promos__app-previews"
+            role="region"
+            aria-label="Fitroom app screenshots"
+            tabindex="0"
+          >
+            <img
+              src="{{ 'fitroom-app-meal-scan.webp' | asset_url }}"
+              width="360"
+              height="783"
+              loading="lazy"
+              decoding="async"
+              alt="Fitroom meal scanner"
+            >
+            <img
+              class="fitroom-promos__app-preview--active"
+              src="{{ 'fitroom-app-home.webp' | asset_url }}"
+              width="360"
+              height="783"
+              loading="lazy"
+              decoding="async"
+              alt="Fitroom calorie dashboard"
+            >
+            <img
+              src="{{ 'fitroom-app-meal-result.webp' | asset_url }}"
+              width="360"
+              height="783"
+              loading="lazy"
+              decoding="async"
+              alt="Fitroom meal analysis result"
+            >
+            {% comment %}
+              <img
+                src="{{ 'fitroom-app-edit-meal.webp' | asset_url }}"
+                width="360"
+                height="783"
+                loading="lazy"
+                alt="Editing a meal in Fitroom"
+              >
+            {% endcomment %}
+            <img
+              src="{{ 'fitroom-app-edit-ingredient.webp' | asset_url }}"
+              width="360"
+              height="783"
+              loading="lazy"
+              decoding="async"
+              alt="Editing a meal ingredient in Fitroom"
+            >
+            <img
+              src="{{ 'fitroom-app-progress.webp' | asset_url }}"
+              width="360"
+              height="783"
+              loading="lazy"
+              decoding="async"
+              alt="Fitroom progress dashboard"
+            >
+            <img
+              src="{{ 'fitroom-app-goal.webp' | asset_url }}"
+              width="360"
+              height="783"
+              loading="lazy"
+              decoding="async"
+              alt="Setting a nutrition goal in Fitroom"
+            >
+          </fitroom-app-carousel>
+        {% endif %}
+
         <div class="fitroom-promos__content">
           {% if block.settings.heading != blank %}
             <h2 class="fitroom-promos__heading">{{ block.settings.heading | escape }}</h2>
@@ -30,8 +117,51 @@
           {% if block.settings.text != blank %}
             <p class="fitroom-promos__text">{{ block.settings.text | escape }}</p>
           {% endif %}
-          {% if block.settings.button_label != blank and block.settings.link != blank %}
-            <a class="fitroom-promos__button" href="{{ block.settings.link }}">
+          {% if is_app_promo %}
+            <div class="fitroom-promos__app-actions">
+              <div class="fitroom-promos__app-stores" aria-label="Fitroom app stores">
+                <a
+                  href="https://apps.apple.com/app/fitroom-calorie-tracker/id6785002301"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Download Fitroom from the App Store"
+                >
+                  <img
+                    src="{{ 'fitroom-apple-logo.svg' | asset_url }}"
+                    width="32"
+                    height="32"
+                    loading="lazy"
+                    alt=""
+                  >
+                </a>
+                <a
+                  href="https://play.google.com/store/apps/details?id=ge.fitroom.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Get Fitroom on Google Play"
+                >
+                  <img
+                    src="{{ 'fitroom-google-play-logo.svg' | asset_url }}"
+                    width="32"
+                    height="32"
+                    loading="lazy"
+                    alt=""
+                  >
+                </a>
+              </div>
+              {% if block.settings.button_label != blank and block.settings.link != blank %}
+                <a
+                  class="fitroom-promos__button"
+                  href="{{ promo_link }}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {{ block.settings.button_label | escape }}
+                </a>
+              {% endif %}
+            </div>
+          {% elsif block.settings.button_label != blank and block.settings.link != blank %}
+            <a class="fitroom-promos__button" href="{{ promo_link }}">
               {{ block.settings.button_label | escape }}
             </a>
           {% endif %}
@@ -118,6 +248,133 @@
     text-transform: uppercase;
   }
 
+  .fitroom-promos__card--app,
+  .fitroom-promos__card--app .fitroom-promos__media {
+    background: linear-gradient(145deg, #eaeaea 0%, #f8f8fa 52%, #e4e7ee 100%);
+  }
+
+  .fitroom-promos__card--app .fitroom-promos__overlay {
+    display: block;
+    background: linear-gradient(to top, rgb(0 0 0 / 10%) 0%, rgb(0 0 0 / 2%) 42%, transparent 70%);
+  }
+
+  .fitroom-promos__card--app .fitroom-promos__content {
+    top: clamp(24px, 4vw, 56px);
+    bottom: auto;
+    max-width: none;
+    color: #111;
+  }
+
+  .fitroom-promos__card--app .fitroom-promos__heading {
+    max-width: 34rem;
+  }
+
+  .fitroom-promos__card--app .fitroom-promos__button {
+    flex: 0 0 auto;
+    border-color: #000 !important;
+    background: #000 !important;
+    color: #fff !important;
+  }
+
+  .fitroom-promos__app-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .fitroom-promos__app-stores {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .fitroom-promos__app-stores a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .fitroom-promos__app-stores img {
+    display: block;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+  }
+
+  .fitroom-promos__app-previews {
+    position: absolute;
+    z-index: 2;
+    right: clamp(24px, 4vw, 56px);
+    bottom: clamp(20px, 2.2vw, 32px);
+    left: clamp(24px, 4vw, 56px);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    perspective: 700px;
+    user-select: none;
+  }
+
+  .fitroom-promos__app-previews img {
+    position: relative;
+    flex: 0 0 auto;
+    display: block;
+    width: 20%;
+    height: auto;
+    border: 1px solid rgb(20 22 27 / 9%);
+    border-radius: clamp(10px, 1vw, 16px);
+    background: #fff;
+    box-shadow: 0 12px 25px rgb(32 36 44 / 16%);
+    transition:
+      transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+      box-shadow 0.25s ease;
+  }
+
+  .fitroom-promos__app-previews img + img {
+    margin-left: -4%;
+  }
+
+  .fitroom-promos__app-previews img:nth-child(1) {
+    transform: translateY(5px) rotate(-2.5deg);
+  }
+
+  .fitroom-promos__app-previews img:nth-child(2) {
+    transform: rotate(-0.8deg);
+  }
+
+  .fitroom-promos__app-previews img:nth-child(3) {
+    transform: translateY(2px) rotate(1deg);
+  }
+
+  .fitroom-promos__app-previews img:nth-child(4) {
+    transform: translateY(6px) rotate(2.5deg);
+  }
+
+  .fitroom-promos__app-previews img:nth-child(5) {
+    transform: translateY(2px) rotate(-1.5deg);
+  }
+
+  .fitroom-promos__app-previews img:nth-child(6) {
+    transform: translateY(5px) rotate(1.5deg);
+  }
+
+  .fitroom-promos__app-previews img:nth-child(7) {
+    transform: translateY(1px) rotate(3deg);
+  }
+
+  .fitroom-promos__app-previews img:hover {
+    z-index: 4;
+    transform: translateY(-7px) rotate(0) scale(1.045);
+    box-shadow: 0 18px 34px rgb(32 36 44 / 22%);
+  }
+
+  .fitroom-promos__app-previews .fitroom-promos__app-preview--active {
+    z-index: 3;
+    border-color: #d5a400;
+    box-shadow:
+      0 0 0 3px rgb(213 164 0 / 20%),
+      0 18px 34px rgb(32 36 44 / 20%);
+  }
+
   @media screen and (max-width: 749px) {
     .fitroom-promos__grid {
       grid-template-columns: 1fr;
@@ -126,8 +383,121 @@
     .fitroom-promos__card {
       min-height: min(125vw, 620px);
     }
+
+    .fitroom-promos__card--app {
+      display: flex;
+      min-height: 0;
+      flex-direction: column;
+      padding-top: 24px;
+    }
+
+    .fitroom-promos__card--app .fitroom-promos__content {
+      position: relative;
+      top: auto;
+      right: auto;
+      bottom: auto;
+      left: auto;
+      order: 1;
+      margin-inline: 24px;
+    }
+
+    .fitroom-promos__app-previews {
+      --mobile-preview-width: min(48vw, 200px);
+
+      position: relative;
+      right: auto;
+      bottom: auto;
+      left: auto;
+      order: 2;
+      width: 100%;
+      box-sizing: border-box;
+      justify-content: flex-start;
+      gap: 14px;
+      margin-top: 36px;
+      padding: 16px calc((100% - var(--mobile-preview-width)) / 2) 28px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-padding-inline: calc((100% - var(--mobile-preview-width)) / 2);
+      scroll-snap-type: x mandatory;
+      overscroll-behavior-inline: contain;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .fitroom-promos__app-previews::-webkit-scrollbar {
+      display: none;
+    }
+
+    .fitroom-promos__app-previews img,
+    .fitroom-promos__app-previews img:hover {
+      flex: 0 0 var(--mobile-preview-width);
+      width: var(--mobile-preview-width);
+      margin-left: 0;
+      border-radius: 18px;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+      transform: none;
+    }
+
+    .fitroom-promos__card--app .fitroom-promos__button {
+      min-height: 42px;
+      padding: 10px 14px;
+      font-size: 0.65rem;
+    }
+
+    .fitroom-promos__app-actions {
+      gap: 12px;
+    }
+
+    .fitroom-promos__app-stores {
+      gap: 8px;
+    }
+
+    .fitroom-promos__app-stores img {
+      width: 26px;
+      height: 26px;
+    }
   }
 {% endstylesheet %}
+
+{% javascript %}
+  if (!customElements.get('fitroom-app-carousel')) {
+    customElements.define(
+      'fitroom-app-carousel',
+      class FitroomAppCarousel extends HTMLElement {
+        connectedCallback() {
+          this.mobileViewport = window.matchMedia('(max-width: 749px)');
+          this.handleViewportChange = () => this.centerActivePreview();
+          this.mobileViewport.addEventListener('change', this.handleViewportChange);
+
+          this.centerActivePreview();
+
+          if (document.readyState !== 'complete') {
+            window.addEventListener('load', this.handleViewportChange, { once: true });
+          }
+        }
+
+        disconnectedCallback() {
+          this.mobileViewport?.removeEventListener('change', this.handleViewportChange);
+          window.removeEventListener('load', this.handleViewportChange);
+        }
+
+        centerActivePreview() {
+          if (!this.mobileViewport?.matches) return;
+
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              const activePreview = this.querySelector('.fitroom-promos__app-preview--active');
+              if (!activePreview) return;
+
+              this.scrollLeft = activePreview.offsetLeft - (this.clientWidth - activePreview.offsetWidth) / 2;
+            });
+          });
+        }
+      }
+    );
+  }
+{% endjavascript %}
 
 {% schema %}
 {
@@ -147,6 +517,12 @@
           "type": "image_picker",
           "id": "image",
           "label": "t:settings.image"
+        },
+        {
+          "type": "checkbox",
+          "id": "app_preview",
+          "label": "Show Fitroom app previews",
+          "default": false
         },
         {
           "type": "text",

@@ -132,11 +132,11 @@
         "promo_sets": {
           "type": "promo",
           "settings": {
-            "image": "shopify://shop_images/fitroom-promo-workout-sets.jpg",
-            "heading": "Power in every set",
-            "text": "Built to move with you, from warm-up to finish.",
-            "button_label": "Shop workout sets",
-            "link": "shopify://collections/workout-sets"
+            "app_preview": true,
+            "heading": "AI calorie tracker",
+            "text": "Count calories and macros from a food photo in seconds. Fitroom identifies foods, estimates portions, and lets you correct every result.",
+            "button_label": "Get Fitroom App",
+            "link": "https://app.fitroom.ge/en/"
           }
         },
         "promo_jumpsuits": {
@@ -179,8 +179,9 @@
       "type": "fitroom-editorial-banner",
       "name": "Made to Move banner",
       "settings": {
-        "media_type": "image",
+        "media_type": "video",
         "image": "shopify://shop_images/bg2.png",
+        "video_url": "https://cdn.shopify.com/videos/c/vp/afbe637f46e947d5a31ec8e6540c4188/afbe637f46e947d5a31ec8e6540c4188.HD-720p-4.5Mbps-93286082.mp4",
         "heading": "Made to move",
         "text": "Confidence in every move, from first stretch to last set.",
         "button_label": "Shop all",
