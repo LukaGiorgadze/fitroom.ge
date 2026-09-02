@@ -48,4 +48,48 @@
     padding-block: var(--badge-rectangle-padding-block);
     padding-inline: var(--badge-rectangle-padding-inline);
   }
+
+  .fitroom-product-status-badges {
+    display: flex;
+    max-width: calc(100% - (2 * var(--padding-sm)));
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: flex-end;
+    pointer-events: none;
+  }
+
+  .fitroom-product-status-badges.product-badges--top-left,
+  .fitroom-product-status-badges.product-badges--bottom-left {
+    align-items: flex-start;
+  }
+
+  .fitroom-product-status-badges--inline {
+    position: static;
+    z-index: auto;
+    width: fit-content;
+    max-width: 100%;
+    flex-direction: row;
+    margin-block-end: 2px;
+  }
+
+  .fitroom-product-status-badges__badge {
+    white-space: nowrap;
+  }
+
+  .fitroom-product-status-badges__badge--best-seller {
+    background: #111;
+    color: #fff;
+  }
+
+  .fitroom-product-status-badges__badge--trending {
+    background: #635bff;
+    color: #fff;
+  }
+
+  @media screen and (max-width: 749px) {
+    .fitroom-product-status-badges {
+      gap: 4px;
+    }
+  }
 {% endstylesheet %}

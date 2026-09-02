@@ -11,6 +11,8 @@
   fetchpriority="low"
 ></script>
 
+{% render 'product-badges-styles' %}
+
 <div
   class="fitroom-header-menu header-menu"
   ref="headerMenu"
@@ -414,6 +416,7 @@
   }
 
   .fitroom-mega-menu__product-image-wrapper {
+    position: relative;
     height: clamp(230px, 21vw, 340px);
     overflow: hidden;
     background: #f2f2f2;

@@ -1,0 +1,78 @@
+{%- doc -%}
+  Renders merchandising badges from product collection membership.
+
+  Products in the `best-sellers` collection receive a Best Seller badge.
+  Products in the `trending-now` collection receive a Trending badge.
+
+  @param {product} product - Product whose merchandising status is rendered.
+  @param {string} [position] - Overlay position used by product badge styles.
+  @param {boolean} [inline] - Renders badges in normal flow instead of as an overlay.
+  @param {string} [custom_class] - Optional additional class for the wrapper.
+  @param {boolean} [include_commerce_badge] - Includes the sold-out or sale badge.
+  @param {number} [sale_percentage] - Optional precomputed sale percentage.
+{%- enddoc -%}
+
+{% liquid
+  assign collection_handles = product.collections | map: 'handle'
+  assign is_best_seller = false
+  assign is_trending = false
+  assign show_commerce_badge = false
+  assign badge_sale_percentage = sale_percentage | default: 0
+
+  if collection_handles contains 'best-sellers'
+    assign is_best_seller = true
+  endif
+
+  if collection_handles contains 'trending-now'
+    assign is_trending = true
+  endif
+
+  if badge_sale_percentage == 0 and product.compare_at_price > product.price and product.compare_at_price > 0
+    assign sale_difference = product.compare_at_price | minus: product.price
+    assign badge_sale_percentage = sale_difference | times: 100.0 | divided_by: product.compare_at_price | round
+  endif
+
+  if include_commerce_badge
+    if product.available == false or badge_sale_percentage > 0
+      assign show_commerce_badge = true
+    endif
+  endif
+
+  assign badge_position = position | default: 'top-right'
+  assign show_badges = false
+  if is_best_seller or is_trending or show_commerce_badge
+    assign show_badges = true
+  endif
+%}
+
+{% if product != blank and show_badges %}
+  <div
+    class="product-badges fitroom-product-status-badges{% if inline %} fitroom-product-status-badges--inline{% else %} product-badges--{{ badge_position }}{% endif %}{% if custom_class != blank %} {{ custom_class }}{% endif %}"
+    style="
+      --badge-border-radius: {{ settings.badge_corner_radius }}px;
+      --badge-font-family: var(--font-{{ settings.badge_font_family }}--family);
+      --badge-font-weight: var(--font-{{ settings.badge_font_family }}--weight);
+      --badge-text-transform: {{ settings.badge_text_transform }};
+    "
+  >
+    {% if show_commerce_badge %}
+      <span class="product-badges__badge product-badges__badge--rectangle{% if product.available == false %} color-custom-badge-sold-out{% else %} color-custom-badge-sale{% endif %}">
+        {% if product.available == false %}
+          {{ 'content.product_badge_sold_out' | t }}
+        {% else %}
+          -{{ badge_sale_percentage }}%
+        {% endif %}
+      </span>
+    {% endif %}
+    {% if is_best_seller %}
+      <span class="product-badges__badge product-badges__badge--rectangle fitroom-product-status-badges__badge fitroom-product-status-badges__badge--best-seller">
+        Best Seller
+      </span>
+    {% endif %}
+    {% if is_trending %}
+      <span class="product-badges__badge product-badges__badge--rectangle fitroom-product-status-badges__badge fitroom-product-status-badges__badge--trending">
+        Trending
+      </span>
+    {% endif %}
+  </div>
+{% endif %}

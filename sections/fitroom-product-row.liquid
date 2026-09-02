@@ -80,28 +80,20 @@
               {% endif %}
             </a>
 
-            {% if sale_percentage > 0 %}
-              <div
-                class="product-badges product-badges--top-right fitroom-product-row__sale-badge"
-                style="
-                  --badge-border-radius: {{ settings.badge_corner_radius }}px;
-                  --badge-font-family: var(--font-{{ settings.badge_font_family }}--family);
-                  --badge-font-weight: var(--font-{{ settings.badge_font_family }}--weight);
-                  --badge-text-transform: {{ settings.badge_text_transform }};
-                "
-              >
-                <span class="product-badges__badge product-badges__badge--rectangle color-custom-badge-sale">
-                  -{{ sale_percentage }}%
-                </span>
-              </div>
-            {% endif %}
+            {% render 'fitroom-product-status-badges',
+              product: product,
+              position: 'top-right',
+              custom_class: 'fitroom-product-row__sale-badge',
+              include_commerce_badge: true,
+              sale_percentage: sale_percentage
+            %}
 
             {% if product.images.size > 1 %}
               <button
                 class="fitroom-product-row__arrow fitroom-product-row__arrow--previous"
                 type="button"
                 data-gallery-direction="-1"
-                aria-label="Previous image for {{ product.title | escape }}"
+                aria-label="{{ 'fitroom.product_row.previous_image' | t: product_name: product.title | escape }}"
               >
                 {{ 'icon-chevron-left.svg' | inline_asset_content }}
               </button>
@@ -109,7 +101,7 @@
                 class="fitroom-product-row__arrow fitroom-product-row__arrow--next"
                 type="button"
                 data-gallery-direction="1"
-                aria-label="Next image for {{ product.title | escape }}"
+                aria-label="{{ 'fitroom.product_row.next_image' | t: product_name: product.title | escape }}"
               >
                 {{ 'icon-chevron-right.svg' | inline_asset_content }}
               </button>
@@ -136,8 +128,12 @@
     </div>
   </section>
 {% elsif request.design_mode %}
+  {% liquid
+    assign default_product_row_title = 'fitroom.product_row.default_title' | t
+    assign product_row_title = section.settings.heading | default: default_product_row_title
+  %}
   <section class="fitroom-product-row section section--page-width">
-    <p>Select a populated collection for {{ section.settings.heading | default: 'this product row' | escape }}.</p>
+    <p>{{ 'fitroom.product_row.select_collection' | t: title: product_row_title }}</p>
   </section>
 {% endif %}
 
@@ -434,7 +430,7 @@
 
 {% schema %}
 {
-  "name": "Fitroom product row",
+  "name": "t:fitroom.names.product_row",
   "tag": "div",
   "class": "fitroom-product-row-section",
   "disabled_on": {
@@ -444,25 +440,25 @@
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
-      "default": "Featured products"
+      "label": "t:settings.heading",
+      "default": "t:fitroom.defaults.product_row_heading"
     },
     {
       "type": "collection",
       "id": "collection",
-      "label": "Collection"
+      "label": "t:settings.collection"
     },
     {
       "type": "text",
       "id": "view_all_label",
-      "label": "View all label",
-      "default": "View all"
+      "label": "t:fitroom.settings.view_all_label",
+      "default": "t:fitroom.defaults.product_row_view_all"
     }
   ],
   "presets": [
     {
-      "name": "Fitroom product row",
-      "category": "Products"
+      "name": "t:fitroom.names.product_row",
+      "category": "t:categories.products"
     }
   ]
 }

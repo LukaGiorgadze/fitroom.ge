@@ -20,14 +20,14 @@
   id="FitroomMegaMenuPanel-{{ panel_key }}"
   class="fitroom-mega-menu__product-panel"
   data-fitroom-product-panel="{{ panel_key }}"
-  aria-label="Featured products from {{ navigation_link.title | escape }}"
+  aria-label="{{ 'fitroom.mega_menu.panel_label' | t: collection_name: navigation_link.title | escape }}"
   {% unless active %}
     hidden
   {% endunless %}
 >
   <div class="fitroom-mega-menu__panel-header">
     <div>
-      <p class="fitroom-mega-menu__panel-eyebrow">Featured products</p>
+      <p class="fitroom-mega-menu__panel-eyebrow">{{ 'fitroom.mega_menu.featured_products' | t }}</p>
       <p class="fitroom-mega-menu__panel-title">{{ navigation_link.title }}</p>
     </div>
   </div>
@@ -48,6 +48,7 @@
         %}
         <a href="{{ product.url }}" class="fitroom-mega-menu__product-card">
           <div class="fitroom-mega-menu__product-image-wrapper">
+            {% render 'fitroom-product-status-badges', product: product, position: 'top-right' %}
             {% if product.featured_image != blank %}
               {{
                 product.featured_image
@@ -71,7 +72,10 @@
               {{ product.price | money }}
             </span>
             {% if size_option != blank %}
-              <span class="fitroom-mega-menu__product-sizes" aria-label="Available sizes">
+              <span
+                class="fitroom-mega-menu__product-sizes"
+                aria-label="{{ 'fitroom.product.available_sizes' | t | escape }}"
+              >
                 {% for size_value in size_option.values %}
                   <span class="fitroom-mega-menu__product-size">{{ size_value }}</span>
                 {% endfor %}
@@ -82,10 +86,10 @@
       {% endfor %}
     </div>
   {% else %}
-    <div class="fitroom-mega-menu__empty-panel">
-      Products for this category are coming soon.
-    </div>
+    <div class="fitroom-mega-menu__empty-panel">{{ 'fitroom.mega_menu.empty' | t }}</div>
   {% endif %}
 
-  <a href="{{ view_all_url }}" class="fitroom-mega-menu__view-all">View all products</a>
+  <a href="{{ view_all_url }}" class="fitroom-mega-menu__view-all">
+    {{- 'fitroom.mega_menu.view_all_products' | t -}}
+  </a>
 </section>

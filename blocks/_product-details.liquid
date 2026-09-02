@@ -17,6 +17,7 @@
   {% endif %}
 >
   {% capture children %}
+    {% render 'fitroom-product-status-badges', product: closest.product, inline: true %}
     <div class="view-product-title">
       <a
         href="{{ closest.product.selected_or_first_available_variant.url }}"
@@ -71,6 +72,8 @@
     }
   }
 {% endstylesheet %}
+
+{% render 'product-badges-styles' %}
 
 {% schema %}
 {
