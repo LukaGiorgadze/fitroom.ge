@@ -45,7 +45,6 @@
             >
               <div class="fitroom-mega-menu__inner">
                 <div class="fitroom-mega-menu__navigation">
-                  <p class="fitroom-mega-menu__eyebrow">Shop {{ link.title }}</p>
                   <div class="fitroom-mega-menu__groups">
                     {% for child_link in link.links %}
                       {% assign panel_key = link.handle | append: '-' | append: child_link.handle %}
@@ -248,16 +247,6 @@
 
   .fitroom-mega-menu__navigation {
     align-self: start;
-    padding-top: 4px;
-  }
-
-  .fitroom-mega-menu__eyebrow {
-    margin: 0 0 24px;
-    color: rgb(17 17 17 / 55%);
-    font-size: 0.6875rem;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
   }
 
   .fitroom-mega-menu__groups {
@@ -309,10 +298,6 @@
   }
 
   /* Keep the longer Women navigation visible without changing its typography. */
-  .fitroom-mega-menu--woman .fitroom-mega-menu__eyebrow {
-    margin-bottom: 14px;
-  }
-
   .fitroom-mega-menu--woman .fitroom-mega-menu__groups {
     gap: 0;
   }
