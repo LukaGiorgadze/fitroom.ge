@@ -759,6 +759,132 @@
           "tax_credential_pe": "DNI/RUC/CE",
           "shipping_credential_pe": "DNI/RUC/CE"
         }
+      },
+      "payment": {
+        "gift_card_wrapper": {
+          "add_label": "სასაჩუქრე ბარათის დამატება",
+          "manage_label": "სასაჩუქრე ბარათების მართვა"
+        },
+        "gift_card_store_credit": {
+          "add_label": "დაამატეთ სასაჩუქრე ბარათი ან მაღაზიის კრედიტი",
+          "manage_label": "გიფთ ბარათების ან მაღაზიის კრედიტის მართვა"
+        },
+        "gift_card_checkbox_label": "გიფთ-ბარათის გამოყენება",
+        "custom_onsite_payment_method_modal": {
+          "title": "გადახდის დადასტურება ადგილზე"
+        },
+        "markets_pro_disclaimer_label": "შეკვეთის განთავსებით, თქვენ ეთანხმებით შესყიდვას Global-e-სგან, როგორც ჩანაწერის გამყიდველისგან, Global-e-ის %{markets_pro_terms} და %{privacy_policy} შესაბამისად, და თქვენი ინფორმაციის გაზიარებას %{shop_name}-თან.",
+        "markets_pro_disclaimer_terms_and_conditions": "წესები და პირობები",
+        "markets_pro_disclaimer_privacy_policy": "კონფიდენციალურობის პოლიტიკა",
+        "markets_pro_disclaimer_terms_and_conditions_title": "ჩანაწერის გამყიდველის წესები და პირობები",
+        "markets_pro_disclaimer_privacy_policy_title": "ჩანაწერების კომერციული აგენტის კონფიდენციალურობის პოლიტიკა",
+        "purchase_order_number": {
+          "title": "შეკვეთის ნომერი",
+          "label": "შეკვეთის ნომერი (არასავალდებულო)"
+        },
+        "alternative_payment_currency_total_notice": "შენიშვნა: თქვენ ჩამოგეჭრებათ %{amount_due}.",
+        "alternative_payment_currency_total_manual_payment_notice": "შენიშვნა: კონვერტირებული ჯამური თანხა არის %{amount_due}.",
+        "waiting_on_taxes_message": "თუ თქვენი გადასახადები მომდევნო რამდენიმე წამში არ დაითვლება, განაახლეთ გვერდი.",
+        "waiting_on_taxes_notice": "გადასახადების გამოთვლა",
+        "payment_method": "გადახდის მეთოდი",
+        "payment_method_rollup_accessibility_label": "გადახდის მეთოდის პარამეტრები",
+        "expired_payment_method": "არჩეული გადახდის მეთოდის ვადა ამოიწურა",
+        "payment_method_update_failed": "გადახდის მეთოდის განახლება ვერ მოხერხდა.",
+        "payment_method_incompatible_with_payment_terms": "გადახდის მეთოდი შეუთავსებელია გადახდის პირობებთან.",
+        "proposed_gateway_unavailable": "შემოთავაზებული გადახდის კარიბჭე მიუწვდომელია",
+        "pay_in_installments_split_pay_short": "4 გადახდა %{amount}-ის ოდენობით",
+        "gift_cards_unavailable": "თქვენი სასაჩუქრე ბარათის გამოყენება ამ შეკვეთისთვის აღარ არის შესაძლებელი და ის ამოღებულია.",
+        "payment_flexibility_terms_id_mismatch": "გადახდის მოქნილობის პირობების ID შეუთავსებლობა",
+        "payment_option": {
+          "accessibility_label": "აირჩიეთ გადახდის მეთოდი"
+        },
+        "bank_account_type": {
+          "checking": "ვამოწმებ",
+          "savings": "დაზოგვა"
+        },
+        "new_bank_account_disclaimer": "თქვენი შეკვეთის დასრულებით, თქვენ აძლევთ უფლებას %{shop_name}-ს, რომ მოახდინოს ქვემოთ მოცემული ანგარიშიდან თანხის დებეტირება ACH-ის საშუალებით, ნაჩვენები ოდენობითა და დროს.",
+        "bank_account_disclaimer": "ACH-გადახდების დამუშავებას, შესაძლოა, დასჭირდეს 4 სამუშაო დღე.",
+        "bank_account_choose": "აირჩიეთ ანგარიში შესყიდვის უსაფრთხოდ დასასრულებლად",
+        "bank_account_connect_another": "სხვა საბანკო ანგარიშის დაკავშირება",
+        "bank_account_connect": "ბანკის ანგარიშის დაკავშირება",
+        "bank_account_missing": "საბანკო ანგარიში აუცილებლად უნდა იყოს დაკავშირებული",
+        "bank_account_generic_error": "ბანკის ანგარიშის დამატება ვერ მოხერხდა. სცადეთ მოგვიანებით.",
+        "separate_payments_label": "თქვენი პროდუქტები რამდენიმე მაღაზიიდან არის. თანხა ჩამოგეჭრებათ %{separate_payments_link}.",
+        "separate_payments_text": "ცალკე გადახდები",
+        "payments": "გადახდები",
+        "add_payment_method": "გადახდის მეთოდის დამატება",
+        "add_new_payment_method": "ახალი გადახდის მეთოდის დამატება",
+        "choose_new_payment_method": "აირჩიეთ გადახდის ახალი მეთოდი",
+        "multiple_primary_payment_not_allowed": "გადახდის არასწორი მეთოდები",
+        "vault_for_payment_later": {
+          "pay_button_label": "შეკვეთის განთავსება",
+          "notice": "თანხა ახლა არ ჩამოგეჭრებათ. გადახდის გაგრძელებით თქვენ ეთანხმებით, რომ თქვენი შეკვეთის დამუშავებისას გადახდის მეთოდით თანხა ჩამოიჭრება."
+        }
+      },
+      "billing": {
+        "billing_address_title": "კანონპროექტი",
+        "billing_address_rollup_accessibility_label": "გადახდა ოფციების სახით",
+        "same_as_shipping": "იგივე რაც მიწოდების მისამართი",
+        "add_address": "გამოიყენეთ სხვა მისამართი",
+        "edit": "შეცვლა",
+        "delete": "წაშლა",
+        "address_more": "მეტი მოქმედება ამ მისამართისთვის",
+        "address_edit": "მისამართის რედაქტირება",
+        "address_delete": "მისამართის წაშლა",
+        "address_confirm": "დარწმუნებული ხართ, რომ გსურთ ამ მისამართის წაშლა თქვენი ანგარიშიდან?",
+        "address_form": {
+          "add_address": "მისამართის დამატება",
+          "save": "შენახვა",
+          "cancel": "გაუქმება"
+        }
+      },
+      "company_location": {
+        "location_title": "კომპანიის ადგილმდებარეობა",
+        "location_rollup_accessibility_label": "კომპანიის ადგილმდებარეობის ვარიანტები"
+      },
+      "payment_summary": {
+        "gift_card_current_balance_notice": "მიმდინარე ბალანსი %{amount}",
+        "credit_card_expires_on_notice": "ვადა იწურება: %{month}/%{year}",
+        "express_payment_gateway_label": "გამოხატვა",
+        "manual_payment_gateway_label": "სახელმძღვანელო",
+        "billing_address_title": "ბილინგის მისამართი",
+        "free_label": "უფასო"
+      },
+      "field_errors": {
+        "handle_phone_invalid": "შეიყვანეთ ვალიდური ტელეფონის ნომერი",
+        "handle_email_invalid": "შეიყვანეთ ვალიდური ელფოსტა",
+        "email_invalid": "შეიყვანეთ ვალიდური ელფოსტა",
+        "email_or_phone_blank": "შეიყვანეთ ელფოსტა ან ტელეფონის ნომერი",
+        "email_or_phone_invalid": "შეიყვანეთ ვალიდური ელფოსტა ან მობილური ტელეფონის ნომერი",
+        "address_first_name_blank": "შეიყვანეთ სახელი",
+        "address_first_name_too_long": "სახელი ძალიან გრძელია (მაქსიმუმი 255 სიმბოლოა)",
+        "address_first_name_contains_emojis": "სახელი არ შეიძლება შეიცავდეს ემოჯის",
+        "address_first_name_contains_html_tags": "სახელის ველი არ უნდა შეიცავდეს HTML თეგებს.",
+        "address_first_name_contains_url": "სახელი არ უნდა შეიცავდეს URL-ს",
+        "address_first_name_contains_mathematical_symbols": "სახელი არ შეიძლება შეიცავდეს მათემატიკურ სიმბოლოებს",
+        "address_last_name_blank": "შეიყვანეთ გვარი",
+        "address_last_name_too_long": "გვარი ძალიან გრძელია (მაქსიმუმ 255 სიმბოლო)",
+        "address_last_name_contains_emojis": "გვარი არ შეიძლება შეიცავდეს ემოჯის",
+        "address_last_name_contains_html_tags": "გვარი არ შეიძლება შეიცავდეს HTML თეგებს.",
+        "address_last_name_contains_url": "გვარი არ შეიძლება შეიცავდეს URL-ს",
+        "address_last_name_contains_mathematical_symbols": "გვარი არ შეიძლება შეიცავდეს მათემატიკურ სიმბოლოებს",
+        "address_address1_blank": "შეიყვანეთ მისამართი",
+        "address_address1_too_long": "პირველი მისამართის ხაზი ძალიან გრძელია (მაქსიმუმი 255 სიმბოლოა)",
+        "address_address1_contains_emojis": "მისამართი1 არ შეიძლება შეიცავდეს ემოჯის",
+        "address_address1_contains_html_tags": "მისამართი1 არ შეიძლება შეიცავდეს HTML ტეგებს.",
+        "address_address1_contains_mathematical_symbols": "პირველი მისამართის ველში არ შეიძლება იყოს მათემატიკური სიმბოლოები",
+        "address_street_name_blank": "შეიყვანეთ ქუჩის სახელი",
+        "address_street_name_too_long": "ქუჩა ძალიან გრძელია (მაქსიმუმია {{count}} სიმბოლო)",
+        "address_street_name_contains_emojis": "ქუჩა ვერ შეიცავს ემოჯებს",
+        "address_street_name_contains_html_tags": "ქუჩა ვერ შეიცავს HTML ტეგებს.",
+        "address_street_name_contains_mathematical_symbols": "ქუჩა არ შეიძლება შეიცავდეს მათემატიკურ სიმბოლოებს",
+        "address_street_number_blank": "შეიყვანეთ შენობის ნომერი",
+        "address_street_number_too_long": "შენობის ნომერი ძალიან გრძელია (მაქსიმუმ {{count}} სიმბოლოა)",
+        "address_street_number_contains_emojis": "შენობის ნომერი არ უნდა შეიცავდეს ემოჯის.",
+        "address_street_number_contains_html_tags": "შენობის ნომერი არ უნდა შეიცავდეს HTML თეგებს.",
+        "address_street_number_contains_mathematical_symbols": "შენობის ნომერი არ უნდა შეიცავდეს მათემატიკურ სიმბოლოებს",
+        "address_line2_blank": "შესვლა ბინაში, ლუქსში და ა.შ.",
+        "address_line2_too_long": "მისამართის მეორე ხაზი ძალიან გრძელია (მაქსიმუმია {{count}} სიმბოლო)"
       }
     }
   },
