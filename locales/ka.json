@@ -1412,7 +1412,102 @@
         "attempted_delivery_local_title": "ვერ განხორციელდა მიწოდება",
         "attempted_delivery_local_description_html": "თქვენი შეკვეთის მოწოდება ვერ მოხერხდა. მიწოდების ხელახლა დასაგეგმად, %{contact_us}.",
         "delivered": "მიწოდებულია",
-        "delivered_title": "თქვენი შეკვეთა მიწოდებულია."
+        "delivered_title": "თქვენი შეკვეთა მიწოდებულია.",
+        "title": "გმადლობთ შეძენისთვის!",
+        "confirmation_email_sent_text": "დამადასტურებელი წერილი გაიგზავნა შემდეგ ელფოსტაზე: %{email}",
+        "return_to_store_link_label": "განაგრძეთ ყიდვა",
+        "print_link_label": "ქვითრის ამობეჭდვა",
+        "payment_information_title": "გადახდის ინფორმაცია",
+        "shipping_information_title": "მიწოდების ინფორმაცია",
+        "page_title": "გმადლობთ, %{display_name}!",
+        "page_title_no_name": "გმადლობთ!",
+        "purchase_order_number_title": "შეკვეთის ნომერი #%{purchase_order_number}",
+        "cancelled_page_title": "შეკვეთა გაუქმებულია",
+        "failed_pending_payment_page_title": "თქვენს გადახდასთან დაკავშირებით პრობლემაა",
+        "customer_information_title": "შეკვეთის დეტალები",
+        "contact_information_title": "საკონტაქტო ინფორმაცია",
+        "billing_address_title": "ბილინგის მისამართი",
+        "cashback_notice": "ქეშბექს 30 დღის შემდეგ მიიღებთ.",
+        "company_location_title": "ადგილმდებარეობა",
+        "shipping_address_title": "გამგზავნის მისამართი",
+        "shipping_address_map_title": "Google რუკა, რომელიც აჩვენებს მიწოდების მისამართის ზუსტ ადგილმდებარეობას: %{address}",
+        "payment_method_title": "გადახდის მეთოდი",
+        "payment_method_not_charged": "არ ჩაირთო",
+        "shipping_method_title": "გადაზიდვის მეთოდი",
+        "tracking_number": "თრექინგ ნომერი:",
+        "company_tracking_number": "კომპანია %{company}-ს თრექინგის ნომერი:",
+        "estimated_arrival": "მიტანის სავარაუდო თარიღი: ",
+        "estimated_delivery": "მიწოდების სავარაუდო დრო:",
+        "re-order": "იგივე ერთეულები გადაალაგეთ",
+        "confirmed": "დადასტურებულია",
+        "confirmed_items_count": "%{total_count}-დან %{confirmed_count} ერთეული დადასტურებულია",
+        "items_fulfilled_by_store": {
+          "one": "თქვენ მიერ შეძენილი ნივთები მიღებული იქნება %{remote_shop_name}-დან.",
+          "other": "ნივთები, რომლებიც შეიძინეთ, სხვა მაღაზიებიდან იქნება."
+        },
+        "gift_card_confirmation_by_text": "თუ ვერ მიიღეთ, თავიდან გამოაგზავნეთ შეტყობინება ან დაგვიკავშირდით.",
+        "gift_card_confirmation_by_email": "თუ არ მიგიღიათ, თავიდან გამოაგზავნეთ ელფოსტა ან დაგვიკავშირდით.",
+        "gift_card_title": "სასაჩუქრე ბარათები",
+        "resend_gift_cards": "სასაჩუქრე ბარათების თავიდან გამოგზავნა",
+        "thank_you_title": "თქვენი შეკვეთა დადასტურებულია",
+        "thank_you_title_payment": "თქვენი გადახდა დადასტურებულია",
+        "thank_you_title_review": "თქვენი შეკვეთა განსახილველად გადაიგზავნა",
+        "thank_you_title_payments_app_pending_default": "თქვენი გადახდა მუშავდება",
+        "thank_you_title_payments_app_pending_buyer_action_required": "თქვენი შეკვეთა მიღებულია",
+        "thank_you_title_payments_app_failed_pending_payment": "თქვენი გადახდა ვერ დამუშავდა",
+        "thank_you_confirmed_with_email_description": {
+          "single_store": "დადასტურების წერილს მალე მიიღებთ",
+          "multi_store": "მალე თითოეული მაღაზიიდან მიიღებთ დამადასტურებელ ცალკეულ წერილებს."
+        },
+        "thank_you_confirmed_with_phone_description": {
+          "single_store": "დადასტურების შეტყობინებას მალე მიიღებთ",
+          "multi_store": "თითოეული მაღაზიიდან დადასტურების ცალკე შეტყობინებებს მალე მიიღებთ."
+        },
+        "thank_you_confirmed_with_email_and_phone_description": {
+          "single_store": "დადასტურების წერილს მალე მიიღებთ",
+          "multi_store": "მალე თითოეული მაღაზიიდან მიიღებთ დამადასტურებელ ცალკეულ წერილებს."
+        },
+        "thank_you_confirmed_order_with_email": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
+        "thank_you_confirmed_order_with_phone": "შეკვეთის ნომრის შემცველ დადასტურების შეტყობინებას მალე მიიღებთ.",
+        "thank_you_confirmed_order_with_email_and_phone": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
+        "thank_you_confirmed_orders_with_email": "თქვენი შეკვეთის ნომრების შესახებ დადასტურების ცალკეულ წერილებს მალე მიიღებთ",
+        "thank_you_confirmed_orders_with_phone": "თქვენ მალე მიიღებთ ცალკე დადასტურების შეტყობინებებს თქვენი შეკვეთის ნომრებით",
+        "thank_you_confirmed_orders_with_email_and_phone": "თქვენი შეკვეთის ნომრების შესახებ დადასტურების ცალკეულ წერილებს მალე მიიღებთ",
+        "thank_you_confirmed_order_with_email_payment": "თქვენ გადაიხადეთ თქვენი შეკვეთისთვის %{date}.",
+        "thank_you_confirmed_order_with_phone_payment": "თქვენ გადაიხადეთ თქვენი შეკვეთისთვის %{date}.",
+        "thank_you_confirmed_order_with_email_and_phone_payment": "თქვენ გადაიხადეთ თქვენი შეკვეთისთვის %{date}.",
+        "thank_you_confirmed_order_with_email_pick_up": "თქვენ მიიღებთ ელფოსტას, როცა თქვენი შეკვეთა მზად იქნება ასაღებად.",
+        "thank_you_confirmed_order_with_phone_pick_up": "შეტყობინებას მიიღებთ, როდესაც თქვენი შეკვეთა ასაღებად მზად იქნება.",
+        "thank_you_confirmed_order_with_email_and_phone_pick_up": "თქვენ მიიღებთ ელფოსტას, როცა თქვენი შეკვეთა მზად იქნება ასაღებად.",
+        "thank_you_confirmed_order_with_missing": "შეკვეთის დადასტურების მისაღებად დაგვიკავშირდით ელექტრონული ფოსტით ან ტელეფონით.",
+        "thank_you_confirmed_order_with_missing_payment": "შეკვეთის დადასტურების მისაღებად დაგვიკავშირდით ელექტრონული ფოსტით ან ტელეფონით.",
+        "thank_you_confirmed_order_with_missing_pick_up": "შეკვეთის დადასტურების მისაღებად დაგვიკავშირდით ელექტრონული ფოსტით ან ტელეფონით.",
+        "thank_you_confirmed_order_with_draft": "ჩვენ შეგატყობინებთ, თუ დაგვჭირდება დამატებითი ინფორმაცია ან როდესაც თქვენი შეკვეთა დადასტურდება.",
+        "thank_you_confirmed_order_with_draft_payment": "ჩვენ შეგატყობინებთ, თუ დაგვჭირდება დამატებითი ინფორმაცია ან როდესაც თქვენი შეკვეთა დადასტურდება.",
+        "thank_you_confirmed_order_with_draft_pick_up": "ჩვენ შეგატყობინებთ, თუ დაგვჭირდება დამატებითი ინფორმაცია ან როდესაც თქვენი შეკვეთა დადასტურდება.",
+        "thank_you_unconfirmed_items_heading": {
+          "one": "1 პოზიცია დაუდასტურებელია",
+          "other": "ზოგიერთი პოზიცია დაუდასტურებელია"
+        },
+        "thank_you_unconfirmed_items_description": {
+          "one": "ამაში გადახდა არ დაგჭირვებიათ",
+          "other": "ეს თანხები არ ჩამოგჭრიათ."
+        },
+        "thank_you_item_label": {
+          "one": "%{count} ერთეული",
+          "other": "%{count} ელემენტი"
+        },
+        "thank_you_from_shop": "%{shop_name}-დან",
+        "thank_you_from_other_store": "სხვა მაღაზიიდან",
+        "thank_you_payments_app_failed_pending_payment": "თქვენი შეკვეთის თანხა არ ჩამოგჭრიათ. დაბრუნდით კალათაში, რათა გადახედოთ თქვენს შეკვეთას და ხელახლა გადაიხადოთ.",
+        "thank_you_payments_app_failed_pending_payment_payment": "თქვენი შეკვეთის თანხა არ ჩამოგჭრიათ. დაბრუნდით კალათაში, რათა გადახედოთ თქვენს შეკვეთას და ხელახლა გადაიხადოთ.",
+        "thank_you_payments_app_failed_pending_payment_pick_up": "თქვენი შეკვეთის თანხა არ ჩამოგჭრიათ. დაბრუნდით კალათაში, რათა გადახედოთ თქვენს შეკვეთას და ხელახლა გადაიხადოთ.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing": "შეკვეთის დადასტურების მისაღებად დაგვიკავშირდით ელექტრონული ფოსტით ან ტელეფონით.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing_payment": "შეკვეთის დადასტურების მისაღებად დაგვიკავშირდით ელექტრონული ფოსტით ან ტელეფონით.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing_pick_up": "შეკვეთის დადასტურების მისაღებად დაგვიკავშირდით ელექტრონული ფოსტით ან ტელეფონით.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_payment": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_pick_up": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ."
       },
       "units": {
         "item": "პუნქტი"
@@ -1883,6 +1978,31 @@
         "location_nearby_other_items": {
           "one": "თქვენი ნივთებით ახლომახლო %{count} ლოკაციაა"
         }
+      },
+      "payment_gateway": {
+        "fixed_payment_label": "თქვენი გადახდის ვადაა {{dueDate}}.",
+        "generic_payment_terms": "თქვენი პირობებია {{translatedName}}. გადახდის ვადაა {{dueDate}}.",
+        "login_prompt": {
+          "no_access": {
+            "message": "{{logIn}} ანგარიშში, რომელსაც აქვს წვდომა ამ მდებარეობაზე, რათა დაამატოთ ან გამოიყენოთ შენახული გადახდის მეთოდები.",
+            "link": "შესვლა"
+          }
+        },
+        "direct_payment_terms": "თქვენი გადახდის პირობებია {{translatedName}}. თქვენს ბარათზე თანხა ჩამოიჭრება {{dueDate}}.",
+        "fixed_direct_payment_terms": "თქვენი ბარათიდან თანხა ჩამოიჭრება {{dueDate}}.",
+        "order_due_on_fulfillment_choose_later": "თქვენი გადახდის ვადა დადგება შეკვეთის შესრულებისთანავე.",
+        "order_due_on_fulfillment_payment": "თქვენი ბარათიდან თანხა ჩამოიჭრება შეკვეთის შესრულების შემდეგ.",
+        "order_due_on_receipt_choose_later": "თქვენი გადახდის ვადა დადგება მიღებისთანავე.",
+        "order_deposit_due_now": "{{depositAmount}} გადასახდელია დღეს. ბალანსი {{translatedName}} პირობებითაა და გადასახდელია {{dueDate}}-მდე.",
+        "order_deposit_due_on_fulfillment": "{{depositAmount}} გადასახდელია დღეს. დარჩენილი თანხა გადასახდელი იქნება შეკვეთის შესრულებისთანავე.",
+        "order_deposit_due_on_receipt": "{{depositAmount}} გადასახდელია დღეს. დანარჩენი თანხა მოგვიანებით იქნება გადასახდელი.",
+        "order_deposit_due_on_fixed_date": "{{depositAmount}} გადასახდელია დღეს. დანარჩენი თანხა გადასახდელი იქნება {{dueDate}}.",
+        "draft_order_payment_due_later_no_terms": "თქვენი გადახდის ვადა დადგება შეკვეთის დადასტურებისთანავე.",
+        "draft_order_payment_due_later_no_terms_payment_selected": "თქვენი ბარათიდან თანხა ჩამოიჭრება შეკვეთის დადასტურების შემდეგ.",
+        "draft_order_payment_due_later_terms": "თქვენ იქნებით {{translatedName}}-ის პირობებზე თქვენი შეკვეთის დადასტურების შემდეგ.",
+        "draft_order_payment_due_on_fulfillment": "თქვენი გადახდის ვადა დადგება შეკვეთის დადასტურების და შესრულების შემდეგ.",
+        "draft_order_deposit_due_later": "{{depositAmount}} გადასახდელი იქნება შეკვეთის დადასტურებისას. ნაშთი იქნება {{translatedName}} პირობებით.",
+        "draft_order_deposit_due_on_fulfillment": "{{depositAmount}} გადასახდელი იქნება შეკვეთის დადასტურებისას. დარჩენილი თანხა გადაიხდება შეკვეთის შესრულების შემდეგ."
       }
     },
     "pagination": {
