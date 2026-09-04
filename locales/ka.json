@@ -723,7 +723,16 @@
         "split_shipping_option_custom": "მორგება",
         "add_shipping_address": "დაამატეთ მიწოდების მისამართი",
         "add_new_delivery_address": "ახალი მიწოდების მისამართის დამატება",
-        "choose_new_address": "აირჩიეთ ახალი მისამართი"
+        "choose_new_address": "აირჩიეთ ახალი მისამართი",
+        "title": "გადაზიდვა",
+        "delivery_title": "მიწოდება",
+        "shipping_method_title": "გადაზიდვის მეთოდი",
+        "shipping_method_rollup_accessibility_label": "მიწოდების მეთოდის არჩევანი",
+        "shipping_method_one_time_purchase_group_title": "ერთჯერადი შენაძენი",
+        "shipping_method_first_shipment_group_title": {
+          "one": "პირველი გადაზიდვა",
+          "other": "პირველი ტვირთები"
+        }
       },
       "localized_fields": {
         "additional_information": {
@@ -1000,7 +1009,128 @@
         "payment_due_label": "გადასახდელი თანხა",
         "vat_label_html": "გადასახადების ჩათვლით %{amount}",
         "duties_included_label": "ფასი მოიცავს გადასახადებსა და მოსაკრებლებს. მიწოდება უფასოა.",
-        "discount_and_gift_card_savings_notice": "ფასდაკლებების %{discount_amount}-სა და სასაჩუქრე ბარათების %{gift_card_amount}-ის გათვალისწინებით"
+        "discount_and_gift_card_savings_notice": "ფასდაკლებების %{discount_amount}-სა და სასაჩუქრე ბარათების %{gift_card_amount}-ის გათვალისწინებით",
+        "discount_savings_notice": "ფასდაკლებების %{discount_amount}-ის შემდეგ",
+        "gift_card_savings_notice": "ვაუჩერებში %{gift_card_amount}-ის შემდეგ",
+        "cost_table_title": "ხარჯების შეჯამება",
+        "cost_table_item_column_header": "საქონელი",
+        "cost_table_value_column_header": "ღირებულება",
+        "description_label": "აღწერა",
+        "price_label": "ფასი",
+        "price_per_item": {
+          "accessibility_label": "%{price} ერთეულზე",
+          "label": "%{price}/ცალი"
+        },
+        "quantity_label": "რაოდენობა",
+        "product_change_label": "შეცვლა",
+        "product_image_label": "პროდუქტის სურათი",
+        "product_image_quantity_label": "რაოდენობა",
+        "scroll_order_summary": "მეტი ნივთის სანახავად გადაფურცლეთ",
+        "expand_order_summary_short": "ჩვენება",
+        "collapse_order_summary_short": "დამალვა",
+        "original_price": "საწყისი ფასი",
+        "sale_price": "ფასიანი აქცია",
+        "compare_at_sale": "გაყიდვა (%{sale_amount})",
+        "total_updated_label": "განახლებული ჯამური ფასი:",
+        "order_total_updated_label": "განახლებული ჯამი",
+        "total_already_paid_label": "გადახდილია",
+        "unit_price": {
+          "accessible_separator": "ერთეულზე",
+          "content_html": "%{price}%{accessible_separator}%{per_unit}",
+          "per_item": {
+            "single": "თითო %{price}",
+            "one": "%{price} %{count} ერთეულზე",
+            "other": "%{price} / %{count} ერთეულზე"
+          },
+          "per_unit": {
+            "single": "%{ფასი}/%{ერთეული}",
+            "plural": "%{price}/%{count}%{unit}"
+          }
+        },
+        "gift_card_ending": "სასაჩუქრე ბარათი, რომელიც მთავრდება %{last_characters}-ით",
+        "estimated_tax_label": "სავარაუდო გადასახადი",
+        "multiple_shipping_lines_label": "მიწოდების ჯამური ღირებულება",
+        "recurring_subtotal_label": "განმეორებადი საერთო ჯამი",
+        "recurring_total_label": "განმეორებადი ჯამი",
+        "recurring_total_tooltip": "არ შეიცავს მიწოდების, გადასახადის, მოსაკრებლებისა ან მოქმედ ფასდაკლებებს.",
+        "confirmation_number_label": "დადასტურება #%{confirmation_number}",
+        "higher_value_discount_applied": "<strong style=\"text-transform:uppercase\">%{code}</strong> ვერ იქნება გამოყენებული თქვენს არსებულ ფასდაკლებებთან ერთად.",
+        "percent_off_shipping": "მიტანის სერვისზე %{percent}% ფასდაკლება",
+        "amount_off_shipping": "მიწოდებაზე %{amount} ფასდაკლება",
+        "deferred_payment_info": {
+          "title": "გადასახადი %{amount_due} სრულად უნდა იქნეს გადახდილი %{due_at} რიცხვამდე.",
+          "description_html": "თქვენს შეკვეთასთან დაკავშირებული შეკითხვების შემთხვევაში, %{contact_us}.",
+          "paid_today": "სულ გადახდილი დღეს",
+          "paid_today_next": "დღეს გადახდილია",
+          "due_on_fulfillment_title": "%{amount_due} გადახდა ვადაში შესრულებისთანავეა",
+          "due_on_receipt_title": "გადახდა %{amount_due} მიღებისთანავე სრულდება"
+        },
+        "deferred_balance_info": {
+          "title": "{{amount_due}}-ის ბალანსი გადასახდელია {{due_at}}-თვის",
+          "due_on_fulfillment_title": "{{amount_due}}-ის ბალანსი გადასახდელია შესრულებისთანავე"
+        },
+        "payment_terms_totals": {
+          "due_today": "სულ გადასახდელი დღეს",
+          "due_today_next": "დღეს ასრულდება",
+          "due_later": "სულ გადასახდელი %{due_at}",
+          "due_on_fulfillment": "სრული გადასახადი შესრულების შემდეგ",
+          "due_on_fulfillment_next": "შესრულებისთანავე.",
+          "due_on_receipt": "სულ გადასახდელი ქვითრის მიხედვით",
+          "due_later_checkout_to_draft": "სულ გადასახდელი მოგვიანებით",
+          "total_paid": "ჯამური გადახდილი თანხა"
+        },
+        "maximum_discount_code_limit_reached": "თქვენ მიაღწიეთ ფასდაკლების კოდების მაქსიმალურ რაოდენობას. წაშალეთ არსებული კოდი, რათა გამოიყენოთ <strong style=\"text-transform:uppercase\">%{code}</strong>.",
+        "discount_code_application_failed": "<strong style=\"text-transform:uppercase\">%{code}</strong> ამჟამად არ მუშაობს. დაგვიკავშირდით დახმარებისთვის.",
+        "due_on_fulfillment": "შესრულებისთანავე.",
+        "gift_card_masked": "•••• %{last_characters}",
+        "subscriptions": "გამოწერები",
+        "duties_label": "მოვალეობები",
+        "duties_and_taxes_label": "მოსაკრებლები და გადასახადები",
+        "error_duties_tooltip": "ეს შეკვეთა იგზავნება სხვა ქვეყნიდან, ამიტომ მიწოდებისას შესაძლოა დაგეკისროთ მოსაკრებელი და გადასახადები.",
+        "may_be_charged_on_delivery": "შეიძლება ჩამოიჭრას მიტანისას",
+        "total_updated_label_with_price": "განახლებული სრული ფასი: %{totalPrice}",
+        "updated_shipping_method": "განახლებული მიწოდების მეთოდი: %{shipping_method}",
+        "recurring_payments": "განმეორებადი გადახდები",
+        "recurring_total_multiple_label": "ამ შეკვეთას განმეორებითი გადასახადი აქვს მრავალი ერთეულისთვის",
+        "deferred_total_due_date_label": "Total due {{date}}",
+        "deferred_total_due_date_label_next": "ვადა: %{date}",
+        "full_price": "სრული ფასი: %{price}",
+        "custom_discount": "პერსონალური ფასდაკლება",
+        "expand_component_information": {
+          "one": "აჩვენე %{count} ნივთი",
+          "other": "აჩვენე %{count} ელემენტი"
+        },
+        "collapse_component_information": {
+          "one": "დამალვა %{count} ელემენტის",
+          "other": "დამალვა %{count} ელემენტის"
+        },
+        "component_quantity_title": "%{quantity} × %{product_title}",
+        "discount_discovery": {
+          "add_code": "ფასდაკლების დამატება",
+          "back_to_finalize_order": "შეკვეთის დასასრულებლად დაბრუნება",
+          "merchandise_quantity_label": {
+            "one": "%{count} ერთეული",
+            "other": "%{count} ელემენტი"
+          }
+        },
+        "alternative_payment_currency_total": "დარიცხული: %{amount_due}",
+        "alternative_payment_currency_chinese_yuan": "დაადასტურეთ საბოლოო CNY-ის ჯამი %{wallet} აპში.",
+        "lpm": {
+          "wechat_pay": {
+            "checkout_disclosure": "დაადასტურეთ იუანის საბოლოო რაოდენობა WeChat აპში",
+            "checkout_disclosure_with_alternative_payment_currency": "%{shop_name} ამ გადახდას დაამუშავებს, როგორც %{amount_due} %{processing_currency}, რომელსაც WeChat გადააქცევს CNY-ად",
+            "checkout_disclosure_charged_in_cny": "%{shop_name} ამ გადახდას დაამუშავებს, როგორც %{amount_due} %{processing_currency}",
+            "post_purchase_disclosure": "იხილეთ CNY-ის ჯამური რაოდენობა WeChat-ში"
+          },
+          "alipay": {
+            "checkout_disclosure": "დაადასტურეთ იუანის საბოლოო რაოდენობა Alipay აპლიკაციაში",
+            "checkout_disclosure_with_alternative_payment_currency": "%{shop_name} ამ გადახდას დაამუშავებს, როგორც %{amount_due} %{processing_currency}, რასაც Alipay გადააქცევს CNY-ად.",
+            "checkout_disclosure_charged_in_cny": "%{shop_name} ამ გადახდას დაამუშავებს, როგორც %{amount_due} %{processing_currency}",
+            "post_purchase_disclosure": "ნახეთ CNY-ის ჯამური რაოდენობა Alipay-ში"
+          }
+        },
+        "pay_merchant_label": "გადაიხადეთ %{merchant_name}-ს",
+        "discount_applies_to_subscription_items_only": "ეს ფასდაკლება ვრცელდება მხოლოდ სააბონენტო პროდუქტებზე"
       },
       "thank_you": {
         "thank_you_payments_app_pending_payment_description_default_with_email": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
@@ -1103,7 +1233,151 @@
         "attempted_delivery_local_description_html": "თქვენი შეკვეთის მოწოდება ვერ მოხერხდა. მიწოდების ხელახლა დასაგეგმად, %{contact_us}.",
         "delivered": "მიწოდებულია",
         "delivered_title": "თქვენი შეკვეთა მიწოდებულია."
+      },
+      "units": {
+        "item": "პუნქტი"
+      },
+      "memberships": {
+        "delivery_promise_unfulfillable": "მისამართი არ არის მხარდაჭერილი მიმდინარე წევრობისთვის.",
+        "items_split_across_locations_unsupported": "თქვენი შეკვეთისთვის Prime მიწოდება ხელმისაწვდომი არ არის. თქვენი მიწოდების ვარიანტები განახლდა."
+      },
+      "editor": {
+        "navigation": {
+          "store_logo_accessibility_label": "გადადით ონლაინ მაღაზიაში"
+        }
+      },
+      "tooltip": {
+        "accessibility_label_context": "მეტი ინფორმაცია %{context}-ის შესახებ",
+        "additional_payment_methods": "გადახდის დამატებითი მეთოდები"
+      },
+      "too_many_requests": {
+        "title": "გადახდის მცდელობა ბევრი იყო",
+        "body": "გთხოვთ, მოიცადოთ რამდენიმე წუთი და შემდეგ კვლავ სცადოთ თქვენი კალათიდან.",
+        "body_no_cart": "გთხოვთ, მოიცადოთ რამდენიმე წუთი და შემდეგ ისევ სცადოთ.",
+        "return_to_cart": "კალათაში დაბრუნება"
+      },
+      "required_extensions": {
+        "errors": {
+          "interaction_required": "გადახდის დასასრულებლად საჭიროა გაფართოების ურთიერთქმედება."
+        }
+      },
+      "taxes": {
+        "tax_details": "დამატებითი საგადასახადო დეტალები",
+        "vat_number": {
+          "field": {
+            "label": "დღგ-ის ნომერი (არასავალდებულო)",
+            "tooltip": "ამოწმებს დღგ-ის ნომერს და ავტომატურად იყენებს უკუდაბეგვრას შესაბამის შეკვეთებზე"
+          },
+          "add": "დაამატეთ დღგ-ის ნომერი",
+          "vaulted": "დღგ-ის ნომერი: %{number}",
+          "badge": "დღგ-ის ნომერი: %{number}",
+          "domestic_order": "უკუდაბეგვრისგან გათავისუფლება ვრცელდება მხოლოდ ევროკავშირის საზღვარგარეთულ შეკვეთებზე. ადგილობრივ შეკვეთებზე იბეგრება სტანდარტული დღგ.",
+          "status": {
+            "invalid_format": {
+              "at": "ავსტრიის დღგ ნომრები შეიცავს AT-ს და 9 სიმბოლოს",
+              "be": "ბელგიის დღგ-ის ნომრები შეიცავს BE-ს და 10 სიმბოლოს.",
+              "bg": "ბულგარეთის დღგ-ის ნომრები შეიცავს BG-ს და 9-10 სიმბოლოს",
+              "hr": "ხორვატიის დღგ-ის ნომრები შეიცავს HR-ს და 11 სიმბოლოს",
+              "cy": "კვიპროსის დღგ-ის ნომრები შეიცავს CY-ს და 9 სიმბოლოს.",
+              "cz": "ჩეხეთის რესპუბლიკის დღგ-ის საიდენტიფიკაციო ნომრები შეიცავს CZ-ს და 8-10 სიმბოლოს.",
+              "dk": "დანიის დღგ ნომრები შეიცავს DK-ს და 8 სიმბოლოს.",
+              "ee": "ესტონეთის დღგ-ის ნომრები შეიცავს „EE“-ს და 9 სიმბოლოს.",
+              "fi": "ფინეთის დღგ-ის ნომრები შეიცავს FI-ს და 8 სიმბოლოს",
+              "fr": "საფრანგეთის დღგ-ის ნომრები შეიცავს FR-ს და 11 სიმბოლოს.",
+              "de": "გერმანიის დღგ-ის ნომერი შედგება „DE“-სა და 9 სიმბოლოსგან.",
+              "gr": "საბერძნეთის დღგ-ის ნომერი შეიცავს EL-ს და 9 სიმბოლოს.",
+              "hu": "უნგრეთის დღგ ნომრები შეიცავს \"HU\"-ს და 8 სიმბოლოს",
+              "ie": "ირლანდიის დღგ-ის ნომრები შეიცავს „IE“-ს და 8-9 სიმბოლოს.",
+              "it": "იტალიის დღგ-ის ნომრები შეიცავს IT-ს და 11 სიმბოლოს",
+              "lv": "ლატვიის დღგ-ის ნომერი შედგება სიმბოლოებისგან LV და 11 ციფრისგან",
+              "lt": "ლიეტუვის დღგ-ის ნომრები შეიცავს LT-ს და 9-12 სიმბოლოს",
+              "lu": "ლუქსემბურგის დღგ-ის საიდენტიფიკაციო ნომერი შედგება სიმბოლოებისგან LU და 8 ციფრისგან.",
+              "mt": "მალტის დღგ-ის ნომერი შეიცავს MT-ს და 8 სიმბოლოს.",
+              "nl": "ნიდერლანდების დღგ-ის ნომრები შეიცავს NL-ს და 12 სიმბოლოს",
+              "pl": "პოლონეთის დღგ-ის ნომრები შეიცავს PL-ს და 10 სიმბოლოს.",
+              "pt": "პორტუგალიის დღგ-ის ნომრები შეიცავს PT-ს და 9 სიმბოლოს",
+              "ro": "რუმინეთის დღგ-ის ნომრები შეიცავს RO-ს და 10 სიმბოლოს.",
+              "sk": "სლოვაკეთის დღგ-ის ნომრები შეიცავს SK-ს და 10 სიმბოლოს.",
+              "si": "სლოვენიის დღგ-ის ნომრები შეიცავს SI-ს და 8 სიმბოლოს.",
+              "es": "ესპანეთის დღგ-ის ნომრები შეიცავს ES-ს და 9 სიმბოლოს",
+              "se": "შვედეთის დღგ-ის ნომერი შეიცავს SE-ს და 12 სიმბოლოს",
+              "gb": "გაერთიანებული სამეფოს დღგ-ის ნომრები შეიცავს GB-ს ან XI-ს და 5-12 სიმბოლოს."
+            },
+            "invalid_number": {
+              "at": "შეიყვანეთ ავსტრიის მოქმედი დღგ-ის ნომერი",
+              "be": "შეიყვანეთ ბელგიის მოქმედი დღგ-ის ნომერი",
+              "bg": "შეიყვანეთ ბულგარეთის დღგ-ის მოქმედი ნომერი",
+              "hr": "შეიყვანეთ ხორვატიის მოქმედი დღგ-ის ნომერი",
+              "cy": "შეიყვანეთ კვიპროსის დღგ-ის მოქმედი ნომერი",
+              "cz": "შეიყვანეთ ჩეხეთის მოქმედი დღგ-ის ნომერი",
+              "dk": "შეიყვანეთ დანიის დღგ-ის სწორი ნომერი",
+              "ee": "შეიყვანეთ ესტონეთის დღგ-ის სწორი ნომერი",
+              "fi": "შეიყვანეთ ფინეთის დღგ-ის სწორი ნომერი",
+              "fr": "შეიყვანეთ საფრანგეთის დღგ-ის მოქმედი ნომერი",
+              "de": "გერმანიის დღგ-ის სწორი ნომერი შეიყვანეთ",
+              "gr": "შეიყვანეთ საბერძნეთის დღგ-ის მოქმედი ნომერი",
+              "hu": "გთხოვთ, მიუთითოთ უნგრეთის დღგ-ის სწორი ნომერი",
+              "ie": "შეიყვანეთ ირლანდიის მოქმედი დღგ-ის ნომერი",
+              "it": "შეიყვანეთ იტალიის მოქმედი დღგ-ის ნომერი",
+              "lv": "შეიყვანეთ ლატვიის მოქმედი დღგ-ის ნომერი",
+              "lt": "შეიყვანეთ ლიეტუვის მოქმედი დღგ-ის ნომერი",
+              "lu": "შეიყვანეთ ლუქსემბურგის დღგ-ის სწორი ნომერი",
+              "mt": "შეიყვანეთ მალტის მოქმედი დღგ-ის ნომერი",
+              "nl": "შეიყვანეთ ნიდერლანდების დღგ-ის მოქმედი ნომერი",
+              "pl": "შეიყვანეთ პოლონეთის მოქმედი დღგ-ის ნომერი",
+              "pt": "შეიყვანეთ პორტუგალიის დღგ-ის მოქმედი ნომერი",
+              "ro": "შეიყვანეთ რუმინეთის მოქმედი დღგ-ის ნომერი",
+              "sk": "შეიყვანეთ სლოვაკეთის დღგ-ის მოქმედი ნომერი",
+              "si": "შეიყვანეთ სლოვენიის მოქმედი დღგ-ის ნომერი",
+              "es": "შეიყვანეთ ესპანეთის დღგ-ის სწორი ნომერი",
+              "se": "შეიყვანეთ შვედეთის დღგ-ის სწორი ნომერი",
+              "gb": "გთხოვთ, მიუთითოთ გაერთიანებული სამეფოს მოქმედი დღგ-ის ნომერი"
+            },
+            "service_unavailable": "ვალიდაციის სერვისი მიუწვდომელია",
+            "service_error": "ვალიდაციის სერვისი მიუწვდომელია"
+          },
+          "accessibility": {
+            "status": {
+              "validating": "დღგ-ის ნომრის ვალიდაცია მიმდინარეობს",
+              "valid": "დღგ-ის ნომერი ვალიდურია",
+              "applied": "დღგ-სგან გათავისუფლება გამოყენებულია",
+              "domestic": "დღგ-სგან გათავისუფლება არ არის გამოყენებული",
+              "invalid_number": "დღგ-სგან გათავისუფლება ვერ მოხერხდა",
+              "service_unavailable": "დღგ-სგან გათავისუფლების დადასტურება ვერ მოხერხდა",
+              "service_error": "დღგ-სგან გათავისუფლების დადასტურება ვერ მოხერხდა"
+            }
+          }
+        }
+      },
+      "address_management": {
+        "saved_with_store": "შენახულია ამ მაღაზიით"
       }
+    },
+    "pagination": {
+      "previous": "წინა",
+      "next": "შემდეგი"
+    },
+    "links": {
+      "powered_by_shopify": "Shopify-ის ტექნოლოგიით",
+      "learn_more": "შეიტყვეთ მეტი"
+    },
+    "feed": {
+      "more": "მეტი"
+    },
+    "attributes": {
+      "email": "ელფოსტა",
+      "password": "პაროლი",
+      "password_confirmation": "პაროლის დადასტურება",
+      "first_name": "სახელი",
+      "last_name": "გვარი",
+      "body": "სხეული",
+      "signature": "მისამართი"
+    },
+    "addresses": {
+      "zip_code": "საფოსტო ინდექსი",
+      "postal_code": "საფოსტო ინდექსი",
+      "postcode": "საფოსტო ინდექსი",
+      "pincode": "პინკოდი"
     }
   },
   "customer_accounts": {
