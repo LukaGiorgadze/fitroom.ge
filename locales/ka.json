@@ -645,7 +645,9 @@
         "add_tip": "ჩაამატეთ წვერი",
         "update_tip": "განაახლეთ რჩევა",
         "message": "გმადლობთ, ვაფასებთ.",
-        "preset_label": "%{tip_percent} %"
+        "preset_label": "%{tip_percent} %",
+        "no_tip_label": "არცერთი",
+        "not_available_with_spi": "მიუწვდომელია Shop Pay Installments-ით"
       },
       "shipping": {
         "loading_progressive_rates": "მეტი განაკვეთის ძიება…",
@@ -2371,7 +2373,20 @@
             "permission_not_allowed": "დაუშვით თქვენი მდებარეობის გაზიარება.",
             "permission_denied": "თქვენი მდებარეობის დადგენა ვერ მოხერხდა. სცადეთ ხელახლა."
           }
-        }
+        },
+        "location_is_currently_closed": "დაკეტილი",
+        "business_hours": "გახსნის საათები",
+        "no_business_hours": "გახსნის საათები არ არის ხელმისაწვდომი",
+        "open_twenty_four_hours": "ღიაა 24/7",
+        "title": "ასაღები პუნქტი",
+        "or": "ან",
+        "search_button": "ძიება",
+        "address_label": "მისამართი",
+        "selector_tabs": "გაცემის პუნქტის ამომრჩევი",
+        "selector_tab_map": "რუკა",
+        "selector_tab_list": "სია",
+        "could_not_resolve_address": "თქვენი მისამართი ვერ მოიძებნა. სცადეთ ხელახლა ან გამოიყენეთ სხვა მისამართი",
+        "no_pickup_points_near_you": "არ არის ასაღები პუნქტები არჩეული მისამართის მახლობლად"
       },
       "error_page": {
         "terminal": {
@@ -2741,6 +2756,163 @@
       "vaulted": {
         "change_button": "შეცვლა",
         "loading_section": "იტვირთება {{section}}…"
+      },
+      "open_graph_meta_tag": {
+        "title_with_products": {
+          "zero": "შეიძინეთ %{product_name}",
+          "one": "შეიძინეთ %{product_name} და კიდევ %{count} ნივთი",
+          "other": "შეიძინეთ %{product_name} და კიდევ %{count} სხვა პროდუქტი"
+        }
+      },
+      "subscriptions": {
+        "recurring_total_intervals": {
+          "day": {
+            "one": "დღე",
+            "other": "%{count} დღე"
+          },
+          "week": {
+            "one": "კვირა",
+            "other": "%{count} კვირა"
+          },
+          "month": {
+            "one": "თვე",
+            "other": "%{count} თვე"
+          },
+          "year": {
+            "one": "წელი",
+            "other": "%{count} წელი"
+          }
+        },
+        "recurring_totals": "%{total_price} ყოველ %{interval}",
+        "recurring_totals_with_initial_order_shipping_discount": "პირველი გადახდა %{total_price_with_discount}, შემდეგ %{recurring_total}",
+        "recurring_totals_with_policies": {
+          "first_cycles": {
+            "one": "პირველი გადახდა %{total_price}",
+            "other": "პირველი %{count} გადახდა, თითო %{total_price}"
+          },
+          "following_cycles": ", შემდეგ %{total_price} ყოველ %{interval}"
+        },
+        "recurring_totals_with_initial_order_shipping_discount_with_policies": {
+          "first_cycles": {
+            "one": ", შემდეგ %{count} გადახდა %{total_price}",
+            "other": ", შემდეგ %{count} გადახდა %{total_price} ოდენობით"
+          }
+        }
+      },
+      "customer_payment_methods": {
+        "page_title": "გადახდის მეთოდები",
+        "title": "გადახდის მეთოდები",
+        "update_card_button_label": "ბარათის განახლება",
+        "delete_customer_mandate": {
+          "generic_error": "თქვენი მოთხოვნის დამუშავებისას მოხდა შეცდომა.",
+          "success_message": "თქვენი გადახდის მეთოდი წარმატებით წაიშალა"
+        }
+      },
+      "throttle": {
+        "too_many_attempts": {
+          "message": "ზედმეტი მცდელობა",
+          "description": "რამდენიმე წუთში ისევ სცადეთ"
+        },
+        "line_to_check_out": "რიგში დგახართ გადახდის მიზნით",
+        "cart_summary_heading": "თქვენი კალათა",
+        "merchandise": {
+          "available": "ხელმისაწვდომია",
+          "sold_out": "ამოწურულია"
+        },
+        "inventory": {
+          "partial_inventory_banner": "თქვენი კალათის ნაწილი გაყიდულია და მისი შეძენა ანგარიშსწორებისას შეუძლებელი იქნება.",
+          "sold_out": {
+            "heading": "თქვენი კალათა დაცლილია",
+            "storefront_body": "დაბრუნდით მაღაზიაში საყიდლების გასაგრძელებლად",
+            "no_storefront_body": "სამწუხაროდ, პროდუქტი, რომლის შეძენის სურვილიც გაქვთ, უკვე აღარ არის ხელმისაწვდომი.",
+            "link": "მაღაზიაში დაბრუნება"
+          }
+        },
+        "title": "რიგი",
+        "time_to_checkout_title": "დათვალიერების დროა - {{shopName}}",
+        "estimated_wait_time": {
+          "calculating": "გამოთვლილი ლოდინის დროის დაანგარიშება",
+          "less_than_one": "სავარაუდო ლოდინის დრო: წუთზე ნაკლები",
+          "one": "სავარაუდო ლოდინის დრო: {{count}} წუთი",
+          "other": "მოლოდინის სავარაუდო დრო: {{count}} წუთი"
+        },
+        "last_checked": "(ბოლოს შემოწმდა: {{time}})",
+        "footer": {
+          "heading": "არ განაახლოთ ეს გვერდი, ის ავტომატურად განახლდება.",
+          "body": "თქვენს კალათაში არსებული ნივთები არ არის რეზერვირებული, სანამ არ დაასრულებთ შეკვეთის გაფორმებას."
+        }
+      },
+      "cart_checkout_validation": {
+        "runtime_error": "თქვენი მოთხოვნის დამუშავებისას შეცდომა მოხდა. დაუკავშირდით მაღაზიის მფლობელს."
+      },
+      "no_address_location": {
+        "title": "მისამართის გარეშე მდებარე ლოკაცია",
+        "header": "ამ მისამართისთვის მიწოდების მისამართი არ გაქვთ მითითებული",
+        "alt_header": "მიწოდების მისამართი აკლია",
+        "message": "დაგვიკავშირდით ამ ლოკაციის მისამართის დასამატებლად, რათა შეძლოთ შეკვეთის დასრულება.",
+        "email_us_button_label": "მოგვწერეთ ელფოსტა"
+      },
+      "shop_wallet": {
+        "title": "Shop Pay-ის საფულე",
+        "description": "აირჩიეთ, რისი გამოყენება გსურთ ამ შესყიდვისთვის.",
+        "loading": "მიმდინარეობს თქვენი Shop Pay საფულის ჩატვირთვა…",
+        "ready_status": "თქვენი Shop Pay საფულე მზადაა. აირჩიეთ გადახდის მეთოდი.",
+        "cancel": "გაუქმება",
+        "retry": "კიდევ სცადეთ",
+        "return_to_hatch": "დაბრუნება ლუქზე",
+        "choose_again": "აირჩიეთ თავიდან",
+        "payment_method": {
+          "heading": "გადახდის მეთოდი",
+          "expiry": "ვადის გასვლა {{expiry}}"
+        },
+        "shipping_address": {
+          "heading": "გამგზავნის მისამართი"
+        },
+        "confirm": {
+          "label": "არჩევანის დადასტურება",
+          "success_title": "არჩევანი დადასტურებულია",
+          "success_message": "არჩეული საფულის დეტალები მზადაა. ეს პროტოტიპი ჯერ არ აბრუნებს მათ პარტნიორ აპლიკაციაში.",
+          "retryable_error_title": "არჩევანი გაუზიარებელია",
+          "retryable_error_message": "ხელახლა სცადეთ საფულის არჩევის დადასტურება.",
+          "terminal_error_title": "საფულის დაკავშირება დასრულდა",
+          "terminal_error_message": "დაბრუნდი და Shop Pay ხელახლა გახსენი."
+        },
+        "cancelled": {
+          "title": "არჩევანი გაუქმებულია",
+          "message": "საფულის დეტალები არ გაზიარებულა და არც შენაძენი გაკეთებულა."
+        },
+        "empty": {
+          "title": "შენახული ბარათები არ არის",
+          "message": "ამ Shop Pay-ის საფულეში არ არის შენახული ბარათები."
+        },
+        "ineligible": {
+          "title": "არ არის შესაბამისი ბარათები",
+          "message": "შენახული ბარათებიდან ვერცერთი ვერ იქნება გამოყენებული ამ შენაძენისთვის."
+        },
+        "expired": {
+          "title": "საფულის სესია ვადაგასულია",
+          "message": "დაბრუნდით პარტნიორის აპლიკაციაში და თავიდან დაიწყეთ შესყიდვა."
+        },
+        "revoked": {
+          "title": "Shop Pay აღარ არის დაკავშირებული",
+          "message": "გაააქტიურეთ Shop Pay-ს ხელახლა პარტნიორ აპლიკაციაში, სანამ გააგრძელებთ."
+        },
+        "error": {
+          "title": "თქვენი Shop Pay საფულის ჩატვირთვა ვერ მოხერხდა",
+          "message": "დაუბრუნდით Hatch-ს და ხელახლა სცადეთ Shop Pay-ს გახსნა."
+        }
+      },
+      "order_errors": {
+        "creation_failure": "თქვენი შეკვეთის შექმნისას მოხდა შეცდომა. სცადეთ ხელახლა, ან დაგვიკავშირდით დამატებითი ინფორმაციისთვის.",
+        "network_failure": "თქვენი შეკვეთა ქსელური შეცდომის გამო ვერ განხორციელდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.",
+        "inventory_reservation_failure": "ზოგიერთი ნივთი უკვე აღარ არის მარაგში."
+      },
+      "session_errors": {
+        "session_not_unique": "თქვენი შეკვეთის დამუშავებისას მოხდა შეცდომა. მაღაზიაში დასაბრუნებლად განაახლეთ ეს გვერდი.",
+        "session_already_finished": "ეს შეკვეთა უკვე გაგზავნილია. ახალი შეკვეთის დასაწყებად შეგიძლიათ დაბრუნდეთ მაღაზიაში."
+      },
+      "artifact_errors": {
+        "artifact_dissatisfaction_without_violation": "თქვენი შეკვეთის დამუშავებისას მოხდა შეცდომა. სცადეთ რამდენიმე წუთში."
       }
     },
     "pagination": {
