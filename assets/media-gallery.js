@@ -2,6 +2,8 @@ import { Component } from '@theme/component';
 import { ThemeEvents, ZoomMediaSelectedEvent } from '@theme/events';
 import { StandardEvents, ProductSelectEvent } from '@shopify/events';
 
+let loadingRequestId = 0;
+
 /**
  * A custom element that renders a media gallery.
  *
@@ -41,17 +43,48 @@ export class MediaGallery extends Component {
   #handleProductSelect = (event) => {
     if (!(event.target instanceof Element) || event.target.closest('product-card')) return;
 
+    const requestId = String(++loadingRequestId);
+    /** @param {HTMLElement} gallery */
+    const finishLoading = (gallery) => {
+      if (gallery.dataset.loading !== requestId) return;
+
+      gallery.removeAttribute('data-loading');
+      gallery.removeAttribute('aria-busy');
+    };
+
+    this.dataset.loading = requestId;
+    this.setAttribute('aria-busy', 'true');
+
     event.promise
       .then(({ detail }) => {
-        if (!detail?.html) return;
+        if (!detail?.html) {
+          finishLoading(this);
+          return;
+        }
 
         const { html } = detail;
         const newMediaGallery = html.querySelector('media-gallery');
-        if (!newMediaGallery) return;
+        if (!(newMediaGallery instanceof HTMLElement)) {
+          finishLoading(this);
+          return;
+        }
+
+        newMediaGallery.dataset.loading = requestId;
+        newMediaGallery.setAttribute('aria-busy', 'true');
 
         this.replaceWith(newMediaGallery);
+
+        const image = newMediaGallery.querySelector('.product-media__image');
+
+        if (!(image instanceof HTMLImageElement) || image.complete) {
+          finishLoading(newMediaGallery);
+        } else {
+          image.addEventListener('load', () => finishLoading(newMediaGallery), { once: true });
+          image.addEventListener('error', () => finishLoading(newMediaGallery), { once: true });
+        }
       })
       .catch((error) => {
+        finishLoading(this);
         if (error?.name !== 'AbortError') console.warn('[media-gallery] Event promise rejected:', error);
       });
   };
