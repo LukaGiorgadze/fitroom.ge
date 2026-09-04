@@ -2798,8 +2798,84 @@
         "track": {
           "status_html": "<b>ელფოსტის გახსნის თვალთვალი დაფიქსირებულია.</b>",
           "visibility": "ჩვენ მხოლოდ იმას დავინახავთ, გახსენით თუ არა ელფოსტა, როგორც ელფოსტის გახსნის საერთო მაჩვენებლის ნაწილი."
+        },
+        "updated_policy": {
+          "status_html": "<b>ელფოსტის გახსნის თვალთვალი დაფიქსირებულია.</b>",
+          "visibility": "ჩვენ განვაახლეთ ჩვენი პოლიტიკა და ახლა თვალს ვადევნებთ ელფოსტის გახსნებს. ელფოსტის გახსნის მაჩვენებლები ანონიმურად იქნება მოწოდებული. ჩვენ მხოლოდ იმას დავინახავთ, რომ ელფოსტა გახსენით ელფოსტის გახსნის საერთო რაოდენობის ფარგლებში.",
+          "opt_out_html": "თუ არ გსურთ ამ ინფორმაციის გაზიარება, შეგიძლიათ <a style=\"text-decoration:underline;\" href=\"%{link}\">გააუქმოთ გამოწერა.</a>"
         }
       }
+    },
+    "filters": {
+      "availability": {
+        "value": {
+          "in_stock": "მარაგშია",
+          "out_of_stock": "მარაგში არ არის"
+        }
+      },
+      "boolean": {
+        "true_label": "დიახ",
+        "false_label": "არა"
+      }
+    },
+    "search": {
+      "error": "თქვენი ძიების შედეგების ჩატვირთვა ვერ მოხერხდა. გთხოვთ, განაახლოთ გვერდი ან სცადოთ მოგვიანებით.",
+      "sorting": {
+        "relevance": "რელევანტურობა",
+        "price_ascending": "ფასი, ზრდადობით",
+        "price_descending": "ფასი, კლებადობით"
+      }
+    },
+    "page_titles": {
+      "blog_or_article_with_error": "შეცდომა - %{title}",
+      "products": "პროდუქცია",
+      "shopping_cart": "თქვენი კალათა",
+      "account": "ანგარიში",
+      "create_account": "ანგარიშის შექმნა",
+      "reset_account": "ანგარიშის განულება",
+      "addresses": "მისამართები",
+      "order": "შეუკვეთეთ %{name}",
+      "search": "ძიება",
+      "search_results": {
+        "one": "ძიება: %{count} შედეგი მოიძებნა \"%{terms}\"-ისთვის",
+        "other": "ძიება: %{count} შედეგი მოიძებნა \"%{terms}\"-ისთვის"
+      },
+      "collections": "კოლექციები",
+      "not_found": "404 არ მოიძებნა",
+      "challenge": "გამოწვევა",
+      "checkpoint": "გამშვები პუნქტი"
+    },
+    "cart": {
+      "discounts_with_count": "გამოყენებულია %{count} ფასდაკლება"
+    },
+    "challenge": {
+      "message": "გასაგრძელებლად დაადასტურეთ, რომ რობოტი არ ხართ.",
+      "error": "თქვენი პასუხი არასწორი იყო, გთხოვთ, თავიდან სცადოთ.",
+      "submit_button_text": "გაგზავნა"
+    },
+    "checkpoint": {
+      "message": "გაიარეთ Captcha ვერიფიკაცია გასაგრძელებლად",
+      "error": "Captcha ვალიდაცია წარუმატებელია",
+      "submit_button_text": "გაგზავნა"
+    },
+    "store_availability": {
+      "pick_up_time": {
+        "one_hour": "ჩვეულებრივ, 1 საათში მზადაა",
+        "two_hours": "ჩვეულებრივ, მზად იქნება 2 საათში",
+        "four_hours": "ჩვეულებრივ, მზად არის 4 საათში",
+        "twenty_four_hours": "როგორც წესი მზადდება 24 საათში",
+        "two_to_four_days": "როგორც წესი, მზად იქნება 2-4 დღეში",
+        "five_or_more_days": "როგორც წესი, 5+ დღეში მზადაა",
+        "zero_to_two_hours": "ჩვეულებრივ, მზად იქნება 2 საათში",
+        "two_to_four_hours": "ჩვეულებრივ, მზად არის 4 საათში",
+        "immediately": "ასაღებად მზად არის",
+        "next_day": "მზად იქნება ასაღებად მეორე დღეს"
+      }
+    },
+    "subscriptions": {
+      "buyer_consent_product": "ეს პროდუქტი განმეორებადი ან გადავადებული შენაძენია. გაგრძელებით, მე ვეთანხმები %{cancellationPolicyLink}-ს და უფლებას გაძლევთ, ჩემი გადახდის მეთოდით განახორციელოთ გადახდა ამ გვერდზე მითითებული ფასების, სიხშირისა და თარიღების მიხედვით, სანამ ჩემი შეკვეთა არ შესრულდება ან მე არ გავაუქმებ მას, თუკი ეს ნებადართულია.",
+      "buyer_consent_cart": "თქვენს კალათაში არსებული ერთი ან მეტი ნივთი განმეორებადი ან გადავადებული შენაძენია. გაგრძელებით, ვეთანხმები %{cancellationPolicyLink} და გაძლევთ უფლებას, თანხა ჩამოაჭრათ ჩემს საგადახდო მეთოდს ამ გვერდზე მითითებული ფასების, სიხშირისა და თარიღების მიხედვით, სანამ ჩემი შეკვეთა არ შესრულდება, ან სანამ არ გავაუქმებ, თუ დაშვებულია.",
+      "cancellation_policy": "გაუქმების პოლიტიკა"
     }
   },
   "customer_accounts": {
@@ -3584,6 +3660,76 @@
       "due_on_date": "ვადა {{date}}",
       "due_on_fulfillment": "შესრულებისთანავე.",
       "due_on_receipt": "მიღებისთანავე გადასახდელი"
+    },
+    "callback": {
+      "try_again": "კიდევ სცადეთ"
+    },
+    "date": {
+      "humanize": {
+        "lessThanOneHourAgo": {
+          "one": "{{count}} წუთის წინ",
+          "other": "{{count}} წუთის წინ"
+        },
+        "lessThanOneMinuteAgo": "ახლახან",
+        "yesterday": "გუშინ {{time}}-ზე",
+        "today": "დღეს, {{time}}-ზე",
+        "tomorrow": "ხვალ, {{time}}-ზე"
+      }
+    },
+    "enable_javascript": "თქვენი ანგარიშის სანახავად, ჩართეთ JavaScript თქვენი ბრაუზერის პარამეტრებში ან შეხვიდეთ სხვა ბრაუზერით.",
+    "navigation_and_structure": {
+      "account_menu": {
+        "hide_accessibility_label": "ანგარიშის მენიუს დამალვა",
+        "show_accessibility_label": "ანგარიშის მენიუს ჩვენება",
+        "nav_accessibility_label": "ანგარიშზე ნავიგაცია",
+        "open_menu_accessibility_label": "ანგარიშის გახსნა ნავიგაცია",
+        "close_menu_accessibility_label": "ანგარიშის ნავიგაციის დახურვა",
+        "label": "ანგარიში",
+        "loading_message": "ანგარიშის ნავიგაციის ჩატვირთვა"
+      },
+      "action_menu_accessibility_label": "მეტი ქმედება",
+      "back_button_accessibility_label": "უკან",
+      "go_to_store_link": "წადი მაღაზიაში",
+      "orders_link_label": "შეკვეთები",
+      "subscriptions_link_label": "გამოწერები",
+      "close_menu_accessibility_label": "მთავარი ნავიგაციის დახურვა",
+      "contact_email_subject": "კონტაქტი {{shopName}} ონლაინ მაღაზიიდან",
+      "contact_link": "საკონტაქტო ინფორმაცია",
+      "delete_confirmation": {
+        "cancel": "გაუქმება",
+        "delete": "წაშლა"
+      },
+      "dismiss_toast": "უარყოფა",
+      "document_title": "{{sectionName}} - {{shopName}} - ანგარიში",
+      "loading_message": "იტვირთება",
+      "loading_policy_content_accessibility_label": "მიმდინარეობს პოლიტიკის შიგთავსის ჩატვირთვა",
+      "loading_section_accessibility_label": "იტვირთება {{sectionName}}",
+      "policy_load_error": "ვერ ჩაიტვირთა {{policyName}}",
+      "policy_try_again": "კიდევ სცადეთ",
+      "log_out_link": "გასვლა",
+      "logout_overlay_label": "გასვლა...",
+      "nav_label_accessibility_label": "მთავარი ნავიგაცია",
+      "navigation_accessibility_message": "თქვენ გადახვედით განყოფილებაში: {{sectionName}}",
+      "open_menu_accessibility_label": "მთავარი ნავიგაციის გახსნა",
+      "shop_logo_accessibility_label": "{{shopName}} ლოგო",
+      "store_credit_accessibility_label": "{{formattedBalance}} ქულა",
+      "store_credit_balances_list_accessibility_label": "მაღაზიის კრედიტის ბალანსები",
+      "store_credit_multi_currency_accessibility_label": {
+        "one": "{{formattedBalance}} და {{count}} სხვა ვალუტის მაღაზიის კრედიტი",
+        "other": "{{formattedBalance}} და {{count}} სხვა ვალუტის მაღაზიის კრედიტი"
+      },
+      "settings_link": "პარამეტრები",
+      "country_switcher_toast_message": "ქვეყანა შეიცვალა: {{countryName}}",
+      "switch_country": "ქვეყნის შეცვლა",
+      "no_countries_found": "ქვეყნები ვერ მოიძებნა",
+      "location_switcher_toast_message": "მდებარეობა შეიცვალა: {{locationName}}",
+      "switch_location": "მდებარეობის შეცვლა",
+      "no_locations_found": "ლოკაციები ვერ მოიძებნა",
+      "try_new_search": "სცადეთ ახალი ძიება",
+      "view_details": "დეტალების ნახვა",
+      "company_location": "კომპანიის ადგილმდებარეობა",
+      "search": "ძიება",
+      "skip_to_content": "გამოტოვება შიგთავსზე"
     }
   }
 }
