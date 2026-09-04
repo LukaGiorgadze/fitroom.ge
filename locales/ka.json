@@ -1463,6 +1463,286 @@
         "processing_error_checkout_as_guest": "თქვენი გადახდის დამუშავებისას მოხდა შეცდომა. სცადეთ ხელახლა გადახდის სხვა მეთოდით ან {{checkout_as_guest_link}}.",
         "selected_payment_method": "თქვენი არჩეული გადახდის მეთოდის პრობლემის გამო თანხა არ ჩამოგჭრიათ. სცადეთ ხელახლა ან გამოიყენეთ გადახდის სხვა მეთოდი.",
         "payment_method_billing_address": "თქვენს მიერ არჩეული გადახდის მეთოდის ბილინგის მისამართთან დაკავშირებით პრობლემა დაფიქსირდა. შეამოწმეთ მისამართი და სცადეთ თავიდან, ან გამოიყენეთ გადახდის სხვა მეთოდი."
+      },
+      "contact": {
+        "optional_subdistrict_label": "ქვერაიონი (არასავალდებულო)",
+        "ward_label": "უორდი",
+        "optional_ward_label": "პალატა (არასავალდებულო)",
+        "block_label": "დაბლოკვა",
+        "optional_block_label": "ბლოკი (არასავალდებულო)",
+        "area_label": "ფართობი",
+        "optional_area_label": "ფართობი (არასავალდებულო)",
+        "city_label": "ქალაქი",
+        "suburb_label": "ქალაქგარე უბანი",
+        "country_label": "ქვეყანა/რეგიონი",
+        "country_code": "ქვეყნის/რეგიონის კოდი",
+        "province_label": "პროვინცია",
+        "province_placeholder": "პროვინცია",
+        "county_label": "საგრაფო",
+        "county_placeholder": "საგრაფო",
+        "state_label": "შტატი",
+        "state_placeholder": "შტატი",
+        "region_label": "რეგიონი",
+        "region_placeholder": "რეგიონი",
+        "region_none": "არცერთი არ არის არჩეული",
+        "prefecture_label": "პრეფექტურა",
+        "prefecture_placeholder": "პრეფექტურა",
+        "governorate_label": "გუბერნია",
+        "governorate_placeholder": "გუბერნია",
+        "emirate_label": "საამირო",
+        "emirate_placeholder": "საამირო",
+        "state_and_territory_label": "შტატი/ტერიტორია",
+        "state_and_territory_placeholder": "შტატი/ტერიტორია",
+        "phone_label": "ტელეფონი",
+        "phone_rollup_accessibility_label": "ტელეფონის პარამეტრები",
+        "phone_country_code_label": "ტელეფონის ნომრის ქვეყნის კოდი",
+        "optional_phone_label": "ტელეფონი (სურვილისამებრ)",
+        "phone_placeholder": "ტელეფონი",
+        "phone_tooltip": "იმ შემთხვევაში, თუ თქვენს შეკვეთასთან დაკავშირებით დაგვიკავშირდებით",
+        "zip_code_label": "საფოსტო ინდექსი",
+        "optional_zip_code_label": "საფოსტო ინდექსი (სურვილისამებრ)",
+        "zip_code_placeholder": "საფოსტო ინდექსი",
+        "postal_code_label": "საფოსტო ინდექსი",
+        "optional_postal_code_label": "საფოსტო ინდექსი (არასავალდებულო)",
+        "postal_code_placeholder": "საფოსტო ინდექსი",
+        "postcode_label": "საფოსტო ინდექსი",
+        "optional_postcode_label": "საფოსტო ინდექსი (არასავალდებულო)",
+        "postcode_placeholder": "საფოსტო ინდექსი",
+        "pincode_label": "PIN კოდი",
+        "optional_pincode_label": "PIN კოდი (არასავალდებულო)",
+        "pincode_placeholder": "PIN კოდი",
+        "civic_number_warning": "დაამატეთ სახლის ნომერი, თუ გაქვთ",
+        "optional_last_name_label": "გვარი (არასავალდებულო)",
+        "different_shipping_address_label": "გაგზავნა სხვა მისამართზე",
+        "different_shipping_address_text": "ამ შეკვეთისთვის გამოიყენეთ ერთჯერადი მისამართი",
+        "change_company_location_link_label": "კომპანიის ადგილმდებარეობის შეცვლა",
+        "change_location_link_label": "შეცვლა მდებარეობა",
+        "ship_to_company": "გაგზავნა {{companyName}}-თან"
+      },
+      "delivery_options": {
+        "free_total_label": "უფასო",
+        "ship": "გემი",
+        "ship_to_address": "მისამართზე მიტანა",
+        "shipping_address": "გამგზავნის მისამართი",
+        "pick_up": "აიღე",
+        "pickup": "აღება",
+        "pickup_store": "მაღაზიიდან გატანა",
+        "pickup_point": "ასაღები პუნქტი",
+        "pick_up_from_store": "მაღაზიიდან გატანა",
+        "pick_up_locations": "აყვანის ადგილები",
+        "pickup_point_map_title": "გატანის პუნქტის რუკა",
+        "pick_up_in_one_hour": "ჩვეულებრივ, 1 საათში მზადაა",
+        "pick_up_in_two_hours": "ჩვეულებრივ, მზად იქნება 2 საათში",
+        "pick_up_in_four_hours": "ჩვეულებრივ, მზად არის 4 საათში",
+        "pick_up_in_twenty_four_hours": "როგორც წესი მზადდება 24 საათში",
+        "pick_up_in_two_to_four_days": "როგორც წესი, მზად იქნება 2-4 დღეში",
+        "pick_up_in_five_or_more_days": "როგორც წესი, 5+ დღეში მზადაა",
+        "pick_up_in_zero_to_two_hours": "ასაღებად მზად იქნება 2 საათში",
+        "pick_up_in_two_to_four_hours": "4 საათში ასაღებად მზად იქნება",
+        "pick_up_immediately": "ასაღებად მზად არის",
+        "pick_up_next_day": "მზად იქნება ასაღებად მეორე დღეს",
+        "pickup_point_method_definition": "გაგზავნა ასაღებ პუნქტში",
+        "retail_method_definition": "საცალო ვაჭრობის მიწოდება",
+        "company_location_no_address_banner": "შეკვეთები, რომლებიც გაიგზავნება მისამართის გარეშე ლოკაციებზე, განსახილველად გადაეცემა.",
+        "none_method_definition": "მიწოდების გარეშე",
+        "digital_product": "ციფრული პროდუქტი",
+        "subscription_pickup_information": "ეს იქნება თქვენი გამოწერის ყველა მომავალი შეკვეთის ასაღები ადგილი."
+      },
+      "customer_account": {
+        "not_user_label": "არა, %{first_name} ხარ?",
+        "have_an_account_label": "გაქვთ ანგარიში?",
+        "sign_in_link_label": "შესვლა",
+        "sign_out_link_label": "გასვლა",
+        "save_my_information_label": "შეინახე ეს ინფორმაცია მომავლისთვის",
+        "invalid_address": "არჩეული მისამართი არასწორია. %{update_address_link} ან აირჩიეთ სხვა მისამართი.",
+        "incomplete_address": "არჩეული მისამართი არასრულია. %{update_address_link} ან აირჩიეთ სხვა მისამართი.",
+        "rollup_label": "ანგარიში",
+        "rollup_accessibility_label": "ანგარიშის პარამეტრები",
+        "invalid_shipping_method_summary": "გთხოვთ, აირჩიოთ მიწოდების მისამართი, რომ ნახოთ მიწოდების მეთოდები",
+        "saved_address_option_description": {
+          "one": "თქვენ გაქვთ {{count}} შენახული მისამართი.",
+          "other": "თქვენ გაქვთ {{count}} შენახული მისამართი."
+        },
+        "saved_address_option_link": "გამოიყენეთ შენახული მისამართი",
+        "saved_address_modal_title": "გამოიყენე ჩემი შენახული მისამართი"
+      },
+      "remote_merchandise_only": {
+        "title": "შეასრულეთ შეძენა",
+        "remote_only_notice": "ეს პროდუქტები სხვა მაღაზიების მიერ არის გაყიდული და გამოგზავნილი. შესყიდვის დასასრულებლად გადაიხადეთ თითოეულ მაღაზიაში.",
+        "return_to_store_label": "მაღაზიაში დაბრუნება",
+        "detail_item_label": {
+          "one": "{{count}} ელემენტი",
+          "other": "{{count}} ნივთი"
+        },
+        "checkout_on_shop_label": "შეამოწმეთ %{shop_name}-ზე"
+      },
+      "pickup_point": {
+        "no_pickup_points_near_location": "თქვენს მდებარეობასთან ახლოს არ მოიძებნა ასაღები პუნქტები",
+        "pickup_unavailable_banner_title": {
+          "one": "თქვენი ნივთისთვის არ არის ხელმისაწვდომი ასაღები პუნქტები",
+          "other": "თქვენი ნივთებისთვის არ არის ხელმისაწვდომი ასაღები პუნქტები"
+        },
+        "no_pickup_points_found": "ჩაბარების წერტილები ვერ მოიძებნა",
+        "paginator": {
+          "next_accessibility_label": "შემდეგი გვერდი",
+          "previous_accessibility_label": "წინა გვერდი",
+          "header": {
+            "one": "ნაჩვენებია %{first} - %{last} (სულ %{count} ქულა)",
+            "other": "ნაჩვენებია %{first} - %{last} %{count} ქულიდან"
+          },
+          "selected_pickup_point_label": {
+            "one": "%{count} წერტილიდან %{pickup_point_index}",
+            "other": "%{count} პუნქტიდან %{pickup_point_index}"
+          },
+          "selected_page": {
+            "one": "%{first} - %{last}, სულ %{count} ქულა",
+            "other": "%{first} - %{last} / %{count} ქულა"
+          }
+        },
+        "number_of_pickup_points_near_location": {
+          "one": "თქვენს მახლობლად მდებარე %{count} ასაღები პუნქტი",
+          "other": "თქვენს ლოკაციასთან ახლოსაა %{count} ასაღები პუნქტი"
+        },
+        "change": "შეცვლა მდებარეობა",
+        "waiting_on_pickup_point_location_notice": "პიკაპის წერტილების ძიება...",
+        "geolocation": {
+          "shared_location_button": "გამოიყენე ჩემი ლოკაცია",
+          "errors": {
+            "unsuported_by_browser": "თქვენს ბრაუზერს არ აქვს გეოლოკაციის მხარდაჭერა. სცადეთ ხელახლა ან გამოიყენეთ სხვა ბრაუზერი.",
+            "permission_not_allowed": "დაუშვით თქვენი მდებარეობის გაზიარება.",
+            "permission_denied": "თქვენი მდებარეობის დადგენა ვერ მოხერხდა. სცადეთ ხელახლა."
+          }
+        }
+      },
+      "error_page": {
+        "terminal": {
+          "title": "ჩვენს შეკვეთასთან დაკავშირებით პრობლემა შეიქმნა",
+          "message": "გაანახლეთ გვერდი ან სცადეთ რამდენიმე წუთში",
+          "action": {
+            "cta": "გვერდის განახლება"
+          },
+          "request_id": "მოთხოვნის ID: {{requestId}}"
+        },
+        "embed_errors": {
+          "storefront_password_required": "ეს მაღაზია დაცულია პაროლით",
+          "customer_account_required": "შესყიდვის დასასრულებლად საჭიროა მომხმარებლის ანგარიში",
+          "cart_completed": "ეს გადახდა უკვე შესრულებულია",
+          "invalid_cart": "კალათა აღარ მოქმედებს",
+          "not_authorized": "გადახდის ავთენტიფიკაცია ვერ მოხერხდა. გადაამოწმეთ თქვენი აპლიკაციის სერთიფიკატები",
+          "killswitch_enabled": "გადახდა დროებით მიუწვდომელია",
+          "policy_violation": "პოლიტიკის კონფიგურაციის შეზღუდვების გამო შეუძლებელია შეკვეთის დასრულება",
+          "unrecoverable_failure": "გადახდის გვერდის ჩატვირთვა ვერ ხერხდება. სცადეთ თავიდან."
+        }
+      },
+      "notice_banner": {
+        "return_to_cart_link_text": "კალათაში დაბრუნება",
+        "return_to_cart_to_update_quantities": "%{return_to_cart_link_text}, რათა განაახლოთ რაოდენობები",
+        "subscription_changed": "ერთი თქვენი ხელმოწერა შეიცვალა.",
+        "company_location_changed": "თქვენი კალათა განახლდა. შეკვეთის გაფორმებამდე გადაამოწმეთ იგი.",
+        "company_location_changed_product_removed": "თქვენი კალათა განახლდა, რადგან ზოგიერთი პროდუქტი ამ ლოკაციაზე ხელმისაწვდომი არ არის. შეკვეთის გაფორმებამდე, გადაამოწმეთ იგი.",
+        "violations_title": "{{violation}} დაკარგულია ან არასწორია",
+        "individual_violations_title": {
+          "DeliveryViolations": "გამგზავნის მისამართი",
+          "PaymentViolations": "ბილინგის მისამართი",
+          "OtherViolations": "შეკვეთის ინფორმაცია",
+          "UnhandledViolations": "შეკვეთის ინფორმაცია"
+        },
+        "all_violations_content": "დაგვირეკეთ ან მოგვწერეთ {{emailLink}}, რომ განვაახლოთ ინფორმაცია და დავასრულოთ შეკვეთა:",
+        "all_violations_email_link": "ელფოსტა",
+        "editable_shipping_address_violations_message_title": "დაამატეთ ეს ინფორმაცია შეკვეთის დასასრულებლად:",
+        "editable_shipping_address_violations_message_footer": "ამ ობიექტის მისამართის სამუდამოდ განახლებისთვის, {{emailLink}}.",
+        "editable_shipping_address_violations_email_link": "დაგვიკავშირდით",
+        "delivery_address_validation_errors_banner": {
+          "title": "მიწოდების მისამართი არასწორია",
+          "text_html": "დაგვიკავშირდით მისამართის შესაცვლელად",
+          "contact_us": "დაგვიკავშირდით",
+          "use_different_address": "გამოიყენეთ სხვა მიწოდების მისამართი"
+        },
+        "shipping_address_incomplete_title": "გამოუგზავნელი მისამართი არასრულია",
+        "calculating_shipping": "მიწოდების საფასური ჯერჯერობით ითვლება. სცადეთ რამდენიმე წამში. თანხა ჯერ არ ჩამოგჭრიათ.",
+        "calculating_taxes": "გადასახადები ჯერ კიდევ ითვლება. სცადეთ რამდენიმე წამში. თანხა არ ჩამოგჭრიათ.",
+        "generic_processing_error": {
+          "title": "თქვენი შეკვეთის დამუშავებისას მოხდა შეცდომა",
+          "body": "თქვენ არ ჩამოგჭრიათ თანხა. სცადეთ თავიდან, ან გამოიყენეთ გადახდის სხვა მეთოდი."
+        },
+        "payment_method_not_available_with_payment_terms": "თქვენ მიერ არჩეული გადახდის მეთოდი მიუწვდომელია, რადგან ამ შეკვეთის გადახდა ახლა ხორციელდება {{paymentTerms}} პირობებით",
+        "payment_method_not_available_with_fulfillment_terms": "თქვენ მიერ არჩეული გადახდის მეთოდი მიუწვდომელია, რადგან ამ შეკვეთის გადახდა სრულდება შეკვეთის შესრულების შემდეგ",
+        "payment_method_not_available_with_fixed_terms": "თქვენ მიერ არჩეული გადახდის მეთოდი მიუწვდომელია, რადგან ამ შეკვეთის გადახდის ვადა მოგვიანებით არის",
+        "payment_method_not_available_with_review_requirement": "თქვენ მიერ არჩეული გადახდის მეთოდი მიუწვდომელია, რადგან შეკვეთის დადასტურების შემდეგ, თანხის გადახდა დაუყოვნებლივ გახდება საჭირო.",
+        "contact_information": {
+          "title": "საკონტაქტო ინფორმაცია არასწორია",
+          "header": "თქვენი ინფორმაციის განახლებისთვის, {{emailLink}}.",
+          "email_link": "დაგვიკავშირდით"
+        },
+        "validation_errors_banner": {
+          "heading": {
+            "one": "არის {{count}} შეცდომა:",
+            "other": "მოხდა {{count}} შეცდომა:"
+          },
+          "section_label": {
+            "delivery": "მიწოდება",
+            "contact": "კონტაქტი",
+            "payment": "გადახდა",
+            "billing": "ბილინგი"
+          }
+        }
+      },
+      "review_address_modal": {
+        "title": "მისამართის გადამოწმება",
+        "subtitle": {
+          "one": "ეს შეკვეთა გაიგზავნება {{merchant}}-ის მიერ მოწოდებულ მისამართზე.",
+          "other": "ეს შეკვეთა გაიგზავნება მისამართზე, რომელიც მოწოდებულია {{merchant}}-ის მიერ. აირჩიეთ მიწოდების მისამართი."
+        },
+        "subtitle_no_match": "ეს მისამართი არ ემთხვევა თქვენს არცერთ შენახულ მისამართს.",
+        "subtitle_must_use": "თქვენი შეკვეთა ამ მისამართზე გამოიგზავნება.",
+        "continue": "გააგრძელეთ ამ მისამართზე",
+        "use_saved_address": "გამოიყენეთ სხვა მისამართი",
+        "return_to_cart": "კალათაში დაბრუნება"
+      },
+      "marketplaces": {
+        "legal_notice": {
+          "legal_text": "მიმოხილვა",
+          "link_label": "{{partnerDisplayName}}-ის წესები და პირობები"
+        }
+      },
+      "online_store_chat": {
+        "title": "კითხვები? მოგვწერეთ"
+      },
+      "local_pickup": {
+        "title": "ადგილმდებარეობა",
+        "location_address_search_label": "მისამართი",
+        "location_address_search_placeholder": "%{postal_code_label} ან მისამართი",
+        "location_closest": "უახლოესი ლოკაცია თქვენი ნივთით",
+        "location_closest_one_item": "უახლოესი ლოკაცია თქვენი ნივთით",
+        "location_closest_other_items": "თქვენი ნივთების შემცველი უახლოესი ლოკაცია",
+        "location_selected": "თქვენ მიერ არჩეული მდებარეობა",
+        "location_information": {
+          "one": "თქვენთან ახლოს არის %{count} ობიექტი, სადაც პროდუქციაა მარაგში",
+          "other": "თქვენთან ახლოს %{count} ობიექტია, სადაც მარაგებია ხელმისაწვდომი"
+        },
+        "location_information_far_away": {
+          "one": "თქვენი ნივთის %{count} ლოკაცია მოიძებნა",
+          "other": "თქვენი ნივთი ხელმისაწვდომია %{count} ლოკაციაში"
+        },
+        "location_information_far_away_one_item": {
+          "one": "თქვენი ნივთის %{count} ლოკაცია მოიძებნა",
+          "other": "თქვენი ნივთი ხელმისაწვდომია %{count} ლოკაციაში"
+        },
+        "location_information_far_away_other_items": {
+          "one": "თქვენი ნივთები %{count} ლოკაციაზეა",
+          "other": "თქვენი ნივთები არის %{count} ლოკაციაზე"
+        },
+        "location_nearby": {
+          "one": "თქვენი ნივთი ხელმისაწვდომია %{count} ახლომდებარე ლოკაციაზე",
+          "other": "თქვენს ნივთთან ახლოს არის %{count} ლოკაცია"
+        },
+        "location_nearby_one_item": {
+          "one": "თქვენი ნივთი ხელმისაწვდომია %{count} ახლომდებარე ლოკაციაზე",
+          "other": "თქვენს ნივთთან ახლოს არის %{count} ლოკაცია"
+        },
+        "location_nearby_other_items": {
+          "one": "თქვენი ნივთებით ახლომახლო %{count} ლოკაციაა"
+        }
       }
     },
     "pagination": {
