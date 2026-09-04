@@ -2367,7 +2367,10 @@
       },
       "save_new_address_accessibility_label": "მისამართის შენახვა",
       "title": "მისამართები",
-      "billing_address_dropdown_placeholder": "ბილინგის მისამართი"
+      "billing_address_dropdown_placeholder": "ბილინგის მისამართი",
+      "add_button": "მისამართის დამატება",
+      "add_button_text": "დამატება",
+      "add_button_accessibility_label": "მისამართის დამატება"
     },
     "address_form": {
       "attention": "ყურადღება!",
@@ -2570,6 +2573,127 @@
         "unselect": "მოხსენით არჩევა გაფართოებას სახელწოდებით {{extensionName}}",
         "move_down": "გადაიტანეთ გაფართოება შემდეგ პოზიციაზე"
       }
+    },
+    "order_details": {
+      "request_return_failed": "თქვენი მოთხოვნის დამუშავებისას მოხდა შეცდომა. გთხოვთ, სცადოთ ხელახლა.",
+      "login_card": {
+        "title": "შეკვეთის დეტალებზე წვდომა",
+        "resend_link_and_login": "შეკვეთის დეტალების სანახავად, შედით სისტემაში, ან გამოაგზავნეთ ახალი ბმული ელფოსტაზე ან ტელეფონის ნომერზე, რომელიც გამოყენებულია ყიდვისას.",
+        "resend_link_only": "შეკვეთის დეტალების სანახავად, გამოაგზავნეთ ახალი ბმული ელ. ფოსტაზე ან ტელეფონის ნომერზე, რომელიც გამოიყენეთ შეკვეთისას.",
+        "log_in": "შესვლა",
+        "resend_link": "ახალი ბმული გამომიგზავნე",
+        "link_expired": "ბმული ვადაგასულია"
+      },
+      "remaining_amount": "დარჩენილი",
+      "marketing_section_title": "სიახლეები და შეთავაზებები",
+      "marketing_checkbox_label": "გამომიგზავნეთ სიახლეები და შეთავაზებები ელფოსტით",
+      "marketing_checkmark_label": "თქვენ ხელმოწერილი ხართ ელფოსტის სიახლეებისა და შეთავაზებების მისაღებად",
+      "marketing_pending_confirmation": "დასადასტურებლად მიჰყევით ბმულს, რომელიც ელფოსტაზე მიიღეთ.",
+      "marketing_resend_email": "ხელახლა გაგზავნეთ წერილი",
+      "marketing_resend_email_success": "ბმული გაიგზავნა",
+      "returns": {
+        "expand_events_label": "დეტალების ნახვა",
+        "hide_events_label": "დეტალების დამალვა",
+        "ineligible_return_message": "ამ შეკვეთაში არც ერთი ნივთი არ ექვემდებარება დაბრუნებას.",
+        "ineligible_return_message_when_returned": "ამ შეკვეთის სხვა ნივთების დაბრუნება შეუძლებელია.",
+        "print_shipping_label": "გადაზიდვის ეტიკეტის ამობეჭდვა",
+        "return_and_refund_modal_header": "თანხის დაბრუნების პოლიტიკა",
+        "tracking_number": "თრექინგ ნომერი:",
+        "exchange_header": "გაცვალეთ ნივთები",
+        "exchange_subheader": "გაცვლის ნივთები შეკვეთას დაემატება დაბრუნების დასრულების შემდეგ."
+      },
+      "shipping": {
+        "address": "გამგზავნის მისამართი",
+        "address_map_marker": "გამგზავნის მისამართი",
+        "method": "გადაზიდვის მეთოდი",
+        "method_short": "მეთოდი",
+        "ship_to": "გაგზავნა",
+        "summary": "გადაზიდვა",
+        "free": "უფასო",
+        "free_shipping_discount": "უფასო მიტანა",
+        "one_time": "ერთჯერადი გაგზავნა",
+        "subscription": "გამოწერითი მიწოდება"
+      },
+      "pickup": {
+        "pickup": "აღება",
+        "pickup_location": "ასაღები ადგილი",
+        "pickup_point": "ასაღები პუნქტი"
+      },
+      "show_items": "აჩვენეთ საგნები",
+      "total_savings": "ჯამური დანაზოგი",
+      "show_order_summary": "შეკვეთის დეტალების ჩვენება",
+      "hide_order_summary": "შეკვეთის დეტალების დამალვა",
+      "subtitle": "დადასტურებულია {{date}}",
+      "subtotal": "შუალედური ჯამი",
+      "subtotal_label_with_quantity": {
+        "one": "შუალედური ჯამი",
+        "other": "სულ · {{count}} ერთეული"
+      },
+      "summary_list_title_accessibility_label": "შეკვეთილი პროდუქტები",
+      "summary_title": "შეკვეთის შეჯამება",
+      "summary_totals_title_accessibility_label": "შეკვეთის ჯამური თანხა",
+      "shop_order_tracking": {
+        "download_shop_to_track": "ჩამოტვირთეთ Shop ამანათის თვალთვალისთვის",
+        "open_in": "გახსნა",
+        "open_in_shop": "მაღაზიაში ნახვა",
+        "track_order_with_shop": "თვალყური ადევნეთ შეკვეთას Shop-ის მეშვეობით",
+        "title_header": "დაასკანერეთ ტელეფონით",
+        "real_time_delivery_updates": "როგორც კი თქვენი შეკვეთა გაიგზავნება, მაღაზია რეალურ დროში შეგატყობინებთ მიწოდების სტატუსს.",
+        "real_time_delivery_updates_with_gift": "მიიღეთ მიწოდების განახლებები რეალურ დროში და {{promoAmount}}-ის სასაჩუქრე ვაუჩერი, რომელიც შეგიძლიათ გამოიყენოთ Shop-ის აპლიკაციაში.",
+        "shop_app_promo_amount_off": "მიიღეთ {{promoAmount}} საჩუქარი",
+        "shop_app_promo_text": "{{amountOff}} Shop აპლიკაციაში დასახარჯად"
+      },
+      "edit_summary": {
+        "added": "დამატებულია",
+        "added_with_quantity": "დამატებულია {{quantity}}",
+        "removed": "წაიშალა",
+        "removed_with_quantity": "წაიშალა {{quantity}}",
+        "updated_at": "თქვენი შეკვეთა განახლდა {{date}}-ში",
+        "returned": "დაბრუნდა",
+        "returned_with_quantities": "დაბრუნებულია {{delta}} {{total}}-დან",
+        "removed_with_quantities": "წაიშალა {{delta}}-დან {{total}}",
+        "return_line_item_removed": "დაბრუნებიდან ამოღებულია",
+        "return_line_item_removed_with_quantities": "<p>წაიშალა {{delta}} დაბრუნებიდან</p>"
+      },
+      "shop_pay": {
+        "order_completed_with": "შეკვეთა შესრულებულია",
+        "learn_more": "შეიტყვეთ მეტი",
+        "usdc_rewards_terms": "USDC ჯილდოს პირობების ნახვა"
+      },
+      "taxes": "გადასახადები",
+      "taxes_included": "Including {{amount}} გადასახადებში",
+      "duties_and_taxes_included": "ჯამური ფასი მოიცავს მოსაკრებლებსა და გადასახადებს. მიტანისას დამატებითი ხარჯები არ არის.",
+      "duties": "მოვალეობები",
+      "ok_duties_tooltip": "ეს შეკვეთა იგზავნება სხვა ქვეყნიდან, ამიტომ თქვენს შეკვეთას დამატებული აქვს ბაჟი.",
+      "error_duties_tooltip": "ეს შეკვეთა იგზავნება სხვა ქვეყნიდან, ამიტომ მიწოდებისას შესაძლოა დაგეკისროთ მოსაკრებელი და გადასახადები.",
+      "zero_duties_tooltip": "ეს შეკვეთა იგზავნება სხვა ქვეყნიდან. ამ ღირებულების შეკვეთებზე ბაჟი არ ვრცელდება.",
+      "tip": "წვერი",
+      "title": "შეკვეთა {{name}}",
+      "total": "ჯამი",
+      "unit_price": "{{price}}/ც",
+      "pagination": {
+        "load_more": "მეტი ჩვენება",
+        "load_more_accessibility_label": "მეტი ნივთის ჩვენება",
+        "loading_accessibility_label": "ელემენტების ჩატვირთვა"
+      },
+      "login_to_view_all_order_details": "შედით სისტემაში, რათა ნახოთ შეკვეთის ყველა დეტალი.",
+      "log_in": "შესვლა",
+      "logged_in_account_no_permission_to_order": "შესული ხართ, როგორც {{email}}. ამ ანგარიშს არ აქვს ამ შეკვეთის მართვის ნებართვა.",
+      "log_in_to_a_different_account": "სხვა ანგარიშში შესვლა",
+      "fees": {
+        "restocking_fee": "მარაგის შევსების საკომისიო",
+        "return_shipping_fee": "უკან დაბრუნების საფასური"
+      },
+      "vat_invoices": {
+        "label": "დღგ"
+      },
+      "link_sent": "ბმული გაიგზავნა",
+      "cash_rounding": "ნაღდი ფულის დამრგვალება",
+      "adjusted_payment": "მორგებული გადახდა",
+      "adjusted_total": "შესწორებული ჯამი",
+      "due_on_date": "ვადა {{date}}",
+      "due_on_fulfillment": "შესრულებისთანავე.",
+      "due_on_receipt": "მიღებისთანავე გადასახდელი"
     }
   }
 }
