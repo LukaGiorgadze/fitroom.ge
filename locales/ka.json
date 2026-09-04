@@ -771,7 +771,14 @@
           "tax_credential_py": "CI/RUC/IVA",
           "shipping_credential_py": "CI/RUC/IVA",
           "tax_credential_pe": "DNI/RUC/CE",
-          "shipping_credential_pe": "DNI/RUC/CE"
+          "shipping_credential_pe": "DNI/RUC/CE",
+          "tax_credential_pt": "NIF/IVA",
+          "shipping_credential_pt": "NIF/IVA",
+          "tax_credential_es": "DNI/NIF",
+          "shipping_credential_es": "DNI/NIF",
+          "shipping_credential_tw": "პირადი ნომერი/დღგ",
+          "tax_credential_tr": "თურქეთის რესპუბლიკის საიდენტიფიკაციო ნომერი/დღგ",
+          "shipping_credential_tr": "თურქეთის რესპუბლიკის საიდენტიფიკაციო ნომერი/დღგ"
         }
       },
       "payment": {
@@ -973,7 +980,118 @@
         "order_edit_banner_updated_order_label": "განახლებული შეკვეთა",
         "order_edit_banner_previous_taxes_label": "წინა გადასახადები:",
         "order_edit_banner_new_taxes_label": "ახალი გადასახადები:",
-        "order_edit_banner_no_taxes_label": "არცერთი"
+        "order_edit_banner_no_taxes_label": "არცერთი",
+        "network_card_payment_options": "აირჩიეთ ბარათის ქსელი",
+        "network_card_persistence_description": "არჩეული ქსელი შენახული იქნება თქვენს გადახდის მეთოდთან ერთად მომავალი ტრანზაქციებისთვის.",
+        "amazon_payments_label": "Amazon Pay",
+        "amazon_payments_login_hint": "თქვენ მოგეთხოვებათ, შეხვიდეთ Amazon-ის ანგარიშში.",
+        "amazon_payments_logout": "Amazon Pay-დან გამოსვლა",
+        "amazon_payments_failed_mfa_challenge": "არჩეული გადახდის მეთოდის გამოყენება ვერ მოხერხდა. აირჩიეთ სხვა მეთოდი ან დაუკავშირდით თქვენს ბანკს ან ბარათის გამომცემელს.",
+        "amazon_payments_abandoned_mfa_challenge": "თქვენი გადახდა ვერ განხორციელდა. სცადეთ გადახდის სხვა მეთოდი ან დაუკავშირდით თქვენს ბანკს/ბარათის გამომშვებ კომპანიას.",
+        "amazon_payments_could_not_enqueue_authorize": "თქვენი გადახდის დამუშავებისას მოხდა შეცდომა. სცადეთ ხელახლა ან გამოიყენეთ გადახდის სხვა მეთოდი.",
+        "title": "გადახდა",
+        "amount_left_to_pay_label": "გადახდის ვადა:",
+        "discount_button_action_label": "ფასდაკლების კოდის გამოყენება",
+        "discount_codes_removed_summary": {
+          "one": "%{count} ფასდაკლების კოდი წაიშალა",
+          "other": "წაიშალა %{count} ფასდაკლების კოდი"
+        },
+        "discount_codes_modified_summary": {
+          "one": "დაკლების %{count} კოდი შეიცვალა",
+          "other": "%{count} ფასდაკლების კოდი შეიცვალა"
+        },
+        "discount_codes_removed_or_modified_summary": {
+          "one": "%{count} ფასდაკლების კოდი წაიშალა ან შეიცვალა",
+          "other": "წაიშალა ან შეიცვალა ფასდაკლების %{count} კოდი"
+        },
+        "discount_show_more_warnings": {
+          "one": "კიდევ %{count}-ის ჩვენება",
+          "other": "კიდევ %{count}-ის ჩვენება"
+        },
+        "gift_card_code_label": "გიფტ-ბარათის კოდი",
+        "apply_gift_card_button_label": "მიმართვა",
+        "gift_card_balance_label": "ბალანსი:",
+        "supported_card_brands_more_label": "და მეტი…",
+        "detected_card_brand": "ბარათის ბრენდი: {brand}",
+        "credit_card_vaulting_sign_in_banner_title": "შეინახეთ თქვენი საკრედიტო ბარათი",
+        "credit_card_vaulting_sign_in_banner_info": "შედით სისტემაში ან შექმენით ანგარიში, რათა შეინახოთ საკრედიტო ბარათი მომავალი შესყიდვებისთვის.",
+        "credit_card_vaulting_sign_in_banner_button_label": "შესვლა",
+        "ftd_vault_credit_card_label": "შეინახე ეს საკრედიტო ბარათი ჩემს ანგარიშზე, რათა დავაჩქარო გადახდა",
+        "card_number_label": "ბარათის ნომერი",
+        "card_number_placeholder": "ბარათის ნომერი",
+        "bogus_test_checkout": {
+          "title": "ტესტირების ინსტრუქცია",
+          "intro": "გამოიყენეთ ეს მნიშვნელობები თქვენი შეკვეთის შესამოწმებლად:",
+          "approved_transaction": "{{card_number}}-ის გამოყენება დამტკიცებული ტრანზაქციის სიმულაციისთვის",
+          "declined_transaction": "{{card_number}} ტრანზაქციის უარყოფის სიმულაციისთვის",
+          "gateway_failure": "{{card_number}} ჭიშკრის გაუმართაობის სიმულაციისთვის",
+          "additional_instructions": "გამოიყენეთ ნებისმიერი მომავალი ვადის გასვლის თარიღი და ნებისმიერი სამნიშნა უსაფრთხოების კოდი.",
+          "support_link": "მხარდაჭერის მიღება"
+        },
+        "card_pay_with": "გადახდა:",
+        "card_security_notice": "ყველა ტრანზაქცია დაცულია და დაშიფრულია.",
+        "card_security_vault_notice": "თქვენი მონაცემები გვჭირდება მომავალი გადახდებისთვის. ყველა ტრანზაქცია დაცულია და დაშიფრულია.",
+        "card_information_notice": "ყველა ტრანზაქცია დაცული და დაშიფრულია. საკრედიტო ბარათის ინფორმაცია არასოდეს ინახება.",
+        "name_on_card_label": "ბარათის მფლობელის სახელი",
+        "name_on_card_placeholder": "ბარათის მფლობელის სახელი",
+        "card_nickname_label": "მეტსახელი (სურვილისამებრ)",
+        "card_expired": "ვადაგასული",
+        "card_expiry_label": "ვადის გასვლის თარიღი (თთ / წწ)",
+        "card_expiry_placeholder": "ვადის გასვლის თარიღი (თთ / წწ)",
+        "credit_card_start_month": "დაწყების თვე",
+        "credit_card_start_year": "საწყისი წელი",
+        "delete_customer_mandate_modal_title": "წავშალო გადახდის ბარათი?",
+        "delete_customer_mandate_modal_body": "თუ ამ ბარათს წაშლით, გადახდებისთვის მისი გამოყენებამდე, თავიდან დამატება მოგიწევთ.",
+        "delete_customer_mandate_modal_confirm": "ბარათის წაშლა",
+        "delete_customer_mandate_modal_cancel": "გაუქმება",
+        "card_verification_value_label": "Უსაფრთხოების კოდი",
+        "card_verification_value_placeholder": "Უსაფრთხოების კოდი",
+        "card_verification_confirm": "ვერიფიკაციისთვის, გთხოვთ, შეიყვანოთ ბარათის უსაფრთხოების კოდი.",
+        "card_expiry_date_explanation": "ბარათის ვადის გასვლის თარიღი ფორმატში: თვე, თვე, წელი, წელი",
+        "card_expiration_month_label": "ვადის გასვლის თვე",
+        "card_expiration_year_label": "ვადის გასვლის წელი",
+        "card_verification_value_explanation": "სამნიშნა უსაფრთხოების კოდი, რომელიც, როგორც წესი, თქვენი ბარათის უკანა მხარეს არის განთავსებული. American Express ბარათებს წინა მხარეს ოთხნიშნა კოდი აქვს.",
+        "card_verification_value_explanation_amex": "4-ნიშნა უსაფრთხოების კოდი ბარათის წინა მხარეს",
+        "card_verification_value_explanation_other": "ბარათის უკანა მხარეს არსებული 3-ნიშნა უსაფრთხოების კოდი",
+        "card_start_label": "გამოცემის თარიღი (თთ / წწ)",
+        "card_start_placeholder": "გამოცემის თარიღი (თთ / წწ)",
+        "card_issue_number_label": "გამოცემის ნომერი",
+        "card_issue_number_placeholder": "გამოცემის ნომერი",
+        "card_change_label": "შეცვლა",
+        "card_update_label": "ბარათის განახლება",
+        "paypal_disconnect": "გათიშვა",
+        "ends_with_label": "რომელიც მთავრდება %{last_digits}-ით",
+        "masked_digits_label": "•••• %{last_digits}",
+        "payment_method_saved": "გადახდის მეთოდი შენახულია",
+        "card_vaulted_company_location": "ბარათი შენახულია ამ მდებარეობისთვის",
+        "bank_account_vaulted_company_location": "ამ ადგილმდებარეობისთვის საბანკო ანგარიში შენახულია",
+        "expiry_long": "(ვადა იწურება %{month}/%{year})",
+        "expiry_short": "(ვადის გასვლის თარიღი: %{month}/%{year})",
+        "crypto_payment_method": {
+          "description": "უსაფრთხოდ დაუკავშირეთ თქვენი საფულე. თქვენი ბალანსი და მისამართი არ გაზიარდება.",
+          "tooltip": "თქვენი საფულის ბალანსი და მისამართი არ გაზიარდება და მხოლოდ მოთხოვნილი თანხის ჩამოჭრა იქნება შესაძლებელი.",
+          "cashback_descriptor": {
+            "one": "თქვენ ქეშბექს მიიღებთ %{count} დღის შემდეგ",
+            "other": "ქეშბექს მიიღებთ %{count} დღის შემდეგ"
+          }
+        },
+        "crypto_modal": {
+          "header": "გადაუხადეთ %{shop_name}-ს %{total_price} USDC",
+          "error": {
+            "refresh": "განახლება",
+            "close": "დახურვა",
+            "sandbox_error": "რაღაც შეცდომა მოხდა",
+            "web_component_error": "ამ გვერდის ჩატვირთვასთან დაკავშირებით პრობლემა იყო"
+          }
+        },
+        "saved_by_payment_method": "შენახულია %{payment_method}-ის მიერ",
+        "pay_with_payment_method": "გადახდა %{payment_method}-ით",
+        "pay_with_credit_card": "გადაიხადეთ საკრედიტო ბარათით",
+        "pay_with_debit_card": "გადაიხადეთ სადებეტო ბარათით",
+        "different_credit_card_label": "გამოიყენეთ სხვა საკრედიტო ბარათი",
+        "same_billing_address_label": "იგივე რაც მიწოდების მისამართი",
+        "different_billing_address_label": "გამოიყენეთ სხვა საგადასახადო მისამართი",
+        "billing_address_associated_with_mandate": "გამოიყენეთ გადახდის მეთოდთან დაკავშირებული მისამართი"
       },
       "billing": {
         "billing_address_title": "კანონპროექტი",
