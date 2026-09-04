@@ -1870,7 +1870,49 @@
         "different_shipping_address_text": "ამ შეკვეთისთვის გამოიყენეთ ერთჯერადი მისამართი",
         "change_company_location_link_label": "კომპანიის ადგილმდებარეობის შეცვლა",
         "change_location_link_label": "შეცვლა მდებარეობა",
-        "ship_to_company": "გაგზავნა {{companyName}}-თან"
+        "ship_to_company": "გაგზავნა {{companyName}}-თან",
+        "title": "ინფორმაცია",
+        "address_title": "მისამართი",
+        "shipping_used_as_billing_notice": "ეს ასევე გამოყენებული იქნება, როგორც თქვენი საანგარიშსწორებო მისამართი ამ შეკვეთისთვის.",
+        "delivery_option_title": "მიწოდების მეთოდი",
+        "contact_method_title": "კონტაქტი",
+        "email_label": "ელფოსტა",
+        "email_rollup_accessibility_label": "ელფოსტის ვარიანტები",
+        "email_placeholder": "ელფოსტა",
+        "email_or_phone_label": "ელფოსტა ან მობილური ტელეფონის ნომერი",
+        "email_or_phone_placeholder": "ელფოსტა ან მობილური ტელეფონის ნომერი",
+        "field_saved_label": "შენახულია",
+        "field_tooltip_helper_text": "გამოიყენება შეკვეთის დადასტურებისა და კალათის შეხსენებებისთვის",
+        "field_tooltip_accessibility_label": "მეტი ინფორმაცია იმის შესახებ, თუ როგორ გამოიყენება თქვენი საკონტაქტო ინფორმაცია",
+        "stored_addresses_label": "შენახული მისამართები",
+        "available_addresses_label": "მისაწვდომი მისამართები",
+        "new_address_label": "ახალი მისამართი გამოიყენეთ",
+        "first_name_label": "სახელი",
+        "optional_first_name_label": "სახელი (არასავალდებულო)",
+        "last_name_label": "გვარი",
+        "company_label": "კომპანია",
+        "storefront_link": "ვაჭრის ვებსაიტი",
+        "company_attention_label": "კომპანია/ყურადღება",
+        "optional_company_attention_label": "კომპანია/ყურადღება (არასავალდებულო)",
+        "optional_company_label": "კომპანია (სურვილისამებრ)",
+        "address1_label": "მისამართი",
+        "street_name_label": "ქუჩა",
+        "optional_street_name_label": "ქუჩა (არასავალდებულო)",
+        "street_number_label": "შენობის ნომერი",
+        "optional_street_number_label": "შენობის ნომერი (არასავალდებულო)",
+        "address2_label": "ბინა, ნომერი და ა.შ.",
+        "optional_address2_label": "ბინა, ლუქსი და ა. შ. (არასავალდებულო)",
+        "neighborhood_label": "სამეზობლო",
+        "optional_neighborhood_label": "უბანი (არასავალდებულო)",
+        "barangay_label": "ბარანგაი",
+        "optional_barangay_label": "ბარანგაი (სურვილისამებრ)",
+        "colony_label": "კოლონია",
+        "optional_colony_label": "კოლონია (არასავალდებულო)",
+        "commune_label": "კომუნა",
+        "optional_commune_label": "კომუნა (სურვილისამებრ)",
+        "district_label": "რაიონი",
+        "optional_district_label": "რაიონი (სურვილისამებრ)",
+        "subdistrict_label": "ქვერაიონი"
       },
       "delivery_options": {
         "free_total_label": "უფასო",
@@ -2241,6 +2283,96 @@
           "currency_mismatch_removal": "თქვენი კალათიდან ამოღებულია ნივთი, რადგან ის სხვა ვალუტის მაღაზიიდანაა.",
           "max_remote_shops_exceeded": "ამ პროდუქტის დამატება შეუძლებელია, რადგან თქვენს კალათაში უკვე არის მაქსიმალური რაოდენობა სხვა მაღაზიებიდან."
         }
+      },
+      "general": {
+        "submit_for_review_button_label": "გადასაგზავნად",
+        "submit_for_review_notice_label": "გადახდა არ იქნება საჭირო, სანამ თქვენს შეკვეთას არ გადავხედავთ",
+        "continue_to_payment_plans_button_label": "გააგრძელეთ გადახდის გეგმებზე",
+        "back_button_label": "დაბრუნება",
+        "choose_delivery_strategy": "მიწოდების მეთოდი აირჩიეთ",
+        "autocomplete_zero_item": "ნივთები არ არის ხელმისაწვდომი",
+        "autocomplete_powered_by_google": "შექმნილია {{brandName}}-ის მიერ",
+        "submit": "გაგზავნა",
+        "processing": "მიმდინარეობს დამუშავება…",
+        "stepper": {
+          "increase": "გაზრდა {{type}}",
+          "decrease": "შემცირება {{type}}",
+          "minimum_reached": "მიღწეულია მინიმალური ზღვარი: {{value}}",
+          "maximum_reached": "მიღწეულია მაქსიმალური ზღვარი: {{value}}"
+        },
+        "remove_chip": "ნივთის წაშლა",
+        "remove_item": "წაშალეთ %{label}",
+        "remove_tag": "წაშალე თეგი",
+        "dates": {
+          "weekdays": {
+            "monday": "ორშაბათი",
+            "tuesday": "სამშაბათი",
+            "wednesday": "ოთხშაბათი",
+            "thursday": "ხუთშაბათი",
+            "friday": "პარასკევი",
+            "saturday": "შაბათი",
+            "sunday": "კვირა"
+          },
+          "weekdays_abbreviation": {
+            "monday": "მო",
+            "tuesday": "თუ",
+            "wednesday": "ჩვენ",
+            "thursday": "Თ",
+            "friday": "პარასკევი",
+            "saturday": "სა",
+            "sunday": "სუ"
+          },
+          "months": {
+            "january": "იანვარი",
+            "february": "თებერვალი",
+            "march": "მარტი",
+            "april": "აპრილი",
+            "may": "მაისი",
+            "june": "ივნისი",
+            "july": "ივლისი",
+            "august": "აგვისტო",
+            "september": "სექტემბერი",
+            "october": "ოქტომბერი",
+            "november": "ნოემბერი",
+            "december": "დეკემბერი"
+          }
+        },
+        "datepicker": {
+          "show_previous_month": "წინა თვის ჩვენება, {{month}} {{year}}",
+          "show_next_month": "შემდეგი თვე, {{month}} {{year}}",
+          "range_start": "დიაპაზონის დასაწყისი",
+          "in_range": "დიაპაზონში",
+          "range_end": "დიაპაზონის დასასრული"
+        },
+        "map": {
+          "cluster_title": {
+            "one": "{{number}} მარკერის კლასტერი",
+            "other": "{{number}} მარკერის კლასტერი"
+          }
+        },
+        "sheet": {
+          "expand": "გაშალეთ"
+        },
+        "dropzone": {
+          "add_file": "ფაილის დამატება",
+          "invalid_file_type": "ფაილის ტიპი არ არის მხარდაჭერილი",
+          "dragged_over": "გადმოსათვირთად ჩააგდეთ ფაილი"
+        }
+      },
+      "embed": {
+        "header": {
+          "review_order": "გადაამოწმეთ შეკვეთა"
+        },
+        "shipping": {
+          "shipping_options": "იხილეთ მიწოდების ყველა ვარიანტი"
+        },
+        "payment": {
+          "payment_options": "ყველა გადახდის მეთოდის ნახვა"
+        }
+      },
+      "payment_collection": {
+        "cancelled": "ეს გადახდა აღარ არის საჭირო. დეტალებისთვის ეწვიეთ შეკვეთის გვერდს.",
+        "paid": "ეს გადახდა უკვე წარდგენილია. დეტალებისთვის ეწვიეთ შეკვეთის გვერდს."
       }
     },
     "pagination": {
