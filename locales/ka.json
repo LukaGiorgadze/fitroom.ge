@@ -1647,7 +1647,32 @@
           }
         },
         "pay_merchant_label": "გადაიხადეთ %{merchant_name}-ს",
-        "discount_applies_to_subscription_items_only": "ეს ფასდაკლება ვრცელდება მხოლოდ სააბონენტო პროდუქტებზე"
+        "discount_applies_to_subscription_items_only": "ეს ფასდაკლება ვრცელდება მხოლოდ სააბონენტო პროდუქტებზე",
+        "title": "შეკვეთის შეჯამება",
+        "product_disclosures": {
+          "title": "პროდუქტის გამჟღავნება"
+        },
+        "group_title_label": "\"%{group_title}\"-ის ნაწილი",
+        "for_add_on": "ამისთვის: %{group_title}",
+        "from_shop_heading": "%{shop_name}-დან",
+        "from_other_stores_heading": "სხვა მაღაზიებიდან",
+        "from_multiple_stores_heading": "რამდენიმე მაღაზიიდან",
+        "number_items": {
+          "one": "%{count} ერთეული",
+          "other": "%{count} ელემენტი"
+        },
+        "view_all_items": {
+          "one": "%{count} ერთეულის ნახვა",
+          "other": "ყველა %{count} ერთეულის ნახვა"
+        },
+        "more_items_modal": {
+          "search_item": "ძიება",
+          "clear_search": "ძიების გასუფთავება",
+          "empty_results": "ვერ მოიძებნა შედეგი „%{searchText}“-ისთვის. შეამოწმეთ მართლწერა ან გამოიყენეთ სხვა სიტყვა ან ფრაზა.",
+          "number_items_shown": "%{shownNumber} / %{totalNumber} ერთეული"
+        },
+        "order_name_label": "შეუკვეთეთ %{name}",
+        "shopping_cart_label": "კალათა"
       },
       "thank_you": {
         "thank_you_payments_app_pending_payment_description_default_with_email": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
@@ -2335,7 +2360,8 @@
           "one": "{{count}} ელემენტი",
           "other": "{{count}} ნივთი"
         },
-        "checkout_on_shop_label": "შეამოწმეთ %{shop_name}-ზე"
+        "checkout_on_shop_label": "შეამოწმეთ %{shop_name}-ზე",
+        "single_shop_transition": "გადაგამისამართებთ %{advertiser}-ზე ყიდვის დასასრულებლად."
       },
       "pickup_point": {
         "no_pickup_points_near_location": "თქვენს მდებარეობასთან ახლოს არ მოიძებნა ასაღები პუნქტები",
@@ -2913,6 +2939,146 @@
       },
       "artifact_errors": {
         "artifact_dissatisfaction_without_violation": "თქვენი შეკვეთის დამუშავებისას მოხდა შეცდომა. სცადეთ რამდენიმე წუთში."
+      },
+      "stock": {
+        "page_title": "მარაგის პრობლემები",
+        "title": "მარაგში არ არის",
+        "items_unavailable_notice": "ზოგიერთი ნივთი უკვე აღარ არის მარაგში.",
+        "product_column_header": "პროდუქცია",
+        "quantity_column_header": "რაოდენობა",
+        "price_column_header": "ფასი",
+        "status_column_header": "სტატუსი",
+        "removed_from_cart_notice": "კალათიდან ამოღებულია",
+        "sold_out_label": "გაყიდულია",
+        "reduced_label": "შემცირებული",
+        "reduced_with_quantity_label": "დარჩა მხოლოდ %{quantity_available}",
+        "remove_from_cart_button_label": "კალათიდან ამოღება",
+        "continue_shopping_button_label": "გაგრძელება",
+        "go_back_to_cart_button_label": "დაბრუნდი ჩემს კალათაში",
+        "remove": "ამოშლა",
+        "return_to_store_label": "მაღაზიაში დაბრუნება",
+        "continue_cta_label": "გააგრძელეთ შეკვეთა",
+        "item_label": {
+          "one": "{{count}} ელემენტი",
+          "other": "{{count}} ნივთი"
+        },
+        "empty_cart_label": "თქვენი კალათა ცარიელია",
+        "quantity_update": {
+          "page_title": "რაოდენობის განახლება",
+          "title": "რაოდენობის განახლება",
+          "description": "ამ ნივთების ხელმისაწვდომი რაოდენობა შეიცვალა და განახლებულია თქვენს კალათაში."
+        },
+        "unpurchasable_product": {
+          "title": "შეუძლებელია პროდუქტის შეძენა",
+          "header": "თქვენი კალათიდან რამდენიმე პროდუქტი ამოღებულია",
+          "message": "ეს პროდუქცია არ არის ხელმისაწვდომი B2B შეკვეთებისთვის.",
+          "status_column_header": "არ არის ხელმისაწვდომი"
+        },
+        "unpurchasable_product_generic": {
+          "title": "შეუძლებელია პროდუქტის შეძენა",
+          "header": "თქვენი კალათიდან რამდენიმე პროდუქტი ამოღებულია",
+          "message": "ეს ნივთები ხელმისაწვდომი არ არის.",
+          "status_column_header": "არ არის ხელმისაწვდომი"
+        },
+        "unfulfillable_product": {
+          "title": "მიწოდება მიუწვდომელია",
+          "message": {
+            "one": "%{delivery_method} აღარ არის ხელმისაწვდომი ამ ნივთისთვის.",
+            "other": "%{delivery_method} აღარ არის ხელმისაწვდომი ამ ნივთებისთვის."
+          },
+          "default_message": {
+            "one": "შერჩეული მიწოდების მეთოდი ამ პროდუქტისთვის უკვე მიუწვდომელია.",
+            "other": "შერჩეული მიწოდების მეთოდი ამ პროდუქტებისთვის უკვე მიუწვდომელია."
+          }
+        },
+        "unshippable_product": {
+          "title": "მიწოდება არ არის ხელმისაწვდომი",
+          "header": {
+            "one": "მიწოდება არ არის ხელმისაწვდომი %{count} ნივთისთვის",
+            "other": "მიწოდება არ არის ხელმისაწვდომი %{count} ერთეული პროდუქტისთვის"
+          },
+          "message": {
+            "one": "ეს ნივთი წაიშლება თქვენი კალათიდან, რადგან თქვენი მისამართისთვის მიტანის მეთოდები ხელმისაწვდომი არ არის.",
+            "other": "ეს ნივთები წაიშლება თქვენი კალათიდან, რადგან თქვენი მისამართისთვის მიტანის მეთოდები ხელმისაწვდომი არ არის."
+          },
+          "status_column_header": "მიწოდება არა"
+        },
+        "price_update": {
+          "title": "ფასის განახლება",
+          "description": "ამ ნივთების ფასები შეიცვალა და განახლებულია თქვენს კალათაში.",
+          "updated_price": "განახლებული ფასი"
+        },
+        "price_and_quantity_update": {
+          "title": "ფასისა და რაოდენობის განახლება",
+          "description": "ამ პროდუქტების ფასები და ხელმისაწვდომი რაოდენობა შეიცვალა და განახლებულია თქვენს კალათაში."
+        },
+        "out_of_stock": {
+          "description": "ეს ნივთები აღარ არის ხელმისაწვდომი და წაიშლება თქვენი კალათიდან.",
+          "items_unavailable": "ზოგიერთი ნივთი აღარ არის ხელმისაწვდომი და წაიშლება თქვენი კალათიდან.",
+          "missing_items": {
+            "title": {
+              "one": "{{count}} ნივთი ხელმისაწვდომი აღარ არის",
+              "other": "{{count}} ნივთი ხელმისაწვდომი აღარ არის"
+            },
+            "some_available_notice": {
+              "one": "დარჩენილი ნივთები ჯერ კიდევ ხელმისაწვდომია გასაფორმებლად. მიუწვდომელი ნივთი წაიშლება კალათიდან.",
+              "other": "დარჩენილი ნივთები ჯერ კიდევ ხელმისაწვდომია გასაფორმებლად. მიუწვდომელი ნივთები კალათიდან ამოიშლება."
+            },
+            "none_available_notice": {
+              "one": "ეს ნივთი აღარ არის ხელმისაწვდომი და წაშლილია თქვენი კალათიდან.",
+              "other": "ეს ნივთები აღარ არის ხელმისაწვდომი და წაშლილია თქვენი კალათიდან."
+            },
+            "mixed_issues_title": "ზოგიერთი ნივთი აღარ არის ხელმისაწვდომი"
+          }
+        },
+        "out_of_stock_in_context_label": "ეს პროდუქტი არ არის ხელმისაწვდომი თქვენს ქვეყანაში/რეგიონში."
+      },
+      "contextual_availability": {
+        "title": {
+          "one": "პროდუქტი ხელმიუწვდომელია",
+          "other": "მიუწვდომელი პროდუქტები"
+        },
+        "products_not_available": {
+          "one": "ეს პროდუქტი კალათიდან ამოღებულია, რადგან ის თქვენს ქვეყანაში/რეგიონში ხელმისაწვდომი არ არის.",
+          "other": "ეს პროდუქტები წაიშლება თქვენი კალათიდან, რადგან ისინი მიუწვდომელია თქვენს ქვეყანაში/რეგიონში."
+        },
+        "all_products_in_cart_unavailable": {
+          "one": "ეს პროდუქტი არ არის ხელმისაწვდომი თქვენს ქვეყანაში/რეგიონში.",
+          "other": "ეს პროდუქტები არ არის ხელმისაწვდომი თქვენს ქვეყანაში/რეგიონში."
+        },
+        "unavailable_label": "მიუწვდომელია"
+      },
+      "merchandise_unavailable_in_buyer_location": {
+        "banner_title": {
+          "some_products_one": "ეს პროდუქტი არ არის ხელმისაწვდომი %{location_name}-ში მიტანისთვის.",
+          "some_products_other": "ეს პროდუქტები არ არის ხელმისაწვდომი მიწოდებისთვის %{location_name}-ში.",
+          "all_products_one": "თქვენს კალათაში არსებული პროდუქტი არ არის ხელმისაწვდომი %{location_name}-ში მიტანისთვის.",
+          "all_products_other": "თქვენს კალათაში არსებული პროდუქცია მიუწვდომელია %{location_name}-ში მიტანისთვის."
+        },
+        "missing_country_fallback": "თქვენი ქვეყანა",
+        "indeterminate_location_fallback": "თქვენი ადგილმდებარეობა",
+        "cart_updated": "თქვენი კალათა განახლდა.",
+        "change_address_only": "გაგრძელებისთვის შეცვალეთ მიტანის მისამართი.",
+        "change_address_or_remove": "შეცვალეთ მიწოდების მისამართი ან %{remove_action}.",
+        "remove_items_action": {
+          "one": "წაშალე მიუწვდომელი საგანი",
+          "other": "წაშალე მიუწვდომელი ნივთები"
+        },
+        "empty_cart_action": "კალათის დაცლა და მაღაზიაში დაბრუნება",
+        "unavailable_line_item": "%{product_name} / %{variant_label}"
+      },
+      "deliverability": {
+        "not_deliverable": {
+          "title": {
+            "one": "მიწოდება არ არის ხელმისაწვდომი %{count} ნივთისთვის",
+            "other": "მიწოდება არ არის ხელმისაწვდომი %{count} ერთეული პროდუქტისთვის"
+          },
+          "message": {
+            "one": "ეს ნივთი წაიშლება თქვენი კალათიდან, რადგან თქვენი მისამართისთვის მიტანის მეთოდები ხელმისაწვდომი არ არის.",
+            "other": "ეს ნივთები წაიშლება თქვენი კალათიდან, რადგან თქვენი მისამართისთვის მიტანის მეთოდები ხელმისაწვდომი არ არის."
+          },
+          "label": "მიწოდება არა"
+        }
       }
     },
     "pagination": {
@@ -3951,7 +4117,12 @@
       "extension": {
         "select": "აირჩიეთ გაფართოება, სახელად {{extensionName}}",
         "unselect": "მოხსენით არჩევა გაფართოებას სახელწოდებით {{extensionName}}",
-        "move_down": "გადაიტანეთ გაფართოება შემდეგ პოზიციაზე"
+        "move_down": "გადაიტანეთ გაფართოება შემდეგ პოზიციაზე",
+        "move_up": "გადაიტანეთ გაფართოება წინა პოზიციაზე",
+        "remove": "გაუქმება",
+        "move_down_tooltip": "გადადით შემდეგ პოზიციაზე",
+        "move_up_tooltip": "წინა პოზიციაზე გადასვლა",
+        "remove_tooltip": "ამოშლა"
       }
     },
     "order_details": {
@@ -4144,6 +4315,91 @@
       "company_location": "კომპანიის ადგილმდებარეობა",
       "search": "ძიება",
       "skip_to_content": "გამოტოვება შიგთავსზე"
+    },
+    "editor": {
+      "link_new_tab_confirmation": "ეს ბმული რედაქტორში ვერ გაიხსნება. ის გაიხსნება ახალ ფანჯარაში ({{resolved_to_link}}). გასაგრძელებლად დააჭირეთ OK-ს."
+    },
+    "settings": {
+      "title": "პარამეტრები",
+      "loading_accessibility_message": "პარამეტრების გვერდის ჩატვირთვა",
+      "log_out_everywhere": {
+        "title": "ყველგან გამოსვლა",
+        "description": "თუ მოწყობილობა დაკარგეთ ან უსაფრთხოებასთან დაკავშირებით შეკითხვები გაქვთ, თქვენი ანგარიშის უსაფრთხოების უზრუნველსაყოფად, ყველგან გამოდით სისტემიდან.",
+        "button": "გამოდით ყველა მოწყობილობიდან",
+        "warning_message": "თქვენ ასევე გამოხვალთ სისტემიდან ამ მოწყობილობაზე."
+      }
+    },
+    "shop_ads": {
+      "title": "სხვა პროდუქტები, რომლებიც შეიძლება მოგეწონოთ",
+      "subtitle": "ხელმისაწვდომია შეზღუდული დროით",
+      "button": "შეიძინეთ Shop-ზე",
+      "previous_button": "წინა",
+      "next_button": "შემდეგი"
+    },
+    "knowledge_base": {
+      "self_serve_returns": {
+        "enabled": "მომხმარებლებს შეუძლიათ დამოუკიდებლად მოითხოვონ და მართონ დაბრუნება.",
+        "disabled": "მომხმარებლებმა უნდა დაუკავშირდნენ გამყიდველს დაბრუნების მოთხოვნისთვის."
+      }
+    },
+    "subscriptions": {
+      "update_payment_instrument": {
+        "title": "გადახდის მეთოდის შეცვლა",
+        "loading": "გადახდის მეთოდების ჩატვირთვა",
+        "no_payment_methods_available": "გადახდის მეთოდები ხელმიუწვდომელია",
+        "select_new_payment_method": "აირჩიეთ გადახდის ახალი მეთოდი",
+        "current_method": "დენი",
+        "cancel": "გაუქმება",
+        "save": "შენახვა",
+        "success": "გადახდის მეთოდი განახლდა",
+        "use_new_payment_method": "+ გამოიყენეთ გადახდის ახალი მეთოდი"
+      }
+    },
+    "intents": {
+      "subscription_replace_payment_method": {
+        "card_number": "ბარათის ნომერი",
+        "title": "გადახდის მეთოდის შეცვლა",
+        "replace_with": "ჩაანაცვლეთ ამით",
+        "add_new_payment_method": "ახლის დამატება",
+        "save_button": "შენახვა",
+        "close_button": "დახურვა",
+        "loading": "გადახდის მეთოდის შემცვლელი მოდალური ფანჯრის ჩატვირთვა",
+        "success": "გადახდის მეთოდი განახლდა",
+        "invalid_subscription_contract": "გამოწერა ვერ მოიძებნა",
+        "expiry_date": "ექსპ. {{expiryDate}}",
+        "edit_current_payment_method": "მიმდინარე გადახდის მეთოდის რედაქტირება",
+        "edit_selected_payment_method": "არჩეული გადახდის მეთოდის რედაქტირება"
+      }
+    },
+    "sign_in": {
+      "brand_logo_alt_text": "%{shop_name} ლოგო",
+      "processing": "მიმდინარეობს დამუშავება…",
+      "step_one": {
+        "page_title": "შესვლა - %{shop_name}",
+        "heading": "შესვლა",
+        "subheading": "შეიყვანეთ ელფოსტა და გამოგიგზავნით ვერიფიკაციის კოდს",
+        "subheading_with_sign_in_options": "შედით ან შექმენით ანგარიში",
+        "input_field_label": "ელფოსტა",
+        "button": "გაგრძელება",
+        "or": "ან",
+        "consent_agreement": "გაგრძელებით თქვენ ეთანხმებით %{terms}",
+        "last_used_pill": "ბოლოს გამოყენებული"
+      },
+      "step_two": {
+        "page_title": "შეიყვანეთ კოდი - %{shop_name}",
+        "heading": "კოდი შეიყვანეთ",
+        "subheading": "გაგზავნილია %{email}-ზე",
+        "change_email": "შეცვლა",
+        "restart_link": "შესვლა სხვა ელფოსტის მისამართით",
+        "input_field_label": "6-ნიშნა კოდი",
+        "button": "გაგზავნა"
+      },
+      "error": {
+        "invalid": {
+          "invalid_email": "შეიყვანეთ ვალიდური ელფოსტის მისამართი",
+          "invalid_code": "შეიყვანეთ 6-ციფრიანი კოდი"
+        }
+      }
     }
   }
 }
