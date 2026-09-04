@@ -376,6 +376,14 @@
     min-height: auto;
   }
 
+  /* Keep PDP selection and availability indicators fitted to the color circle. */
+  .variant-picker .variant-option__button-label--has-swatch {
+    flex: 0 0 auto;
+    width: var(--variant-picker-swatch-width);
+    height: var(--variant-picker-swatch-height);
+    line-height: 0;
+  }
+
   .variant-option__button-label:has(:checked) {
     --variant-picker-stroke-color: var(--color-selected-variant-border);
 
