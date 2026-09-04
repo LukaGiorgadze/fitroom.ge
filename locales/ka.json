@@ -1030,7 +1030,147 @@
         "confirmed_title": "თქვენი შეკვეთა დადასტურებულია",
         "confirmed_description_pickup": "ჩვენ ვამზადებთ ამ ნივთებს ასაღებად.",
         "confirmed_description_shipping": "ამ ნივთებს გადასაზიდად ვამზადებთ.",
-        "confirmed_description_digital": "თქვენს შეკვეთაზე მზადყოფნისას მიიღებთ ელფოსტას."
+        "confirmed_description_digital": "თქვენს შეკვეთაზე მზადყოფნისას მიიღებთ ელფოსტას.",
+        "confirmed_description_gift_card_text": "თქვენ მიიღებთ შეტყობინებას, როცა თქვენი შეკვეთა მზად იქნება.",
+        "complete_label": "დასრულებულია",
+        "delivered_label": "მიწოდებულია",
+        "delivered_description_gift_card": {
+          "one": "სასაჩუქრე ბარათი ელექტრონული ფოსტით გაიგზავნა.",
+          "other": "საჩუქრის ბარათები ელფოსტით გაიგზავნა."
+        },
+        "delivered_description_gift_card_text": {
+          "one": "საჩუქრის ბარათი ტექსტური შეტყობინებით გაიგზავნა.",
+          "other": "საჩუქრის ბარათები ტექსტური შეტყობინებით გაიგზავნა."
+        },
+        "gift_card_label": {
+          "one": "Საჩუქრის ბარათი",
+          "other": "სასაჩუქრე ბარათები"
+        },
+        "gift_card_resend_button": {
+          "one": "კვლავ გამოაგზავნეთ სასაჩუქრე ბარათი",
+          "other": "სასაჩუქრე ბარათების თავიდან გამოგზავნა"
+        },
+        "gift_resend_success": {
+          "one": "საჩუქრის ბარათი ხელახლა გაიგზავნა",
+          "other": "საჩუქრის ბარათები ხელახლა გაიგზავნა"
+        },
+        "gift_resend_failure": {
+          "one": "თქვენი სასაჩუქრე ბარათის ხელახლა გაგზავნა ვერ მოხერხდა. სცადეთ თავიდან ან დაგვიკავშირდით.",
+          "other": "თქვენი სასაჩუქრე ბარათების ხელახლა გაგზავნისას პრობლემა წარმოიშვა. სცადეთ თავიდან ან დაგვიკავშირდით."
+        },
+        "confirmed_gift_card_additional_description": {
+          "one": "სასაჩუქრე ბარათი ცალკე ელფოსტის სახით გაიგზავნება.",
+          "other": "თითოეული სასაჩუქრე ბარათი გაიგზავნება ცალკე ელფოსტის შეტყობინებით."
+        },
+        "confirmed_gift_card_additional_description_text": {
+          "one": "საჩუქრის ბარათი ცალკე შეტყობინებით გაიგზავნება.",
+          "other": "თითოეული სასაჩუქრე ბარათი გაიგზავნება ცალკე შეტყობინებით."
+        },
+        "status_timestamp": "განახლებულია {{date}}",
+        "estimated_delivery": "მოსალოდნელი {{date}}",
+        "expected_by": "მოსალოდნელია {{date}}",
+        "was_expected_by": "მოსალოდნელი იყო {{date}}-ისთვის",
+        "delivered": "მიწოდებულია {{date}}",
+        "buy_with_prime_logo_accessibility_label": "Amazon Buy with Prime-ის ლოგო",
+        "in_review_label": "განხილვაშია",
+        "in_review_title": "თქვენი შეკვეთა განიხილება",
+        "last_updated": "ბოლოს განახლდა {{date}}",
+        "multiple_shipments_label": "მრავალჯერადი ტვირთი",
+        "multiple_statuses_label": "შეკვეთების მრავალი სტატუსი",
+        "no_tracking_number": "ამ გადაზიდვას არ აქვს თრექინგის ნომერი.",
+        "tracking_number": {
+          "one": "Ქვითრის ნომერი",
+          "other": "თრექინგ ნომრები"
+        },
+        "on_its_way_label": "გზაშია",
+        "out_for_delivery_label": "მიწოდებაზეა",
+        "resume_tracking": "რეზიუმეების თვალყურის დევნება",
+        "submitted_label": "გაგზავნილია",
+        "submitted_description": "გადახედეთ შეკვეთას და გადახდის დეტალებს.",
+        "there_was_a_problem_label": "მოხდა შეცდომა",
+        "track_shipment": "გზავნილის თვალყურის დევნება",
+        "request_return": "დაბრუნების მოთხოვნა",
+        "view_order_for_details": "დეტალებისთვის იხილეთ შეკვეთა",
+        "external_promise_manage_button_label": {
+          "buy_with_prime": "ამაზონზე მართვა"
+        },
+        "amazon_buy_with_prime": {
+          "order_tracking_link": {
+            "text": "მართეთ Amazon-ით",
+            "new_window_disclaimer": "(ხსნის ახალ ფანჯარას)"
+          }
+        },
+        "delivery_promise_v2": {
+          "promise_line": {
+            "shop_promise_brand_label": "მიწოდება გარანტირებულია",
+            "external_promise_brand_label": "მიწოდება",
+            "not_delivered_by_label": "მიწოდება {{date}}-ის შემდეგ",
+            "delivery_guarantee_expired_label": "მიწოდების გარანტიის ვადა ამოიწურა",
+            "modal_accessibility_button_label": "მიტანის პირობები",
+            "download_shop_app_button_label": "ჩამოტვირთეთ Shop-ი თვალყურის საცემად",
+            "track_with_shop_button_label": "მაღაზიასთან ერთად მიდევნება",
+            "claim_shop_cash_button_label": "მოითხოვეთ Shop Cash"
+          },
+          "details_modal": {
+            "title": "მიწოდების გარანტია",
+            "active_delivery_guarantee_label": "Delivery by {{date}}",
+            "expired_delivery_guarantee_description": "ამ შეკვეთის 30-დღიან მაღაზიის გარანტიას ვადა გაუვიდა.",
+            "expired_badge_label": "ვადაგასული",
+            "order_includes_guarantees_label": "თქვენი შეკვეთა მოიცავს {{deliveryAgreementsCount}} გარანტიას",
+            "order_includes_guarantees_description": "Shop Promise უზრუნველყოფს სწრაფ, სანდო მიწოდებას. მოითხოვეთ Shop Cash, თუ თქვენი შეკვეთა {{date}}-ის შემდეგ ჩამოვა.",
+            "delivered_after_label": "მიწოდება {{date}}-ის შემდეგ",
+            "delivered_after_description": "რადგან თქვენი შეკვეთა დაგვიანებით ჩამოვიდა, შეგიძლიათ მოითხოვოთ {{amount}} Shop Cash.",
+            "claimed_shop_cash_description": "იმის გამო, რომ ეს შეკვეთა დაგვიანებით ჩამოვიდა, თქვენ მოითხოვეთ {{amount}} Shop Cash.",
+            "eligible_to_claim_shop_cash_description": "რადგან თქვენი შეკვეთა დაგვიანებით ჩამოვიდა, შეგიძლიათ მოითხოვოთ {{amount}} Shop Cash.",
+            "learn_more_button_label": "შეიტყვეთ მეტი",
+            "claim_shop_cash_button_label": "მოითხოვეთ Shop Cash",
+            "view_balance_in_shop_button_label": "იხილეთ ბალანსი მაღაზიაში",
+            "scan_to_claim_shop_cash_label": "დაასკანირეთ {{amount}} Shop Cash-ის მისაღებად"
+          }
+        },
+        "delivery_promise": {
+          "promise_line": {
+            "single_brand_label": "მიწოდება უზრუნველყოფილია",
+            "mixed_brands_label": "მიწოდება გარანტირებულია",
+            "not_delivered_by_label": "არ არის მიწოდებული {{date}}-ისთვის",
+            "modal_accessibility_button_label": "მიტანის პირობები"
+          },
+          "claim_shop_cash_cta": {
+            "has_shop_app_label": "მოითხოვეთ თქვენი მაღაზიის ფული",
+            "no_shop_app_label": "{{appDownloadLink}} და მიიღეთ Shop Cash",
+            "download_shop_app_label": "მაღაზიის ჩამოტვირთვა"
+          },
+          "details_modal": {
+            "title": "მიწოდება უზრუნველყოფილია",
+            "modal_accessiblity_label": "მიტანის პირობები",
+            "delivery_guarantee_label": "მიწოდების გარანტია",
+            "delivery_by_label": "Delivery by {{date}}",
+            "delivery_guaranteed_by_label": "მიწოდება გარანტირებულია {{date}}-ისთვის",
+            "shop_cash_claim": {
+              "may_be_eligible_label": "Shop Promise გარანტიას იძლევა სწრაფ, სანდო მიწოდებაზე. თუ თქვენი შეკვეთა დაგვიანებით ჩამოვიდა, მოითხოვეთ Shop Cash.",
+              "may_be_eligible_not_authorized_label": "თქვენ შეგიძლიათ მიიღოთ Shop Cash-ის ქეშბექი, რადგან ეს შეკვეთა დაგვიანებით ჩამოვიდა. დეტალების სანახავად შედით სისტემაში.",
+              "redeemed_label": "თქვენ უკვე მოითხოვეთ Shop Cash, რადგან ეს შეკვეთა დაგვიანებით ჩამოვიდა.",
+              "expired_label": "ამ შეკვეთაზე მიტანის დაგვიანებასთან დაკავშირებული პრეტენზია არ მიიღება, რადგან 30-დღიანი გარანტიის ვადა ამოიწურა.",
+              "no_shop_cash_label": "ეს შეკვეთა არ ექვემდებარება დაგვიანებული მიწოდების ანაზღაურებას, რადგან მისი საფასური Shop Pay-ით არ არის გადახდილი.",
+              "no_longer_guaranteed_label": "ამ ნივთებზე მიწოდების გარანტია აღარ მოქმედებს.",
+              "claim_shop_cash_title": "დაასკანირეთ, რომ მიიღოთ {{amount}} Shop Cash-ის სახით",
+              "claim_shop_cash_description": "თქვენ შეგიძლიათ გამოიყენოთ Shop Cash-ი Shop-ის აპლიკაციაში სამომავლო შესყიდვებისთვის."
+            }
+          }
+        },
+        "arrives": "ჩამოდის {{date}}",
+        "delivery_estimate_backed_by": "მხარდაჭერილია",
+        "delivery_estimate_delayed_description": "თქვენს რაიონში მიწოდება ჩვეულებრივზე ნელია. თქვენი შეკვეთა, შესაძლოა, დაგვიანებით ჩამოვიდეს.",
+        "delivery_estimate_delayed_title": "დაგვიანებულია",
+        "delivery_estimate_early_description": "თქვენს რაიონში მიწოდება ჩვეულებრივზე სწრაფია. ეს შეკვეთა, შესაძლოა, უფრო ადრე ჩამოვიდეს.",
+        "delivery_exception_action_required": "მოითხოვება მოქმედება",
+        "delivery_exception_attempted_action": "ახალი მიტანის დაგეგმვა",
+        "delivery_exception_attempted_description": "{{link}} -თან, ან შეამოწმეთ შეტყობინება მიწოდების შესახებ.",
+        "delivery_exception_attempted_description_unknown": "{{link}} ან გადაამოწმეთ მიტანის შესახებ შეტყობინება",
+        "delivery_exception_attempted_title": "მიწოდება სცადეს",
+        "delivery_exception_delivery_failed": "მიწოდება ვერ განხორციელდა",
+        "delivery_exception_failed_action": "შეამოწმეთ {{carrier}}-თან",
+        "delivery_exception_failed_description": "{{link}} ან დაგვიკავშირდით მეტი ინფორმაციისთვის"
       }
     },
     "payment_methods": {
