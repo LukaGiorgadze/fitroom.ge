@@ -772,7 +772,12 @@
       "payment": {
         "gift_card_wrapper": {
           "add_label": "სასაჩუქრე ბარათის დამატება",
-          "manage_label": "სასაჩუქრე ბარათების მართვა"
+          "manage_label": "სასაჩუქრე ბარათების მართვა",
+          "heading": "Საჩუქრის ბარათი",
+          "apply_gift_card_label": "აჩუქეთ სასაჩუქრე ბარათი",
+          "apply_another_gift_card_label": "გამოიყენეთ სხვა სასაჩუქრე ბარათი",
+          "gift_card_label": "სასაჩუქრე ბარათი %{identifier}",
+          "payment_tag": "Საჩუქრის ბარათი"
         },
         "gift_card_store_credit": {
           "add_label": "დაამატეთ სასაჩუქრე ბარათი ან მაღაზიის კრედიტი",
@@ -828,7 +833,142 @@
         "vault_for_payment_later": {
           "pay_button_label": "შეკვეთის განთავსება",
           "notice": "თანხა ახლა არ ჩამოგეჭრებათ. გადახდის გაგრძელებით თქვენ ეთანხმებით, რომ თქვენი შეკვეთის დამუშავებისას გადახდის მეთოდით თანხა ჩამოიჭრება."
-        }
+        },
+        "pending_payment": {
+          "multibanco": {
+            "entity": "ერთეული",
+            "reference": "მინიშნება",
+            "amount": "თანხა",
+            "find_nearest_atm": "უახლოესი ბანკომატი"
+          },
+          "oxxo": {
+            "reference_number": "საცნობარო ნომერი:",
+            "pay": "გადაიხადეთ %{amount}",
+            "expiry_date_time": "%1$s-ს %2$s-ზე"
+          }
+        },
+        "update_payment_method": "გადახდის მეთოდის განახლება",
+        "order_covered_by_store_credit_notice": "თქვენი შეკვეთა მაღაზიის კრედიტით არის დაფარული.",
+        "order_covered_by_redeemables_notice": "თქვენი შეკვეთა დაფარულია.",
+        "store_credit": {
+          "label": "მაღაზიის კრედიტი",
+          "apply_label": "გამოიყენეთ მაღაზიის კრედიტი",
+          "add_label": "მაღაზიის კრედიტის დამატება",
+          "manage_label": "მართეთ მაღაზიის კრედიტი",
+          "buying_gift_card": "მაღაზიის კრედიტით სასაჩუქრე ბარათის ყიდვა არ შეგიძლიათ.",
+          "no_fixed_selling_plans": "განვადებით შეძენისას მაღაზიის კრედიტის გამოყენება არ შეგიძლიათ."
+        },
+        "clear": "გასაგებია",
+        "billing_must_match_shipping_notice": "თქვენი გადახდის მეთოდის ბილინგის მისამართი უნდა ემთხვეოდეს მიწოდების მისამართს.",
+        "same_billing_address_checkbox_label": "გამოიყენეთ მიწოდების მისამართი, როგორც გადახდის მისამართი",
+        "location_billing_address_label": "ადგილმდებარეობის გადახდის მისამართი",
+        "fact_billing_address_label": "ბილინგის მისამართი",
+        "location_shipping_address_label": "მიწოდების მისამართის მდებარეობა",
+        "use_order_billing_address_label": "გამოიყენე შეკვეთის საანგარიშსწორებო მისამართი",
+        "use_location_billing_address_label": "გამოიყენეთ ლოკაციის ანგარიშსწორების მისამართი",
+        "use_location_shipping_address_label": "გამოიყენეთ მიტანის მისამართი",
+        "no_working_method_error": "ამ მაღაზიაში ამჟამად გადახდა შეუძლებელია. განაახლეთ გვერდი ან სცადეთ მოგვიანებით.",
+        "brand_not_available": "ამ მაღაზიაში {{brand}} არ მიიღება. გადასახდელად გამოიყენეთ სხვა ბარათი.",
+        "shipping_rate_updated": "მიწოდების მეთოდები განახლდა. გთხოვთ, შეკვეთის გაფორმებამდე დაადასტუროთ თქვენი არჩევანი.",
+        "billing_address_invalid_phone": "განაახლეთ ტელეფონის ნომერი თქვენს საგადასახადო მისამართში {{label}} {{last_digits}}-ის გასაგრძელებლად.",
+        "billing_address_invalid_phone_no_card": "გაგრძელებისთვის განაახლეთ ტელეფონის ნომერი თქვენს საკონტაქტო მისამართში.",
+        "preview_not_available": {
+          "title": "გადახედვა მიუწვდომელია",
+          "content": "ნუ ღელავთ, ეს სწრაფი გადახდა თქვენს მომხმარებელზე მუშაობს.",
+          "button": "კარგი"
+        },
+        "card_fields": {
+          "errors": {
+            "required": {
+              "issue_date": "შეიყვანეთ მოქმედი გამოცემის თარიღი",
+              "issue_number": "შეიყვანეთ მოქმედი საკითხის ნომერი"
+            },
+            "invalid": {
+              "verification_value": "შეიყვანეთ ვალიდური CVV ან უსაფრთხოების კოდი"
+            }
+          }
+        },
+        "simulated_checkout": "გადახედვა მალე იქნება ხელმისაწვდომი",
+        "simulated_express_checkout": "საფულეები მიუწვდომელია რედაქტორის წინასწარ გადახედვისას თქვენი რეგიონის ან ბრაუზერის გამო",
+        "vaulting_agreement_label": "შეინახეთ ჩემი გადახდის ინფორმაცია %{company}-ში გადახდის დასაჩქარებლად",
+        "business_customer_vaulting_payment_label": "შეინახეთ გადახდის მეთოდი შეკვეთისას და მიეცით უფლება %{company}-ს, რომ მომავალში ამ გადახდის მეთოდით ჩამოჭრას თანხა ამ ლოკაციისთვის. ამ ლოკაციაზე დანიშნულ ყველა კონტაქტს შეუძლია გადახდის მეთოდის გამოყენება.",
+        "business_customer_with_bank_account_vaulting_payment_label": "შეინახეთ გადახდის ეს მეთოდი საყიდლების კალათაში და მიეცით უფლება %{company}-ს, რომ ჩამოგაჭრათ თანხა თქვენი ანგარიშიდან მომავალი შესყიდვებისთვის, რომლებსაც დაადასტურებთ ამ ლოკაციისთვის, სანამ არ გააუქმებთ. ამ ლოკაციაზე მიბმული ყველა კონტაქტს შეუძლია გამოიყენოს გადახდის ეს მეთოდი.",
+        "purchase_options_and_vaulting_agreement_label": "თქვენს კალათაში არსებული ერთი ან მეტი ელემენტი არის გადავადებული ან სააბონენტო შენაძენი. გადახდის გაგრძელებით, თქვენ ეთანხმებით, რომ თქვენს მიერ არჩეული გადახდის მეთოდი ავტომატურად დაირიცხება ამ გვერდზე მითითებული ფასითა და სიხშირით, სანამ ის არ დასრულდება ან თქვენ არ გააუქმებთ მას. ყველა გაუქმება ექვემდებარება %{cancellation_policy_label}-ს.",
+        "purchase_options_cancellation_policy_label": "გაუქმების პოლიტიკა",
+        "use_different_credit_card_label": "გამოიყენეთ სხვა ბარათი",
+        "saved_credit_card": "თქვენი შენახული საკრედიტო ბარათი",
+        "saved_credit_card_info": "ბოლო ოთხი ციფრი",
+        "saved_credit_card_cvv_verification": "ვერიფიკაციისთვის, გთხოვთ, შეიყვანოთ ბარათის უსაფრთხოების კოდი.",
+        "saved_credit_card_actions": {
+          "edit": "შეცვლა",
+          "delete": "წაშლა"
+        },
+        "saved_credit_cards_modal": {
+          "view_all_label": "ყველა შენახული ბარათის ნახვა",
+          "done": "შესრულებულია",
+          "cancel": "გაუქმება"
+        },
+        "add_credit_card_modal": {
+          "title": "ბარათის დამატება",
+          "save": "შენახვა",
+          "cancel": "გაუქმება"
+        },
+        "delete_credit_card_modal": {
+          "title": "ბარათის წაშლა",
+          "confirmation": "ნამდვილად გსურთ წაშალოთ {{brandName}}, რომელიც მთავრდება {{lastDigits}}-ით?",
+          "cancel": "გაუქმება",
+          "delete": "წაშლა"
+        },
+        "edit_credit_card_modal": {
+          "title": "ბარათის რედაქტირება",
+          "done": "შესრულებულია",
+          "cancel": "გაუქმება",
+          "description": "თქვენ შეგიძლიათ შეცვალოთ მხოლოდ ბარათის გადახდის მისამართი.",
+          "fields": {
+            "default": "ნაგულისხმევად დაყენება",
+            "card_number": "ბარათის ნომერი",
+            "expiry": "ვარგისიანობის ვადა",
+            "security_code": "Უსაფრთხოების კოდი",
+            "name": "ბარათის მფლობელის სახელი",
+            "billing": "კანონპროექტი"
+          }
+        },
+        "expired_cards_info": {
+          "one": "არსებობს %{count} ვადაგასული ბარათი, რომლის ნახვა და რედაქტირება შეგიძლიათ თქვენს ანგარიშში.",
+          "other": "თქვენს ანგარიშში არის %{count} ვადაგასული ბარათი, რომელთა ნახვა და რედაქტირება შეგიძლიათ."
+        },
+        "local_payment_method_receiver_notice": "თქვენი შეკვეთის გაფორმების შემდეგ, თქვენ მიიღებთ გადახდის დეტალებს. გადაიხადეთ ბანკომატის ან ონლაინ საშუალებით {{dueDays}} დღის განმავლობაში.",
+        "order_edit_banner_title": "საჭიროა {{amount_owed}}-ის გადახდა",
+        "order_edit_banner_subtitle": "თქვენი შეკვეთა {{order_number}} განახლდა. გადახედეთ ამ ცვლილებებს, შემდეგ კი გადაიხადეთ შეკვეთის დასადასტურებლად.",
+        "order_edit_banner_items_added": {
+          "one": "დამატებულია",
+          "other": "დამატებულია %{count}"
+        },
+        "order_edit_banner_items_removed": {
+          "in_full": "წაიშალა",
+          "with_quantities": "{{delta}}-ით შემცირდა {{quantity}}"
+        },
+        "order_edit_banner_items_returned": {
+          "in_full": "დაბრუნებულია {{quantity}}",
+          "with_quantities": "დაბრუნებულია {{delta}} {{quantity}}-დან"
+        },
+        "order_edit_banner_items_return_line_item_removed": {
+          "in_full": "დაბრუნებიდან ამოღებულია",
+          "with_quantities": "<p>წაიშალა {{delta}} დაბრუნებიდან</p>"
+        },
+        "order_edit_banner_single_item_added": "დამატებულია",
+        "order_edit_banner_multiple_items_added": "დაემატა {{amount}}",
+        "order_edit_banner_single_item_removed": "წაიშალა",
+        "order_edit_banner_multiple_items_removed": "წაშლილია {{amount}}",
+        "order_edit_banner_single_item_returned": "დაბრუნდა",
+        "order_edit_banner_multiple_items_returned": "დაბრუნდა {{amount}}",
+        "order_edit_banner_single_item_return_line_item_removed": "დაბრუნებიდან ამოღებულია",
+        "order_edit_banner_multiple_items_return_line_item_removed": "<p>დაბრუნებიდან ამოღებულია {{amount}}</p>",
+        "order_edit_banner_single_item_updated": "განახლებულია",
+        "order_edit_banner_updated_order_label": "განახლებული შეკვეთა",
+        "order_edit_banner_previous_taxes_label": "წინა გადასახადები:",
+        "order_edit_banner_new_taxes_label": "ახალი გადასახადები:",
+        "order_edit_banner_no_taxes_label": "არცერთი"
       },
       "billing": {
         "billing_address_title": "კანონპროექტი",
