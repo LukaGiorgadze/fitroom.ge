@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "accessibility": {
     "account": "ანგარიში",
@@ -481,6 +490,276 @@
     "editorial": {
       "sound_on": "ხმის ჩართვა",
       "sound_off": "ხმის გამორთვა"
+    }
+  },
+  "shopify": {
+    "checkout": {
+      "review": {
+        "checkout_a_different_way": "სხვა გზა ნახე",
+        "blocks": {
+          "contact_method_title": "კონტაქტი",
+          "billing_address_title": "ბილინგი",
+          "shipping_address_title": "გაგზავნა",
+          "shipping_method_title": "გადაზიდვის მეთოდი",
+          "payment_method_title": "გადახდის მეთოდი",
+          "change_link_label": "შეცვლა",
+          "change_contact_method_link_label": "საკონტაქტო ინფორმაციის შეცვლა",
+          "change_billing_address_link_label": "შეცვალოთ ბილინგის მისამართი",
+          "change_company_location_link_label": "კომპანიის ადგილმდებარეობის შეცვლა",
+          "change_shipping_address_link_label": "შეცვალეთ მიტანის მისამართი",
+          "change_shipping_method_link_label": "შეცვალეთ მიტანის მეთოდი",
+          "change_payment_method_link_label": "გადახდის მეთოდის შეცვლა",
+          "pick_up_in_store_shipping_method_html": "მაღაზიაში გატანა · %{location_name}",
+          "purchase_order_number_title": "შეკვეთის ნომერი",
+          "change_purchase_order_number_label": "შეცვალეთ შესყიდვის შეკვეთის ნომერი",
+          "change_delivery_method_link_label": "შეცვალეთ მიტანის მეთოდი",
+          "no_address": "(მისამართის გარეშე)",
+          "no_purchase_order_number": "(შეკვეთის ნომრის გარეშე)",
+          "no_purchase_order_number_long": "შესყიდვის შეკვეთის ნომერი არ არის",
+          "due_after_order_reviewed_html": "ვადაგადაცილებულია შეკვეთის განხილვის შემდეგ",
+          "review_title_free_order": "გადახედეთ და დაასრულეთ შეკვეთა",
+          "payment_method_saved_company_location": "ბარათის შენახვა ამ მისამართისთვის",
+          "company_location": "კომპანიის ადგილმდებარეობა",
+          "pickup_items_at": {
+            "one": "აიღეთ %{count} ნივთი",
+            "other": "აიღეთ %{count} ნივთი"
+          },
+          "ship_items_to": {
+            "one": "გაიგზავნოს %{count} ნივთი მიმღებთან:",
+            "other": "გააგზავნეთ %{count} ნივთი"
+          }
+        },
+        "block_title": "გადახედეთ თქვენს ინფორმაციას",
+        "item_header": {
+          "change_value": "მნიშვნელობის შეცვლა",
+          "section": "განყოფილება",
+          "value": "ღირებულება"
+        }
+      },
+      "marketing": {
+        "accept_marketing_checkbox_label": "გამომიგზავნეთ სიახლეები და შეთავაზებები ელფოსტით",
+        "post_accept_marketing_checkbox_label": "თქვენ ხელმოწერილი ხართ ელფოსტის სიახლეებისა და შეთავაზებების მისაღებად",
+        "pending_accept_marketing_checkbox_label": "გთხოვთ, შეამოწმოთ თქვენი ელფოსტა, რათა დაადასტუროთ სიახლეებსა და შეთავაზებებზე ხელმოწერა.",
+        "accept_sms_checkbox_label": "მომწერეთ სიახლეებისა და შეთავაზებების შესახებ",
+        "accept_whatsapp_marketing_checkbox_label": "შემომეხმიანეთ WhatsApp-ზე სიახლეებისა და შეთავაზებებისთვის",
+        "disclaimer": {
+          "privacy_policy": "კონფიდენციალურობის პოლიტიკა",
+          "terms_of_service": "მომსახურების პირობები"
+        },
+        "sms": {
+          "disclaimer": {
+            "privacy_policy": "კონფიდენციალურობის პოლიტიკა",
+            "terms_of_service": "მომსახურების პირობები",
+            "description_html": "ტექსტური შეტყობინებით რეგისტრაციისას, თქვენ ეთანხმებით განმეორებადი ავტომატური მარკეტინგული შეტყობინებების მიღებას, მათ შორის კალათის შეხსენებებს, მითითებულ ტელეფონის ნომერზე. თანხმობა არ არის შესყიდვის პირობა. გასაუქმებლად გამოაგზავნეთ STOP. დახმარებისთვის გამოაგზავნეთ HELP. შეტყობინებების სიხშირე ცვალებადია. შეიძლება მოქმედებდეს შეტყობინებებისა და მონაცემთა ტარიფები. იხილეთ ჩვენი %{privacy_policy_link} და %{terms_of_service_link}.",
+            "description_transactional_html": "შესაძლოა მიიღოთ ტექსტური შეტყობინებები შეკვეთის დადასტურებასთან და მიწოდების განახლებებთან დაკავშირებით. გამოსაწერად მიწერეთ STOP. დახმარებისთვის მიწერეთ HELP. შეტყობინებების სიხშირე სხვადასხვაგვარია. შეიძლება მოქმედებდეს შეტყობინებებისა და მონაცემთა ტარიფები. იხილეთ ჩვენი %{privacy_policy_modal_link} და %{terms_of_service_modal_link}."
+          },
+          "mobile_phone_number": "Მობილურის ნომერი",
+          "get_offers_by_text": "მიიღეთ შეთავაზებები ტექსტით"
+        },
+        "whatsapp": {
+          "disclaimer": {
+            "description_html": "WhatsApp-ის საშუალებით რეგისტრაციისას თქვენ ეთანხმებით, რომ მიიღებთ WhatsApp-ის მარკეტინგულ შეტყობინებებს მითითებულ ტელეფონის ნომერზე. თანხმობა არ არის შეძენის პირობა. გასაუქმებლად გამოაგზავნეთ შეტყობინება STOP. შეტყობინებების სიხშირე შეიძლება ვარირებდეს. შეიძლება დაწესდეს შეტყობინებებისა და მონაცემთა ტარიფები. იხილეთ ჩვენი %{privacy_policy_link} და %{terms_of_service_link}."
+          }
+        },
+        "unsubscribe": {
+          "title": "თქვენ გამოწერიდან გათიშული ხართ",
+          "description": "ჩვენგან მეტ შეტყობინებას კალათის შესახებ არ მიიღებთ."
+        },
+        "accept_shop_pay_marketing_checkbox_label": "გამომიწერეთ ამ მაღაზიის სიახლეები და შეთავაზებები"
+      },
+      "shop_policies": {
+        "policy_label": "პოლიტიკა",
+        "policies_label": "პოლიტიკა",
+        "select_policy_label": "აირჩიეთ პოლიტიკა",
+        "refund_policy": "თანხის დაბრუნების პოლიტიკა",
+        "privacy_policy": "კონფიდენციალურობის პოლიტიკა",
+        "terms_of_service": "მომსახურების პირობები",
+        "legal_notice": "იურიდიული ცნობა",
+        "shipping_policy": "გადაზიდვა",
+        "terms_of_sale": "გაყიდვის პირობები",
+        "subscription_policy": "გაუქმებები",
+        "purchase_options_policy": "შესყიდვის ვარიანტების პოლიტიკა",
+        "contact_information": "კონტაქტი",
+        "purchase_options_cancellation_policy": "გაუქმებები",
+        "cookie_preferences": "ქუქი-ფაილები",
+        "terms_and_policies": "პირობები და წესები"
+      },
+      "remote_policies": {
+        "unavailable_policy": "ამ მაღაზიისთვის %{policy_name} არ არის მოწოდებული. დამატებითი ინფორმაციისთვის დაუკავშირდით პირდაპირ %{shop_name}-ს."
+      },
+      "mor_policies": {
+        "terms_and_conditions": "ჩანაწერის გამყიდველის წესები და პირობები",
+        "privacy_policy": "ჩანაწერების კომერციული აგენტის კონფიდენციალურობის პოლიტიკა"
+      },
+      "markets": {
+        "invalid_market_manager_error": "გადახდის განხორციელებამდე გადაამოწმეთ თქვენი საკონტაქტო ინფორმაცია"
+      },
+      "notifications": {
+        "title": "შეტყობინებები"
+      },
+      "order_payment_collection": {
+        "custom_line_item_description": "გადასახდელი თანხა შეკვეთისთვის #%{order_name}",
+        "changes_summary": {
+          "added": {
+            "one": "დამატებულია",
+            "other": "დამატებულია %{count}"
+          },
+          "removed": "წაიშალა",
+          "subtracted": "წაიშალა %{count}",
+          "returned": "დაბრუნდა %{count}",
+          "return_line_item_removed": "წაიშალა %{count} დაბრუნებიდან"
+        },
+        "additional_payment_requested": "საჭიროა გადაიხადოთ %{total_outstanding}.",
+        "checkout_review_and_pay": "თქვენი შეკვეთა %{order_name} განახლდა. გთხოვთ, გადახედოთ ამ ცვლილებებს, შემდეგ კი გადაიხადოთ თქვენი შეკვეთის დასადასტურებლად.",
+        "order_updated_on": "თქვენი შეკვეთა განახლდა: %{last_edited_at}.",
+        "order_review_and_pay": "თქვენი შეკვეთა განახლდა. შეკვეთის დასადასტურებლად გადახედეთ და გადაიხადეთ.",
+        "pay_now": "გადაიხადე ახლავე"
+      },
+      "change_currency": {
+        "currency_button_label": "%{currency} (%{currency_symbol})",
+        "credit_card_will_be_charged_html": "თქვენი საკრედიტო ბარათიდან ჩამოიჭრება %{amount}",
+        "payment_total_label": "გადასახდელი ჯამი",
+        "conversion_rate": "1 %{from_currency_code} = %{rate} %{to_currency_code}",
+        "change_currency_link": "შეცვლა %{currency_name}-ზე",
+        "card_provider_fx_charges_warning": "თქვენს ბარათის მომწოდებელს შეუძლია დააკისროს საკომისიო %{currency_code} ტრანზაქციებზე.",
+        "currency_not_supported_by_shop": "თქვენ მიერ არჩეული ვალუტა უკვე მიუწვდომელია. ყველა ფასი ახლა მოცემულია %{currency_code}-ში."
+      },
+      "change_country": {
+        "cart_updated_based_on_country": "თქვენი კალათა განახლდა თქვენი მიწოდების ქვეყნის მიხედვით.",
+        "cart_and_currency_updated_based_on_country": "თქვენი კალათა და ვალუტა განახლებულია მიწოდების ქვეყნის მიხედვით.",
+        "currency_updated_for_country": "ვალუტა განახლდა %{country}-სთვის"
+      },
+      "change_cart_localization": {
+        "verify_shipping_address": "თქვენი ქვეყანა/რეგიონი განახლდა. საყიდლების გასაგრძელებლად, მიუთითეთ მიტანის მისამართი."
+      },
+      "tips": {
+        "title": "ჩაამატეთ წვერი",
+        "description": "გამოხატეთ მხარდაჭერა %{shop_name}–ის გუნდის მიმართ",
+        "presets_description": "აირჩიეთ ჩაის ფულის პროცენტულობა",
+        "custom_label": "საკუთარი ჩაის ფული",
+        "add_tip": "ჩაამატეთ წვერი",
+        "update_tip": "განაახლეთ რჩევა",
+        "message": "გმადლობთ, ვაფასებთ.",
+        "preset_label": "%{tip_percent} %"
+      },
+      "shipping": {
+        "loading_progressive_rates": "მეტი განაკვეთის ძიება…",
+        "no_other_methods_available": "სხვა მეთოდები ხელმისაწვდომი არ არის.",
+        "duties_and_taxes_options": {
+          "ddu_title": "გადახდა მიტანისას",
+          "ddu_caption": "შესაძლოა დაწესდეს დამატებითი გადასახადი",
+          "ddp_title": "გადაიხადე ახლავე",
+          "ddp_caption": "მიტანაზე დამატებითი საფასური არ მოქმედებს"
+        },
+        "shipping_method_combinations": {
+          "without_separator": "%{firstMethod}, %{secondMethod}",
+          "with_separator": "%{rest}, %{current},",
+          "combination": "%{rest} და %{current}"
+        },
+        "shipping_used_as_billing_notice": "ეს ასევე გამოყენებული იქნება, როგორც თქვენი საანგარიშსწორებო მისამართი ამ შეკვეთისთვის.",
+        "address_update": "მისამართის განახლება",
+        "shipping_address_title": "გაგზავნა",
+        "shipping_address_rollup_accessibility_label": "გადაზიდვის მისამართის ვარიანტები",
+        "third_party_address_timeout": "მისამართების ჩატვირთვა ვერ ხერხდება. სცადეთ ხელახლა ან გამოიყენეთ სხვა მისამართი.",
+        "third_party_address_error": "მისამართის არჩევისას შეცდომა მოხდა. ხელით შეიყვანეთ თქვენი მისამართი ქვემოთ.",
+        "third_party_payment_timeout": "გადახდის მეთოდების ჩატვირთვა შეუძლებელია. სცადეთ ხელახლა ან გამოიყენეთ სხვა გადახდის მეთოდი.",
+        "third_party_payment_error": "გადახდის არჩევის ჩატვირთვისას მოხდა შეცდომა. გამოიყენეთ გადახდის სხვა მეთოდი.",
+        "add_address": "გამოიყენეთ სხვა მისამართი",
+        "add_delivery_instructions": "მიწოდების ინსტრუქციების დამატება",
+        "edit": "შეცვლა",
+        "delete": "წაშლა",
+        "back": "უკან",
+        "address_more": "მეტი მოქმედება ამ მისამართისთვის",
+        "address_edit": "მისამართის რედაქტირება",
+        "address_delete": "მისამართის წაშლა",
+        "address_confirm": "დარწმუნებული ხართ, რომ გსურთ ამ მისამართის წაშლა თქვენი ანგარიშიდან?",
+        "address_default": "ნაგულისხმევად დაყენება",
+        "address_form": {
+          "add_address": "მისამართის დამატება",
+          "save": "შენახვა",
+          "cancel": "გაუქმება",
+          "edit": "მისამართის რედაქტირება",
+          "update": "ცვლილებების შენახვა",
+          "generic_error": "თქვენი მისამართის შენახვა ვერ მოხერხდა. სცადეთ ხელახლა.",
+          "one_time_address_subtitle": "ამ შეკვეთისთვის გამოიყენეთ ერთჯერადი მისამართი"
+        },
+        "different_shipping_method_summary": "მიუთითეთ მიწოდების სხვა მისამართი მიწოდების ხელმისაწვდომი მეთოდების სანახავად",
+        "invalid_shipping_method_summary": "მიწოდების მეთოდების სანახავად, გთხოვთ, მიუთითოთ მიწოდების მისამართი.",
+        "invalid_shipping_method_summary_selected": "აირჩიეთ მიწოდების სხვა მისამართი, რათა იხილოთ მიწოდების არსებული მეთოდები",
+        "method_summary": {
+          "incomplete_address_entered": "გთხოვთ, შეიყვანოთ მიწოდების სრული მისამართი, რათა ნახოთ მიწოდების არსებული მეთოდები",
+          "incomplete_address_selected": "გადაზიდვის მეთოდების სანახავად აირჩიეთ მიწოდების სრული მისამართი"
+        },
+        "local_pickup": {
+          "search_address": "მისამართის ძიება",
+          "rollup_title": "ასაღები ადგილი",
+          "rollup_accessibility_label": "პიკაპის ადგილმდებარეობის ვარიანტები"
+        },
+        "missing_shipping_address": "მიწოდების მისამართი აკლია",
+        "split_shipping_merchandise_quantity_label_standard": "%{quantity} ერთეული",
+        "split_shipping_merchandise_quantity_label_additional": "კიდევ +%{quantity}",
+        "split_shipping_merchandise_shipment_number": "გზავნილი %{number}–დან %{total}–მდე",
+        "pre_order_ships_now": "გემები ახლა",
+        "pre_order_ships_later": "მოგვიანებით ჩამოვა",
+        "pre_order_ships_date": "გამოიგზავნება %{date}",
+        "split_shipping_shipped_by_shop": "გამოგზავნილია %{shop_name}-ის მიერ",
+        "split_shipping_multiple_shipment_label": "მრავალჯერადი ტვირთი",
+        "split_shipping_shipping_label": "მეთოდი",
+        "split_shipping_shipment_notice": "თქვენი შეკვეთა ჩამოვა %{quantity_shipments}",
+        "split_shipping_first_shipment_notice": "თქვენი პირველი შეკვეთა ჩამოვა %{quantity_shipments}-ში",
+        "split_shipping_multiple_shipment_quantity_label": "%{quantity} გადაზიდვა",
+        "split_shipping_multiple_shipment_notice": "თქვენი შეკვეთა რამდენიმე გზავნილად ჩამოვა.",
+        "split_shipping_multiple_shipment_notice_one_time_purchase": "თქვენი შეკვეთა ჩამოვა %{quantity} ამანათად",
+        "split_shipping_shipment_count_notice_one_time_purchase": {
+          "one": "თქვენი შეკვეთა ჩამოვა %{count} გზავნილად",
+          "other": "თქვენი შეკვეთა ჩამოვა %{count} გზავნილად"
+        },
+        "split_shipping_more_shipping_options": "მეტი მიწოდების ვარიანტი",
+        "split_shipping_shipment_number": "გზავნილი %{number}",
+        "split_shipping_option_free": "უფასო მიტანა",
+        "split_shipping_option_lowest_price": "ყველაზე დაბალი ფასი",
+        "split_shipping_option_fastest": "ყველაზე სწრაფი",
+        "split_shipping_option_recommended": "რეკომენდებულია",
+        "split_shipping_option_custom": "მორგება",
+        "add_shipping_address": "დაამატეთ მიწოდების მისამართი",
+        "add_new_delivery_address": "ახალი მიწოდების მისამართის დამატება",
+        "choose_new_address": "აირჩიეთ ახალი მისამართი"
+      },
+      "localized_fields": {
+        "additional_information": {
+          "title": "დამატებითი ინფორმაცია",
+          "tax_credential_br": "CPF/CNPJ",
+          "shipping_credential_br": "CPF/CNPJ",
+          "shipping_credential_kr": "პირადი საბაჟო კოდი",
+          "shipping_credential_cn": "საცხოვრებელი ადგილის საიდენტიფიკაციო ნომერი",
+          "tax_credential_it": "ფისკალური კოდი (არასავალდებულო)",
+          "tax_email_it": "PEC (არასავალდებულო)",
+          "tax_credential_cl": "მარშრუტი",
+          "shipping_credential_cl": "მარშრუტი",
+          "tax_credential_co": "პირადობის მოწმობა/დღგ",
+          "tax_credential_type_co": "მოწმობის ტიპი",
+          "shipping_credential_co": "პირადობის მოწმობა/დღგ",
+          "shipping_credential_type_co": "მოწმობის ტიპი",
+          "tax_credential_cr": "საიდენტიფიკაციო ნომერი/RUT",
+          "shipping_credential_cr": "საიდენტიფიკაციო ნომერი/RUT",
+          "tax_credential_ec": "CI/RUC/IVA",
+          "shipping_credential_ec": "CI/RUC/IVA",
+          "tax_credential_gt": "დღგ/ИНН",
+          "shipping_credential_gt": "დღგ/ИНН",
+          "tax_credential_id": "NPWP",
+          "shipping_credential_id": "NPWP",
+          "tax_credential_my": "საიდენტიფიკაციო/სარეგისტრაციო ნომერი",
+          "shipping_credential_my": "საიდენტიფიკაციო/სარეგისტრაციო ნომერი",
+          "shipping_credential_mx": "RFC",
+          "tax_credential_mx": "RFC",
+          "tax_credential_type_mx": "საგადასახადო რეჟიმი",
+          "tax_credential_use_mx": "CFDI-ის გამოყენება",
+          "tax_credential_py": "CI/RUC/IVA",
+          "shipping_credential_py": "CI/RUC/IVA",
+          "tax_credential_pe": "DNI/RUC/CE",
+          "shipping_credential_pe": "DNI/RUC/CE"
+        }
+      }
     }
   }
 }
