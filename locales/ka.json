@@ -1302,6 +1302,134 @@
         "resources_card_show_less": "ნაკლების ჩვენება",
         "loading_form_accessibility_message": "გადახდის მეთოდის განახლების ფორმის ჩატვირთვა"
       }
+    },
+    "addresses": {
+      "back_button": "უკან",
+      "back_button_accessibility_label": "უკან მისამართის რედაქტირებაზე {{address}}",
+      "add_address_banner": "გადახდისას მისამართების დამატება",
+      "no_addresses_banner": "მისამართები არ არის დამატებული",
+      "address_deleted_notification": "მისამართი წაშლილია",
+      "cancel_adding_address_accessibility_label": "მისამართის დამატების გაუქმება",
+      "cancel_deletion_button": "გაუქმება",
+      "cancel_deletion_button_accessibility_label": "{{address}}-ის წაშლის გაუქმება",
+      "default_address": {
+        "badge_label": "ნაგულისხმევი",
+        "title": "ნაგულისხმევი მისამართი",
+        "title_accessibility_label": "Default address: {{address}}"
+      },
+      "delete_button": "წაშლა",
+      "delete_button_accessibility_label": "წაშალეთ {{address}}",
+      "delete_confirmation_button": "მისამართის წაშლა",
+      "delete_confirmation_button_accessibility_label": "წაშალეთ {{address}}",
+      "delete_confirmation_message": "მისამართის წაშლა? არსებულ შეკვეთებზე ეს არ იმოქმედებს.",
+      "delete_confirmation_title": "მისამართის წაშლა?",
+      "delete_confirmation_description": "არსებულ შეკვეთებზე ეს არ იმოქმედებს.",
+      "edit_button": "შეცვლა",
+      "edit_button_accessibility_label": "მისამართის რედაქტირება {{address}}",
+      "edit_section_accessibility_label": "მისამართის რედაქტირება {{address}}",
+      "edit_modal_title": {
+        "default": "მისამართის რედაქტირება",
+        "billing": "საბილინგო მისამართის რედაქტირება",
+        "shipping": "შეცვალეთ მიწოდების მისამართი"
+      },
+      "loading_accessibility_message": "ჩატვირთვის მისამართი",
+      "loading_addresses_accessibility_message": "მისამართების ჩატვირთვა",
+      "loading_billing_accessibility_message": "საბილინგო მისამართის ჩატვირთვა",
+      "loading_finished_accessibility_message": "მისამართების ახალი გვერდი ჩაიტვირთა",
+      "loading_shipping_accessibility_message": "მიწოდების მისამართის ჩატვირთვა",
+      "pagination": {
+        "load_more": "მეტი ჩვენება",
+        "load_more_accessibility_label": "მეტი მისამართის ჩვენება"
+      },
+      "save_new_address_accessibility_label": "მისამართის შენახვა",
+      "title": "მისამართები",
+      "billing_address_dropdown_placeholder": "ბილინგის მისამართი"
+    },
+    "address_form": {
+      "attention": "ყურადღება!",
+      "attention_company": "კომპანია/ყურადღება",
+      "attention_help_text": "პირის ან დეპარტამენტის დასახელება",
+      "auto_complete_close_accessibility_label": "შემოთავაზებების დახურვა",
+      "auto_complete_title": "შეთავაზებები",
+      "billing_address": "გამოიყენეთ როგორც გადახდის მისამართი",
+      "cancel": "გაუქმება",
+      "cancel_accessibility_label": "მისამართის რედაქტირების გაუქმება {{address}}",
+      "creation_success_notification": "მისამართი დამატებულია",
+      "default_address": "ეს ჩემი ნაგულისხმევი მისამართია",
+      "default_address_creation_success_notification": "ნაგულისხმევი მისამართი დამატებულია",
+      "default_address_update_success_notification": "ნაგულისხმევი მისამართი განახლებულია",
+      "loading_add_form_accessibility_message": "ახალი მისამართის ფორმის ჩატვირთვა",
+      "loading_edit_form_accessibility_message": "მისამართის შეცვლის ფორმის ჩატვირთვა",
+      "loading_form_accessibility_message": "მისამართის ფორმის ჩატვირთვა",
+      "loading_finished_accessibility_message": "მისამართის ფორმა ჩაიტვირთა",
+      "save": "შენახვა",
+      "save_accessibility_label": "მისამართის შენახვა {{address}}",
+      "section_title_accessibility_label": "მისამართის დამატება",
+      "update_success_notification": "მისამართი განახლებულია"
+    },
+    "account_menu": {
+      "signed_out_state": {
+        "sheet_title": "შესვლა ან ანგარიშის შექმნა",
+        "section_divider": "ავტორიზაციის მეტი გზა",
+        "alternate_divider": "ან",
+        "use_email_button": "გამოიყენე ელფოსტა",
+        "email_field_label": "ელფოსტა",
+        "orders_button": "შეკვეთები",
+        "profile_button": "პროფილი",
+        "shop_login_button": "შედით Shop-ით",
+        "continue_with_google": "გაგრძელება Google-ით",
+        "continue_with_facebook": "განაგრძეთ Facebook-ის გამოყენება"
+      },
+      "signed_in_state": {
+        "greeting_with_name": "გამარჯობა, {{first_name}}",
+        "greeting_without_name": "ანგარიში",
+        "orders_button": "შეკვეთები",
+        "profile_button": "პროფილი"
+      },
+      "location_picker": {
+        "sheet_title": "ლოკაციები",
+        "search_field_placeholder": "ძიება"
+      },
+      "aria_labels": {
+        "close_menu": "მენიუს დახურვა",
+        "back_to_main_menu": "მთავარ მენიუში დაბრუნება {{title}}-დან",
+        "open_submenu": "{{title}}, ქვემენიუს გახსნა",
+        "loading_menu": "მენიუს ჩატვირთვა",
+        "account": "ანგარიში",
+        "sign_in_with_email": "შედით ელფოსტით",
+        "sign_in": "შესვლა"
+      }
+    },
+    "B2B": {
+      "account_information": {
+        "company_card_name_label": "კომპანიის სახელი",
+        "company_card_section_accessibility_label": "კომპანია"
+      },
+      "locations": {
+        "contact_contact": "კონტაქტი",
+        "contact_email": "ელფოსტა",
+        "contact_list_title": "ხალხი",
+        "contact_name": "სახელი",
+        "contact_permissions": "ნებართვები",
+        "contact_phone_number": "ტელეფონის ნომერი",
+        "location_picker_label": "ადგილმდებარეობის სახელი",
+        "location_picker_accessibility_label": "ადგილის სახელი: {{locationName}}",
+        "net_payment_terms_description": "{{name}}: გადახდები {{numberOfDays}} დღის განმავლობაში",
+        "deposit_percentage": "{{percentage}} დეპოზიტი",
+        "own_role_contact_name": "თქვენ",
+        "pagination": {
+          "load_more": "მეტი ჩვენება",
+          "load_more_accessibility_label": "აჩვენეთ მეტი ლოკაცია"
+        },
+        "payment_details_title": "გადახდის დეტალები",
+        "payment_terms": "გადახდის პირობები",
+        "permissions_label": "თქვენი ნებართვები",
+        "permissions_title": "ნებართვები",
+        "section_title": "ადგილმდებარეობა",
+        "shipping_address_required": "ამ ლოკაციაზე შეკვეთების გასაკეთებლად დაამატეთ მიწოდების მისამართი.",
+        "staff_and_permissions_title": "პერსონალი და ნებართვები",
+        "tax_details_title": "საგადასახადო დეტალები"
+      }
     }
   }
 }
