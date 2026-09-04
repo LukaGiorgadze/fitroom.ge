@@ -148,25 +148,26 @@
                     "padding-inline-end": 0
                   },
                   "blocks": {}
+                },
+                "sku_fitroom": {
+                  "type": "sku",
+                  "settings": {
+                    "type_preset": "paragraph",
+                    "width": "100%",
+                    "alignment": "left",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
                 }
               },
               "block_order": [
                 "text_xpVMaM",
-                "price_tVjtKg"
+                "price_tVjtKg",
+                "sku_fitroom"
               ]
-            },
-            "sku_fitroom": {
-              "type": "sku",
-              "settings": {
-                "type_preset": "paragraph",
-                "width": "100%",
-                "alignment": "left",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
             },
             "divider_VJhene": {
               "type": "_divider",
@@ -257,7 +258,6 @@
           },
           "block_order": [
             "group_icgrde",
-            "sku_fitroom",
             "divider_VJhene",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",

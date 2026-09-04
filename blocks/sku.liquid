@@ -38,7 +38,7 @@
 %}
 
 <product-sku-component
-  class="text-block {{ text_block_classes }} text-{{ block_settings.alignment }} {{ block_settings.type_preset | default: 'paragraph' }} spacing-style"
+  class="product-sku text-block {{ text_block_classes }} text-{{ block_settings.alignment }} {{ block_settings.type_preset | default: 'paragraph' }} spacing-style"
   data-product-id="{{ product_resource.id }}"
   style="
     {% if sku == blank %}
@@ -54,6 +54,15 @@
 >
   {% render 'sku', product_resource: product_resource %}
 </product-sku-component>
+
+{% stylesheet %}
+  .product-sku {
+    margin-block-start: -8px;
+    color: rgb(var(--color-rgb, var(--color-foreground-rgb)) / var(--opacity-subdued-text));
+    font-size: min(0.85em, var(--font-paragraph--size));
+    font-weight: var(--font-paragraph--weight);
+  }
+{% endstylesheet %}
 
 {% schema %}
 {
