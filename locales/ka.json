@@ -761,5 +761,281 @@
         }
       }
     }
+  },
+  "customer_accounts": {
+    "orders": {
+      "order_list": {
+        "carousel": {
+          "previous": "წინა",
+          "next": "შემდეგი"
+        },
+        "items": {
+          "one": "{{count}} ელემენტი",
+          "other": "{{count}} ნივთი"
+        },
+        "no_filtered_results_description": "წაშალეთ ან დაარეგულირეთ ფილტრები თქვენი შეკვეთების სანახავად",
+        "no_filtered_results_title": "გაფილტრული შედეგები არ არის",
+        "order_link": "შეკვეთის ნახვა {{name}}",
+        "order_number": "შეკვეთა {{name}}",
+        "orders_title": "დადასტურებულია",
+        "pagination": {
+          "nav_accessibility_label": "შეკვეთების ნავიგაციის ღილაკები",
+          "next": "შემდეგი",
+          "next_accessibility_label": "შემდეგი შეკვეთები",
+          "previous": "წინა",
+          "previous_accessibility_label": "წინა შეკვეთები",
+          "load_more": "მეტი ჩვენება",
+          "load_more_accessibility_label": "აჩვენე მეტი შეკვეთა"
+        },
+        "order_status_message": {
+          "list_view": {
+            "view_order_for_details": "დეტალებისთვის იხილეთ შეკვეთა",
+            "estimated_delivery": "მოსალოდნელი {{date}}",
+            "last_updated": "ბოლოს განახლდა {{date}}"
+          },
+          "table_view": {
+            "estimated_delivery": "სავარაუდო მიწოდება: {{date}}"
+          }
+        },
+        "payment_status": {
+          "gallery_view": {
+            "overdue": "გადახდის ვადა გაცდენილია",
+            "due": "გადახდის ვადაა {{date}}",
+            "due_today": "გადახდის ვადა დღეს იწურება",
+            "due_without_date": "გადასახდელი თანხა",
+            "due_on_fulfillment": "გადახდა სრულად შესრულებისას",
+            "pay_to_confirm": "გადაიხადეთ დასადასტურებლად",
+            "payment_not_due": "გადახდის ვადა ჯერ არ დამდგარა"
+          },
+          "list_view": {
+            "overdue": "ვადაგადაცილებული",
+            "due": "ვადა {{date}}",
+            "due_today": "დღეს ასრულდება",
+            "paid": "გადახდილია",
+            "due_without_date": "გამოწვეული",
+            "due_on_fulfillment": "შესრულებისთანავე.",
+            "pay_to_confirm": "გადაიხადეთ დასადასტურებლად",
+            "payment_not_due": "ვადა ჯერ არ დამდგარა"
+          }
+        },
+        "sort_by": "დალაგება: {{option}}",
+        "sort_options_accessibility_label": "დადასტურებული შეკვეთების სორტირების პარამეტრები",
+        "sort_hide_options_accessibility_label": "დადასტურებული შეკვეთებისთვის დახარისხების პარამეტრების დამალვა.",
+        "sort_show_options_accessibility_label": "დადასტურებული შეკვეთების დახარისხების პარამეტრების ჩვენება.",
+        "sort_currently_sorted_by_accessibility_label": "ამჟამად დალაგებულია: {{option}}",
+        "sort": {
+          "date": {
+            "newest": "უახლესიდან უძველესისკენ",
+            "oldest": "უმრავლესობიდან უახლესამდე"
+          },
+          "location": {
+            "ascending": "მდებარეობა (A-Z)",
+            "descending": "მდებარეობა (Z-A)"
+          },
+          "order_number": {
+            "ascending": "შეკვეთის ნომერი (ზრდადობით)",
+            "descending": "შეკვეთის ნომერი (კლებადობით)"
+          },
+          "order_total": {
+            "ascending": "შეკვეთის ჯამი (ზრდის მიხედვით)",
+            "descending": "ჯამის მიხედვით დალაგება (კლებადობით)"
+          }
+        },
+        "location_filter_picker": {
+          "all_location": "ყველა ლოკაცია",
+          "current_location": "მიმდინარე მდებარეობა",
+          "switch_view": "ხედის შეცვლა"
+        },
+        "filter": {
+          "clear_section": "განყოფილების გასუფთავება",
+          "apply": "მიმართვა",
+          "date_section_accessibility_label": "ფილტრაცია {{sectionTitle}}-ის მიხედვით",
+          "date": {
+            "start_date": "დაწყების თარიღი",
+            "end_date": "დასრულების თარიღი",
+            "title": "შეკვეთის თარიღი",
+            "today": "დღეს",
+            "last_7_days": "ბოლო 7 დღე",
+            "last_30_days": "ბოლო 30 დღე",
+            "last_90_days": "ბოლო 90 დღე",
+            "last_365_days": "ბოლო 12 თვე",
+            "custom": "მორგება"
+          }
+        },
+        "show_order_actions_accessibility_label": "შეკვეთის მოქმედებების ჩვენება შეკვეთისთვის {{name}}",
+        "view_order": "შეკვეთის ნახვა",
+        "view_order_accessibility_label": "შეკვეთის ნახვა {{orderName}}"
+      },
+      "order_status": {
+        "fulfillment_tracking": {
+          "delivery_progress_heading": "მიწოდების პროგრესი",
+          "status": {
+            "attempted_delivery": "მიტანის მცდელობა",
+            "buyer_action_required": "მოითხოვება მოქმედება",
+            "carrier_picked_up": "გადამზიდმა აიღო",
+            "confirmed": "დადასტურებულია",
+            "delayed": "დაგვიანებულია",
+            "delivered": "მიწოდებულია",
+            "exception": "მიტანის პრობლემა",
+            "failure": "მიტანის პრობლემა",
+            "in_transit": "გზაშია",
+            "label_printed": "ლეიბლი დაიბეჭდა",
+            "label_purchased": "ლეიბლი შეძენილია",
+            "out_for_delivery": "მიწოდებაზეა",
+            "picked_up": "ავიღე",
+            "ready_for_pickup": "მზადაა წასაღებად",
+            "ready_for_recipient_pickup": "მზადაა წასაღებად",
+            "returning_to_sender": "გამომგზავნთან დაბრუნება"
+          }
+        },
+        "attempted_delivery_label": "მიტანის მცდელობა",
+        "attempted_to_deliver_label": "მიტანის მცდელობა",
+        "preparing_for_shipping_label": "იგზავნება",
+        "ready_for_pickup_label": "მზადაა წასაღებად",
+        "ready_for_pickup_description": "ეს ნივთები ასაღებად მზადაა. შეკვეთის ასაღებად თან იქონიეთ შეკვეთის დადასტურება.",
+        "ready_for_pickup_location": "თქვენი შეკვეთა მზადაა ასაღებად ლოკაციაზე",
+        "ready_for_pickup_show_qr_description": "აჩვენეთ ეს QR კოდი შეკვეთის გატანისას.",
+        "picked_up_label": "ავიღე",
+        "canceled_label": "გაუქმებულია",
+        "canceled_title": "თქვენი შეკვეთა გაუქმებულია",
+        "come_back": "დაუბრუნდით ამ გვერდს თქვენი გადაზიდვის სტატუსის განახლებისთვის.",
+        "company_tracking_number": "{{company}} თრექინგის ნომერი:",
+        "confirmed_label": "დადასტურებულია",
+        "confirmed_title": "თქვენი შეკვეთა დადასტურებულია",
+        "confirmed_description_pickup": "ჩვენ ვამზადებთ ამ ნივთებს ასაღებად.",
+        "confirmed_description_shipping": "ამ ნივთებს გადასაზიდად ვამზადებთ.",
+        "confirmed_description_digital": "თქვენს შეკვეთაზე მზადყოფნისას მიიღებთ ელფოსტას."
+      }
+    },
+    "payment_methods": {
+      "google_pay": {
+        "loading": "Google Pay-ის ჩატვირთვა",
+        "errors": {
+          "generic": "Google Pay-ს პრობლემა შეექმნა. სცადეთ ხელახლა ან გამოიყენეთ გადახდის სხვა მეთოდი.",
+          "missing_billing_address": "Google Pay-ს საჭიროებს საკონტაქტო მისამართს. გთხოვთ, დაამატოთ ის თქვენს ანგარიშზე."
+        }
+      },
+      "pay_pal": {
+        "iframe_title_accessibility_label": "დაამატეთ PayPal-ის გადახდის მეთოდი",
+        "loading_accessibility_message": "PayPal-ის ჩატვირთვა",
+        "errors": {
+          "generic": "PayPal-თან დაკავშირებით პრობლემაა. სცადეთ ხელახლა ან გამოიყენეთ გადახდის სხვა მეთოდი."
+        }
+      },
+      "apple_pay": {
+        "loading": "Apple Pay-ის ჩატვირთვა",
+        "errors": {
+          "generic": "Apple Pay-თან დაკავშირებით პრობლემა შეიქმნა. სცადეთ თავიდან ან გამოიყენეთ სხვა საგადახდო მეთოდი.",
+          "not_available": "Apple Pay მიუწვდომელია ამ მოწყობილობაზე.",
+          "missing_billing_address": "Apple Pay-ს მოითხოვს გადახდის მისამართს. გთხოვთ, დაამატოთ ის თქვენს ანგარიშს."
+        }
+      },
+      "store_credit": {
+        "label": "მაღაზიის კრედიტი",
+        "accessibility_label": "მაღაზიის კრედიტი - {{formattedBalance}}",
+        "expirable_amounts_button": "ვადის გასვლის მქონე თანხების ნახვა",
+        "expirable_amounts_label": "ვადაგასული თანხები",
+        "details_modal": {
+          "load_error": "მაღაზიის კრედიტის ჩატვირთვა ვერ მოხერხდა.",
+          "title": "ვადაგასული მაღაზიის კრედიტი",
+          "balance_label": "ბალანსი",
+          "expiration_date_label": "ვარგისიანობის ვადა",
+          "amount_label": "თანხა",
+          "date_label": "თარიღი",
+          "event_label": "ღონისძიება",
+          "events": {
+            "adjustment": "კორექტირება",
+            "order_payment": "შეკვეთის გადახდა",
+            "order_refund": "შეკვეთის თანხის დაბრუნება",
+            "payment_failure": "გადახდა ვერ განხორციელდა",
+            "payment_returned": "გადახდა დაბრუნდა",
+            "order_cancellation": "შეკვეთის გაუქმება",
+            "tax_finalization": "გადასახადის დასრულება"
+          },
+          "expirable_balance_info": "თქვენი ბალანსის ნაწილს ვადა გაუვა მომავალ თარიღში",
+          "expirable_amount_label": "ჯამური ვადაგასული თანხა",
+          "expirable_amounts_info": "მალე ვადაგასული თანხები პირველ რიგში ჩამოიჭრება შეკვეთისას.",
+          "expirable_amounts_button": "ნახვა",
+          "expired_amounts_button": "ვადიადაებული თანხების ნახვა",
+          "pagination": {
+            "expirable_transactions_loading": "ვადის გასვლის მქონე მეტი თანხის ჩატვირთვა",
+            "transactions_loading": "მეტი ტრანზაქციის ჩატვირთვა",
+            "load_more_label": "მეტი ჩვენება",
+            "load_more_accessibility_label": "ვადის გასვლის მეტი რაოდენობის ჩვენება",
+            "load_more_transactions_accessibility_label": "მეტი ტრანზაქციის ჩვენება",
+            "expirable_transactions_loaded": "მეტი ვადაგასული თანხა აიტვირთა",
+            "transactions_loaded": "მეტი ტრანზაქცია ჩაიტვირთა"
+          },
+          "expirable_indicator": "{{formattedAmount}} ვადა გაუვა",
+          "expirable_indicator_accessibility_label": "{{formattedAmount}} ვადა გაუვა. ნახეთ ვადაგასული თანხები.",
+          "expirable_indicator_with_date_accessibility_label": "{{formattedAmount}} იწურება {{date}}. ვადის გასვლის პირას მყოფი თანხების ნახვა.",
+          "expires_at": "ვადა იწურება {{date}}",
+          "expirable_transactions_list_accessibility_label": "ვადაგასული მაღაზიის კრედიტის ტრანზაქციები",
+          "loading_accessibility_message": "მაღაზიის კრედიტის დეტალების ჩატვირთვა",
+          "transactions_list_accessibility_label": "მაღაზიის კრედიტით განხორციელებული ტრანზაქციები",
+          "transaction_types": {
+            "credit": "დამატებულია",
+            "debit": "დახარჯული",
+            "debit_revert": "დაბრუნდა თანხა",
+            "expiration": "ვადაგასული"
+          }
+        }
+      },
+      "payment_details": {
+        "title": "გადახდის მეთოდის დეტალები",
+        "credit_card_details_accessibility_label": "ending in {{lastDigits}}",
+        "billing_title": "ბილინგის მისამართი",
+        "card_info_title": "ბარათის ინფორმაცია",
+        "payment_method_expiring_on": "ვადა გადის {{expiryDate}}-ზე",
+        "payment_method_expired_on": "ამოიწურა {{expiryDate}}-ზე",
+        "preauthorized_payments": "წინასწარ ავტორიზებული გადახდები",
+        "close_payment_modal": "დახურვა",
+        "close_payment_modal_accessibility_label": "გადახდის მეთოდის დეტალების მოდალური ფანჯრის დახურვა",
+        "payment_method_not_found_error": "გადახდის მეთოდის მოძიება ვერ ხერხდება",
+        "payment_details_loading": "გადახდის მეთოდის დეტალების ჩატვირთვა",
+        "pre_authorized_payments": "წინასწარ ავტორიზებული გადახდები",
+        "total_amount_of_subscription_line_items_left": "და {{total}} სხვა",
+        "total_amount_of_subscription_line_items_left_accessibility_label": "{{totalItems}} სულ ნივთი, ნაჩვენებია {{totalItemsToDisplay}} ნივთი.",
+        "next_payment_due": "შემდეგი გადახდის ვადა {{dueDateInMonthDayYear}}",
+        "edit_payment_method_button": "შეცვლა",
+        "edit_payment_method_button_accessibility_label": "გადახდის მეთოდის რედაქტირება, რომელიც მთავრდება {{lastDigits}}-ით",
+        "loading_shop_pay": "Shop Pay-ის ჩატვირთვა",
+        "invalid_payment_method": "გადახდის არასწორი მეთოდი",
+        "invalid_payment_method_message": "გამოიყენეთ ახალი საკრედიტო ბარათი, რათა გააგრძელოთ მომავალი შეკვეთების მიღება.",
+        "replace_payment_method": "გადახდის მეთოდის შეცვლა",
+        "checkout_card_banner": "ეს გადახდის მეთოდი შეიძლება გამოყენებულ იქნას მხოლოდ წინასწარ ავტორიზებული გადახდებისთვის. ის არ გამოჩნდება სალაროში, თუ შესული ხართ ამ მაღაზიაში.",
+        "default_checkbox": "ნაგულისხმევად დაყენება",
+        "default_checkbox_accessibility_label": "ეს გადახდის მეთოდი დააყენეთ ნაგულისხმევად",
+        "replace_payment_method_button": "შეცვლა"
+      },
+      "edit_payment_method": {
+        "title": "გადახდის მეთოდის რედაქტირება",
+        "save_payment_method_button": "შენახვა",
+        "cancel_edit_payment_method_button": "გაუქმება",
+        "payment_method_updated_toast": "გადახდის მეთოდი განახლდა",
+        "billing_address": "ბილინგის მისამართი",
+        "billing_address_add_new": "ახლის დამატება",
+        "billing_address_choose_from_list": "აირჩიეთ სიიდან",
+        "future_purchases_notice": "ეს გადახდის მეთოდი შეინახება მომავალი შესყიდვებისთვის.",
+        "generic_error": "განახლებისას მოხდა შეცდომა. გთხოვთ, სცადოთ ხელახლა."
+      },
+      "update_payment_method": {
+        "title": "გადახდის მეთოდის განახლება",
+        "button_title": "განახლება",
+        "billing_address": "ბილინგის მისამართი",
+        "disclaimer": "გადახდის ეს მეთოდი შეინახება მომავალი შესყიდვებისთვის და შეიძლება გამოყენებულ იქნას ნებისმიერი განმეორებითი ან გადავადებული შესყიდვისთვის.",
+        "error_message": "გადახდის მეთოდის განახლება შეუძლებელია",
+        "current": "დენი",
+        "subscriptions_title": "გამოწერები",
+        "subscriptions_list_accessibility_label": "გამოწერის პროდუქტების სია",
+        "pre_orders_title": "მომავალი",
+        "pre_orders_list_accessibility_label": "მომლოდინე შეკვეთის პროდუქტების სია",
+        "resources_list_accessibility_label": "ამ გადახდის მეთოდით გამოწერილი პროდუქტები და მომლოდინე შეკვეთების პროდუქტები",
+        "resources_card_scroll": "მეტი ნივთის სანახავად გადაფურცლეთ",
+        "resources_card_show_more": "მეტი ჩვენება",
+        "resources_card_show_less": "ნაკლების ჩვენება",
+        "loading_form_accessibility_message": "გადახდის მეთოდის განახლების ფორმის ჩატვირთვა"
+      }
+    }
   }
 }
