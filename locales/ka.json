@@ -534,7 +534,12 @@
           "change_value": "მნიშვნელობის შეცვლა",
           "section": "განყოფილება",
           "value": "ღირებულება"
-        }
+        },
+        "title": "მიმოხილვა",
+        "review_title": "შეუკვეთეთ",
+        "review_and_confirm_title": "გადახედეთ და დაადასტურეთ",
+        "checkout_as_guest": "სტუმრად შეძენა",
+        "account_more_actions": "ამ ანგარიშისთვის მეტი მოქმედება"
       },
       "marketing": {
         "accept_marketing_checkbox_label": "გამომიგზავნეთ სიახლეები და შეთავაზებები ელფოსტით",
@@ -1607,7 +1612,136 @@
         "thank_you_payments_app_pending_payment_description_default_with_missing_pick_up": "შეკვეთის დადასტურების მისაღებად დაგვიკავშირდით ელექტრონული ფოსტით ან ტელეფონით.",
         "thank_you_payments_app_pending_payment_description_default_with_email_and_phone": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
         "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_payment": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
-        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_pick_up": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ."
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_pick_up": "შეკვეთის ნომრის შემცველ დამადასტურებელ ელფოსტას მალე მიიღებთ.",
+        "delivered_description_html": "თქვენი შეკვეთა მიტანილია მითითებულ მისამართზე. თუ შეკვეთა არ მიგიღიათ, ან სხვა პრობლემები გაქვთ, %{contact_us}.",
+        "delivered_local_title": "თქვენი შეკვეთა მიწოდებულია.",
+        "delivered_local_description_html": "თქვენი შეკვეთა არ მიგიღიათ? %{let_us_know}.",
+        "choose_payment_method_later": "მოგვიანებით ავირჩიოთ გადახდის მეთოდი",
+        "picked_up_title": "თქვენი შეკვეთა გატანილია",
+        "picked_up_description_html": "თქვენი შეკვეთა %{location_name}-ში %{date}-ს აიღეს.",
+        "contact_us": "დაგვიკავშირდით",
+        "contact_us_lowercase": "დაგვიკავშირდით",
+        "contact_us_html": "გჭირდებათ დახმარება? %{contact_us}",
+        "updated_time": "განახლდა %{time_ago} წინ",
+        "failure": "არ მიწოდებულა",
+        "failed_title": "თქვენი შეკვეთა ვერ მოხერხდა",
+        "failed_contact_merchant": "მიმართეთ კომპანიას %{company} მიწოდების მოსაწყობად.",
+        "failed_contact_merchant_no_company": "დაგვიკავშირდით მიტანის მოსაწყობად.",
+        "non_shippable_title": "თქვენი შეკვეთა დასრულებულია.",
+        "let_us_know": "შეგვატყობინეთ",
+        "login_title": "შედით სისტემაში შეკვეთის ყველა დეტალის სანახავად",
+        "login_description": "თქვენი შეკვეთის ნომერს იპოვით იმ ქვითარში, რომელიც ელფოსტით მიიღეთ.",
+        "login_description_phone": "შეკვეთის ნომერს იპოვით ქვითარზე, რომელიც ტექსტური შეტყობინების სახით მიიღეთ.",
+        "login_not_customer_html": "არაა %{name}? შეგიძლია %{link}",
+        "login_reorder_link_text": {
+          "one": "ეს პროდუქტიც იყიდე",
+          "other": "ეს პროდუქტებიც შეიძინეთ"
+        },
+        "customer_information_hidden_fields_message": "ყველა მომხმარებლის ინფორმაციის სანახავად შედით სისტემაში.",
+        "cancelled_title": "თქვენი შეკვეთა გაუქმებულია",
+        "cancelled_description": "თქვენი შეკვეთა გაუქმდა %{date}-ს. შეკითხვების შემთხვევაში დაგვიკავშირდით.",
+        "order_number_label": "შეკვეთის ნომერი",
+        "customer_validation_error": "შეიყვანეთ ელფოსტა ან შეკვეთის ნომერი.",
+        "customer_validation_error_phone": "შეიყვანეთ ვალიდური ტელეფონის ან შეკვეთის ნომერი.",
+        "login": "შესვლა",
+        "unfulfilled_items_title": "იგზავნება",
+        "unfulfilled_items_description": "ამჟამად ამ ნივთებს გადასაზიდად ვამზადებთ.",
+        "marker": {
+          "current": "გადაზიდვის ამჟამინდელი მდებარეობა",
+          "shipping": "გამგზავნის მისამართი"
+        },
+        "pick_up_in_store_marker": {
+          "current": "გადაზიდვის ამჟამინდელი მდებარეობა",
+          "shipping": "ასაღები ადგილი"
+        },
+        "fulfillment": {
+          "fulfilled_table_title": "ნივთები ამ გადაზიდვაში",
+          "unfulfilled_table_title": "ნივთები მზადდება გასაგზავნად",
+          "product_image_label": "პროდუქტის სურათი",
+          "description_label": "აღწერა",
+          "quantity_label": "რაოდენობა"
+        },
+        "order_updates_description_missing": "თქვენ არ იღებთ შეტყობინებებს გაგზავნის შესახებ.",
+        "order_updates_subscribe_to_email_notifications": "მიიღეთ შეკვეთის სტატუსის შესახებ ინფორმაცია ელფოსტით",
+        "order_updates_subscribe_to_email_or_phone_notifications": "მიიღეთ შეკვეთის გაგზავნის განახლებები ელექტრონული ფოსტით ან ტექსტური შეტყობინებით",
+        "order_updates_subscribe_to_phone_notifications": "მიიღეთ შეკვეთის სტატუსი ტექსტური შეტყობინებით",
+        "order_updates_submit_subscription": "გაგზავნა",
+        "track_shipment": "გზავნილის თვალყურის დევნება",
+        "other_options": "სხვა ვარიანტები",
+        "delivery_information_label": "მიწოდების ინფორმაცია:",
+        "gift_card_sent_confirmation": "საჩუქრის ბარათები გაიგზავნა",
+        "qr_code": {
+          "send_link_to_phone": "ან გამოგვიგზავნეთ ბმული თქვენს ტელეფონზე",
+          "title": "ტელეფონზე მიკვლევა"
+        },
+        "shop_qr_with_sms_upsell": {
+          "qr_code": {
+            "title": "დაასკანერეთ ტელეფონით"
+          },
+          "sms": {
+            "title": "ან გამოგვიგზავნეთ ბმული თქვენს ტელეფონზე"
+          }
+        },
+        "view_business_customer_account": "ანგარიშის ნახვა",
+        "breadcrumbs_submitted": "გაგზავნილია",
+        "breadcrumbs_in_review": "განხილვაშია",
+        "breadcrumbs_confirmed": "დადასტურებულია",
+        "missing_shipping_address_banner": {
+          "title": "შეკვეთას არ აქვს მიწოდების მისამართი",
+          "text_html": "%{contact_us} თქვენი მისამართის დასამატებლად",
+          "contact_us": "დაგვიკავშირდით"
+        },
+        "first_payment_complete": "პირველი გადახდა დასრულებულია",
+        "in_store_purchase": "მაღაზიაში შეძენა",
+        "company_location_section_title": "კომპანია და ლოკაცია",
+        "thank_you_ready_for_picked_up": "თქვენი შეკვეთა %{address}-ზე იქნა აღებული.",
+        "ready_for_delivery": "მზადაა მიწოდებისთვის",
+        "order_updates_subscribe_to_email_notifications_failed": "ამ ელფოსტის შენახვა განახლებებისთვის შეუძლებელია. სცადეთ ხელახლა ან გამოიყენეთ სხვა ელფოსტა.",
+        "order_updates_subscribe_to_email_notifications_email_already_exists": "თქვენს მიერ შეყვანილი ელფოსტა უკვე არსებობს.",
+        "subscriptions_management": {
+          "title": "გამოწერა",
+          "description": "გადადით თქვენს ანგარიშზე ხელმოწერების სანახავად და სამართავად.",
+          "button_label": "თქვენი ხელმოწერის მართვა"
+        },
+        "manage_order_label": "მართეთ თქვენი შეკვეთა",
+        "gift_card_confirmation_by_text_typ": {
+          "one": "რამდენიმე წუთში მიიღებთ ტექსტურ შეტყობინებას სასაჩუქრე ბარათით.",
+          "other": "რამდენიმე წუთში მიიღებთ ტექსტს თქვენი სასაჩუქრე ბარათებით."
+        },
+        "gift_card_confirmation_by_email_typ": {
+          "one": "თქვენ მიიღებთ ელფოსტას თქვენი სასაჩუქრე ბარათით რამდენიმე წუთში.",
+          "other": "რამდენიმე წუთში მიიღებთ ელფოსტას თქვენი სასაჩუქრე ბარათებით."
+        },
+        "gift_card_email_title": {
+          "one": "სასაჩუქრე ბარათი ელექტრონული ფოსტით გაიგზავნა",
+          "other": "საჩუქრის ბარათები ელექტრონული ფოსტით გაიგზავნა"
+        },
+        "gift_card_text_title": {
+          "one": "სასაჩუქრე ბარათი გაიგზავნა ტექსტური შეტყობინებით",
+          "other": "საჩუქრის ბარათები გაიგზავნა ტექსტური შეტყობინებით"
+        },
+        "resend_gift_cards_by_email": "ხელახლა გაგზავნეთ წერილი",
+        "resend_gift_cards_by_text": "ხელახლა გაგზავნა ტექსტური შეტყობინების",
+        "gift_card_resent_confirmation": {
+          "one": "სასაჩუქრე ბარათი ხელახლა გაიგზავნა.",
+          "other": "სასაჩუქრე ბარათები ხელახლა გაიგზავნა."
+        },
+        "gift_card_resend_failure": {
+          "one": "თქვენი სასაჩუქრე ბარათის ხელახლა გაგზავნა ვერ მოხერხდა. სცადეთ თავიდან ან დაგვიკავშირდით.",
+          "other": "თქვენი სასაჩუქრე ბარათების ხელახლა გაგზავნისას პრობლემა წარმოიშვა. სცადეთ თავიდან ან დაგვიკავშირდით."
+        },
+        "vat_invoices": {
+          "title": "დღგ-ის ინვოისები"
+        },
+        "verify_shop_account_title": "გადაამოწმეთ თქვენი Shop-ის ანგარიში",
+        "verify_shop_account_message": "თქვენი ინფორმაცია შეინახა Shop-მა. გადაამოწმეთ თქვენი ანგარიში, რათა ავტომატურად გამოიყენოთ ის მილიონობით მაღაზიაში.",
+        "verify_shop_account_cta": "თქვენი ანგარიშის ვერიფიკაცია",
+        "verify_shop_account_confirmation": "გასვლის დეტალები შენახულია",
+        "announcement": {
+          "close": "დახურვა",
+          "expand": "გაშალეთ",
+          "collapse": "ჩაკეცვა"
+        }
       },
       "units": {
         "item": "პუნქტი",
@@ -2373,6 +2507,10 @@
       "payment_collection": {
         "cancelled": "ეს გადახდა აღარ არის საჭირო. დეტალებისთვის ეწვიეთ შეკვეთის გვერდს.",
         "paid": "ეს გადახდა უკვე წარდგენილია. დეტალებისთვის ეწვიეთ შეკვეთის გვერდს."
+      },
+      "vaulted": {
+        "change_button": "შეცვლა",
+        "loading_section": "იტვირთება {{section}}…"
       }
     },
     "pagination": {
