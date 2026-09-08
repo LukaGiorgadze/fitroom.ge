@@ -284,6 +284,10 @@
     max-width: 34rem;
   }
 
+  .fitroom-promos__card--app .fitroom-promos__text {
+    max-width: 42rem;
+  }
+
   .fitroom-promos__card--app .fitroom-promos__button {
     flex: 0 0 auto;
     border-color: #000 !important;
@@ -388,6 +392,33 @@
     box-shadow:
       0 0 0 3px rgb(213 164 0 / 20%),
       0 18px 34px rgb(32 36 44 / 20%);
+  }
+
+  @media screen and (min-width: 750px) {
+    .fitroom-promos__card--app {
+      display: grid;
+      grid-template-rows: auto auto;
+      align-content: start;
+    }
+
+    .fitroom-promos__card--app .fitroom-promos__content {
+      position: relative;
+      top: auto;
+      right: auto;
+      bottom: auto;
+      left: auto;
+      grid-row: 1;
+      margin: clamp(24px, 4vw, 56px) clamp(24px, 4vw, 56px) 0;
+    }
+
+    .fitroom-promos__card--app .fitroom-promos__app-previews {
+      position: relative;
+      right: auto;
+      bottom: auto;
+      left: auto;
+      grid-row: 2;
+      margin: 32px clamp(24px, 4vw, 56px) clamp(20px, 2.2vw, 32px);
+    }
   }
 
   @media screen and (max-width: 749px) {
