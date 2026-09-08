@@ -72,17 +72,17 @@
     {% endif %}
     {% if is_best_seller %}
       <span class="product-badges__badge product-badges__badge--rectangle fitroom-product-status-badges__badge fitroom-product-status-badges__badge--best-seller">
-        Best Seller
+        {{ 'fitroom.product.best_seller' | t }}
       </span>
     {% endif %}
     {% if is_new_arrival %}
       <span class="product-badges__badge product-badges__badge--rectangle fitroom-product-status-badges__badge fitroom-product-status-badges__badge--new-arrival">
-        New Arrival
+        {{ 'fitroom.product.new_arrival' | t }}
       </span>
     {% endif %}
     {% if is_trending %}
       <span class="product-badges__badge product-badges__badge--rectangle fitroom-product-status-badges__badge fitroom-product-status-badges__badge--trending">
-        Trending
+        {{ 'fitroom.product.trending' | t }}
       </span>
     {% endif %}
   </div>

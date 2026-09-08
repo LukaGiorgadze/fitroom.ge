@@ -106,7 +106,7 @@
 -%}
 
 {%- if breadcrumb_product != blank -%}
-  <nav class="product-breadcrumbs" aria-label="Breadcrumb">
+  <nav class="product-breadcrumbs" aria-label="{{ 'accessibility.breadcrumb' | t }}">
     <ol class="product-breadcrumbs__list" role="list">
       {% if breadcrumb_parent_title != blank %}
         <li class="product-breadcrumbs__item">

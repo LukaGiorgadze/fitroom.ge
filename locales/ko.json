@@ -20,6 +20,7 @@
     "slider_label": "슬라이더"
   },
   "accessibility": {
+    "breadcrumb": "Breadcrumb",
     "play_model": "3D 모델 재생",
     "play_video": "동영상 재생",
     "unit_price": "단가",
@@ -353,6 +354,10 @@
     }
   },
   "fitroom": {
+    "units": {
+      "kg": "kg",
+      "cm": "cm"
+    },
     "contact": {
       "customer_care": "Customer care",
       "heading": "Contact",
@@ -437,6 +442,9 @@
       "shop_all": "Shop all"
     },
     "product": {
+      "best_seller": "Best Seller",
+      "new_arrival": "New Arrival",
+      "trending": "Trending",
       "available_sizes": "Available sizes"
     },
     "product_row": {

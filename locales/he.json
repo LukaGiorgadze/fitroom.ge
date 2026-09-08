@@ -1,5 +1,6 @@
 {
   "accessibility": {
+    "breadcrumb": "Breadcrumb",
     "account": "חשבון",
     "active_filters": "מסננים פעילים:",
     "cart": "סל",
@@ -367,6 +368,10 @@
     }
   },
   "fitroom": {
+    "units": {
+      "kg": "kg",
+      "cm": "cm"
+    },
     "contact": {
       "customer_care": "Customer care",
       "heading": "Contact",
@@ -451,6 +456,9 @@
       "shop_all": "Shop all"
     },
     "product": {
+      "best_seller": "Best Seller",
+      "new_arrival": "New Arrival",
+      "trending": "Trending",
       "available_sizes": "Available sizes"
     },
     "product_row": {

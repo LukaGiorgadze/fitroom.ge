@@ -9,6 +9,7 @@
  */
 {
   "accessibility": {
+    "breadcrumb": "Breadcrumb",
     "account": "Account",
     "active_filters": "Active filters:",
     "cart": "Cart",
@@ -381,6 +382,10 @@
     }
   },
   "fitroom": {
+    "units": {
+      "kg": "kg",
+      "cm": "cm"
+    },
     "contact": {
       "customer_care": "Customer care",
       "heading": "Contact",
@@ -465,6 +470,9 @@
       "shop_all": "Shop all"
     },
     "product": {
+      "best_seller": "Best Seller",
+      "new_arrival": "New Arrival",
+      "trending": "Trending",
       "available_sizes": "Available sizes"
     },
     "product_row": {

@@ -20,6 +20,7 @@
     "slider_label": "Posuvník"
   },
   "accessibility": {
+    "breadcrumb": "Breadcrumb",
     "play_model": "Přehrát 3D model",
     "play_video": "Přehrát video",
     "unit_price": "Jednotková cena",
@@ -367,6 +368,10 @@
     }
   },
   "fitroom": {
+    "units": {
+      "kg": "kg",
+      "cm": "cm"
+    },
     "contact": {
       "customer_care": "Customer care",
       "heading": "Contact",
@@ -451,6 +456,9 @@
       "shop_all": "Shop all"
     },
     "product": {
+      "best_seller": "Best Seller",
+      "new_arrival": "New Arrival",
+      "trending": "Trending",
       "available_sizes": "Available sizes"
     },
     "product_row": {

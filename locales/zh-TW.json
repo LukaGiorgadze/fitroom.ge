@@ -20,6 +20,7 @@
     "slider_label": "投影播放器"
   },
   "accessibility": {
+    "breadcrumb": "Breadcrumb",
     "play_model": "播放 3D 模型",
     "play_video": "播放影片",
     "unit_price": "單價",
@@ -353,6 +354,10 @@
     }
   },
   "fitroom": {
+    "units": {
+      "kg": "kg",
+      "cm": "cm"
+    },
     "contact": {
       "customer_care": "Customer care",
       "heading": "Contact",
@@ -437,6 +442,9 @@
       "shop_all": "Shop all"
     },
     "product": {
+      "best_seller": "Best Seller",
+      "new_arrival": "New Arrival",
+      "trending": "Trending",
       "available_sizes": "Available sizes"
     },
     "product_row": {

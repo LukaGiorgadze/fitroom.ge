@@ -1,9 +1,12 @@
 {% comment %}
   Fitroom brand fonts.
 
-  Poppins is the storefront default. FiraGO is intentionally opt-in until
-  Georgian uppercase typography is introduced. Apply the utility class below
-  only to those future labels: `fitroom-georgian-uppercase`.
+  Poppins is the storefront default. Uppercase text uses the OpenType `case`
+  feature in every locale and switches to FiraGO when the document language is
+  Georgian.
+
+  Set `uppercase_only: true` on standalone layouts that should retain their
+  configured default font families.
 {% endcomment %}
 
 {% style %}
@@ -80,15 +83,194 @@
   }
 
   :root {
-    --font-body--family: 'Poppins', sans-serif;
-    --font-subheading--family: 'Poppins', sans-serif;
-    --font-heading--family: 'Poppins', sans-serif;
-    --font-accent--family: 'Poppins', sans-serif;
+    {% unless uppercase_only %}
+      --font-body--family: 'Poppins', sans-serif;
+      --font-subheading--family: 'Poppins', sans-serif;
+      --font-heading--family: 'Poppins', sans-serif;
+      --font-accent--family: 'Poppins', sans-serif;
+    {% endunless %}
     --font-fitroom-georgian-uppercase: 'FiraGO', 'Poppins', sans-serif;
   }
 
-  .fitroom-georgian-uppercase {
-    font-family: var(--font-fitroom-georgian-uppercase);
+  /*
+   * Keep this list aligned with selectors that explicitly use uppercase in
+   * theme CSS. Attribute selectors cover uppercase chosen in theme settings.
+   */
+  :is(
+    .fitroom-georgian-uppercase,
+    [style*='text-transform:uppercase'],
+    [style*='text-transform: uppercase'],
+    [style*='--text-transform:uppercase'],
+    [style*='--text-transform: uppercase'],
+    [style*='--text-transform:uppercase'] > *,
+    [style*='--text-transform: uppercase'] > *,
+    [style*='--facet-label-transform:uppercase'] :is(.facets__label, .products-count-wrapper),
+    [style*='--facet-label-transform: uppercase'] :is(.facets__label, .products-count-wrapper),
+    [style*='--product-title-case:uppercase'] .cart-items__title,
+    [style*='--product-title-case: uppercase'] .cart-items__title,
+    [style*='--title-case:uppercase'] .predictive-search-results__title,
+    [style*='--title-case: uppercase'] .predictive-search-results__title,
+    [style*='--badge-text-transform:uppercase'] .product-badges__badge,
+    [style*='--badge-text-transform: uppercase'] .product-badges__badge,
+    [style*='--header-actions-text-case:uppercase'] .header-actions__text-style,
+    [style*='--header-actions-text-case: uppercase'] .header-actions__text-style,
+    [style*='--menu-top-level-font-case:'][style*='uppercase'] .menu-list__link,
+    [style*='--menu-top-level-font-case:'][style*='uppercase'] .menu-drawer__menu-item--mainlist,
+    [style*='--menu-parent-font-case:'][style*='uppercase'] .mega-menu__link--parent,
+    [style*='--menu-parent-font-case:'][style*='uppercase'] .menu-drawer__menu-item--parent,
+    [style*='--menu-child-font-case:'][style*='uppercase'] .mega-menu__link:not(.mega-menu__link--parent),
+    [style*='--menu-child-font-case:'][style*='uppercase'] .menu-drawer__menu-item--child,
+    #MainContent .quick-add__button--choose,
+    .rte tr:not(:has(td)),
+    .rte thead,
+    .cart-discount__pill,
+    .fitroom-menu__link,
+    .fitroom-mega-menu__panel-eyebrow,
+    .fitroom-mega-menu__view-all,
+    .fitroom-mega-menu__product-sizes,
+    .product-card__sizes,
+    .hero--fitroom-editorial .text-block.h1 > *,
+    .hero--fitroom-editorial .button-custom,
+    .fitroom-404__links a,
+    .fitroom-editorial-banner__heading,
+    .fitroom-editorial-banner__button,
+    .footer-content > .menu:not(:has(.menu__nested-list)) .menu__heading,
+    .footer-content > .menu:has(.menu__nested-list) .menu__item > a,
+    .fitroom-promos__heading,
+    .fitroom-promos__button,
+    .main-page--size-guide .page-content thead th,
+    .fitroom-product-row__gallery .quick-add__button,
+    .fitroom-product-row .product-card__sizes,
+    .hotspot .hotspot-dialog .hotspot-dialog__sold-out-badge,
+    .fitroom-contact__eyebrow,
+    .fitroom-contact__label
+  ) {
     font-feature-settings: "case" on;
   }
+
+  :lang(ka):is(
+    .fitroom-georgian-uppercase,
+    [style*='text-transform:uppercase'],
+    [style*='text-transform: uppercase'],
+    [style*='--text-transform:uppercase'],
+    [style*='--text-transform: uppercase'],
+    [style*='--text-transform:uppercase'] > *,
+    [style*='--text-transform: uppercase'] > *,
+    [style*='--facet-label-transform:uppercase'] :is(.facets__label, .products-count-wrapper),
+    [style*='--facet-label-transform: uppercase'] :is(.facets__label, .products-count-wrapper),
+    [style*='--product-title-case:uppercase'] .cart-items__title,
+    [style*='--product-title-case: uppercase'] .cart-items__title,
+    [style*='--title-case:uppercase'] .predictive-search-results__title,
+    [style*='--title-case: uppercase'] .predictive-search-results__title,
+    [style*='--badge-text-transform:uppercase'] .product-badges__badge,
+    [style*='--badge-text-transform: uppercase'] .product-badges__badge,
+    [style*='--header-actions-text-case:uppercase'] .header-actions__text-style,
+    [style*='--header-actions-text-case: uppercase'] .header-actions__text-style,
+    [style*='--menu-top-level-font-case:'][style*='uppercase'] .menu-list__link,
+    [style*='--menu-top-level-font-case:'][style*='uppercase'] .menu-drawer__menu-item--mainlist,
+    [style*='--menu-parent-font-case:'][style*='uppercase'] .mega-menu__link--parent,
+    [style*='--menu-parent-font-case:'][style*='uppercase'] .menu-drawer__menu-item--parent,
+    [style*='--menu-child-font-case:'][style*='uppercase'] .mega-menu__link:not(.mega-menu__link--parent),
+    [style*='--menu-child-font-case:'][style*='uppercase'] .menu-drawer__menu-item--child,
+    #MainContent .quick-add__button--choose,
+    .rte tr:not(:has(td)),
+    .rte thead,
+    .cart-discount__pill,
+    .fitroom-menu__link,
+    .fitroom-mega-menu__panel-eyebrow,
+    .fitroom-mega-menu__view-all,
+    .fitroom-mega-menu__product-sizes,
+    .product-card__sizes,
+    .hero--fitroom-editorial .text-block.h1 > *,
+    .hero--fitroom-editorial .button-custom,
+    .fitroom-404__links a,
+    .fitroom-editorial-banner__heading,
+    .fitroom-editorial-banner__button,
+    .footer-content > .menu:not(:has(.menu__nested-list)) .menu__heading,
+    .footer-content > .menu:has(.menu__nested-list) .menu__item > a,
+    .fitroom-promos__heading,
+    .fitroom-promos__button,
+    .main-page--size-guide .page-content thead th,
+    .fitroom-product-row__gallery .quick-add__button,
+    .fitroom-product-row .product-card__sizes,
+    .hotspot .hotspot-dialog .hotspot-dialog__sold-out-badge,
+    .fitroom-contact__eyebrow,
+    .fitroom-contact__label
+  ) {
+    font-family: var(--font-fitroom-georgian-uppercase) !important;
+  }
+
+  {% if settings.type_case_h1 == 'uppercase' %}
+    :is(h1, .h1.h1, .text-block.h1 > *, .text-block.h1 :is(h1, h2, h3, h4, h5, h6)) {
+      font-feature-settings: "case" on;
+    }
+    :root:lang(ka) { --font-h1--family: var(--font-fitroom-georgian-uppercase); }
+  {% endif %}
+  {% if settings.type_case_h2 == 'uppercase' %}
+    :is(h2, .h2.h2, .text-block.h2 > *, .text-block.h2 :is(h1, h2, h3, h4, h5, h6)) {
+      font-feature-settings: "case" on;
+    }
+    :root:lang(ka) { --font-h2--family: var(--font-fitroom-georgian-uppercase); }
+  {% endif %}
+  {% if settings.type_case_h3 == 'uppercase' %}
+    :is(h3, .h3, .h3.h3, .text-block.h3 > *, .text-block.h3 :is(h1, h2, h3, h4, h5, h6)) {
+      font-feature-settings: "case" on;
+    }
+    :root:lang(ka) { --font-h3--family: var(--font-fitroom-georgian-uppercase); }
+  {% endif %}
+  {% if settings.type_case_h4 == 'uppercase' %}
+    :is(h4, .h4.h4, .text-block.h4 > *, .text-block.h4 :is(h1, h2, h3, h4, h5, h6)) {
+      font-feature-settings: "case" on;
+    }
+    :root:lang(ka) { --font-h4--family: var(--font-fitroom-georgian-uppercase); }
+  {% endif %}
+  {% if settings.type_case_h5 == 'uppercase' %}
+    :is(h5, .h5.h5, .text-block.h5 > *, .text-block.h5 :is(h1, h2, h3, h4, h5, h6)) {
+      font-feature-settings: "case" on;
+    }
+    :root:lang(ka) { --font-h5--family: var(--font-fitroom-georgian-uppercase); }
+  {% endif %}
+  {% if settings.type_case_h6 == 'uppercase' %}
+    :is(h6, .h6.h6, .text-block.h6 > *, .text-block.h6 :is(h1, h2, h3, h4, h5, h6)) {
+      font-feature-settings: "case" on;
+    }
+    :root:lang(ka) { --font-h6--family: var(--font-fitroom-georgian-uppercase); }
+  {% endif %}
+
+  {% for level in (1..6) %}
+    {% liquid
+      assign case_setting = 'type_case_h' | append: level
+    %}
+    {% if settings[case_setting] == 'uppercase' %}
+      [style*='--summary-font-case: var(--font-h{{ level }}--case)'] .details__header {
+        font-feature-settings: "case" on;
+      }
+      :lang(ka) [style*='--summary-font-case: var(--font-h{{ level }}--case)'] .details__header {
+        font-family: var(--font-fitroom-georgian-uppercase);
+      }
+    {% endif %}
+  {% endfor %}
+
+  {% if settings.button_text_case_primary == 'uppercase' %}
+    :is(.button:not(.button-secondary), .button-custom, button.shopify-payment-button__button--unbranded) {
+      font-feature-settings: "case" on;
+    }
+    :root:lang(ka) { --button-font-family-primary: var(--font-fitroom-georgian-uppercase); }
+  {% endif %}
+  {% if settings.button_text_case_secondary == 'uppercase' %}
+    .button-secondary {
+      font-feature-settings: "case" on;
+    }
+    :root:lang(ka) { --button-font-family-secondary: var(--font-fitroom-georgian-uppercase); }
+  {% endif %}
+
+  {% if settings.badge_text_transform == 'uppercase' %}
+    :is(.product-badges__badge, .cart-bubble) {
+      font-feature-settings: "case" on;
+    }
+    :lang(ka) .product-badges__badge,
+    :lang(ka) .cart-bubble {
+      font-family: var(--font-fitroom-georgian-uppercase) !important;
+    }
+  {% endif %}
 {% endstyle %}

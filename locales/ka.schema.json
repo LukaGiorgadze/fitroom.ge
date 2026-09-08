@@ -149,7 +149,7 @@
     "navigation": "ნავიგაცია"
   },
   "html_defaults": {
-    "join_our_email_list": "<h2>შემოუერთდით ჩვენს სიას</h2>",
+    "join_our_email_list": "<h2>შეუერთდით ფიტრუმს</h2>",
     "get_exclusive_deals_and_early_access_to_new_products": "<p>მიიღეთ ექსკლუზიური შეთავაზებები და ადრეული წვდომა სიახლეებზე.</p>",
     "artistry_in_action": "<p>ოსტატობა მოქმედებაში </p>",
     "authentic_materials": "<p>ნატურალური მასალები, კომპრომისების გარეშე </p>",
@@ -1120,8 +1120,8 @@
     "shop_now_button_label": "შეიძინეთ ახლავე",
     "shop_our_latest_arrivals": "შეიძინეთ ჩვენი უახლესი კოლექცია!",
     "shop_the_look": "<h2>შეიძინეთ ეს ლუქი</h2>",
-    "sign_up_button_label": "რეგისტრაცია",
-    "sign_up": "რეგისტრაცია",
+    "sign_up_button_label": "გაწევრიანება",
+    "sign_up": "გაწევრიანება",
     "submit_button_label": "გაგზავნა",
     "trending_now": "პოპულარული",
     "up_the_ante": "ახალი\nეტაპი\nთქვენთვის",

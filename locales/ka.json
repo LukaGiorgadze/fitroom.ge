@@ -9,6 +9,7 @@
  */
 {
   "accessibility": {
+    "breadcrumb": "ნავიგაციის ბილიკი",
     "account": "ანგარიში",
     "active_filters": "აქტიური ფილტრები:",
     "cart": "კალათა",
@@ -104,7 +105,7 @@
     "close_dialog": "დახურვა",
     "reset": "განულება",
     "enter_using_password": "პაროლით შესვლა",
-    "sign_up": "რეგისტრაცია",
+    "sign_up": "გაწევრიანება",
     "submit": "გაგზავნა",
     "view_store_information": "მაღაზიის ინფორმაცია",
     "sort": "დალაგება"
@@ -362,6 +363,10 @@
     }
   },
   "fitroom": {
+    "units": {
+      "kg": "კგ",
+      "cm": "სმ"
+    },
     "contact": {
       "customer_care": "მომხმარებელთა მხარდაჭერა",
       "heading": "კონტაქტი",
@@ -446,6 +451,9 @@
       "shop_all": "ყველა პროდუქტი"
     },
     "product": {
+      "best_seller": "ბესტსელერი",
+      "new_arrival": "სიახლე",
+      "trending": "პოპულარული",
       "available_sizes": "ხელმისაწვდომი ზომები"
     },
     "product_row": {

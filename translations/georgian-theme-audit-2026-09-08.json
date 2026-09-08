@@ -1,0 +1,905 @@
+{
+  "before": [
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.404.json.main.text_GqmVFf.text:2i368gao346xo",
+          "value": "<h1>Wrong turn. Keep moving.</h1>",
+          "digest": "9caac60d8f122d389ffc60ded306c413bfbbdf373b6ad9c8f1cd4c8d9154695e",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.404.json.main.text_Ua9XAW.text:10io0lm5gwd3m",
+          "value": "<p>The page you’re looking for is no longer here. Explore the latest from Fitroom instead.</p>",
+          "digest": "ff5d86fecdcd361e93d06f652197b9d8d185eff4d128cc88fc572106116a74a5",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.404.json.main.button_PAQMwR.label:30ry970vkw0bt",
+          "value": "Shop all products",
+          "digest": "89037fd12b2a8c3f59d26093f77b0752fd35fa558899995eec99f55c5904c4b3",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.404.json.main.button_PAQMwR.link:ss0bdhvde5fz",
+          "value": "shopify://collections/all",
+          "digest": "ef8b060f54ca5d0ecf605131f265a26f24d7dea43ff882f891e1ff33456cc122",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.404.json.product_list_iA96Tq.static-header__text_WJEa9Q.text:3gwqztskn9i3u",
+          "value": "<p>Picked for you</p>",
+          "digest": "892c631237170d6f98e8f26ef6ed2eb2bad708fb353009b8e6c6f1cece5da958",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/article?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.article.json.section.blog-post-title.text:2qmlk8swrysm3",
+          "value": "<h1>{{ article.title }}</h1>",
+          "digest": "f97f1561b77386368b2c0789b183ae9a6855a0c598e87718b98f1c26753f32a7",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/blog?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.blog.json.main.title.text:3mkg0fvh31gw5",
+          "value": "<h1>{{ closest.blog.title }}</h1>",
+          "digest": "c0f42ea54955309714f9cd4eb74364c6351d1942c9b237f10800f14ff029a75b",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/cart?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.cart.json.cart-section.cart-page-title.title:ffson5e94pnq",
+          "value": "Cart",
+          "digest": "6d2d59aed44f1efab446c09e60a3da7794ed1e652cd88d0a67914e72d1f9eae8",
+          "locale": "en",
+          "type": "INLINE_RICH_TEXT"
+        },
+        {
+          "key": "section.cart.json.product_list_NNFgcy.static-header__product_list_text_fifeh4.text:27h7qdg4ek6cv",
+          "value": "<h2>You may also like</h2>",
+          "digest": "a737a7fb41c4ecf2ab0e63e5c5364545197ecb6318ba33c3d01b114171e08056",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.cart.json.product_list_NNFgcy.static-header__product_list_button_eibbma.label:2bkjyggphdm8f",
+          "value": "View all",
+          "digest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/collection?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.collection.json.section.text_tqQTNE.text:1vmb3k4ct6g4e",
+          "value": "<h1>{{ closest.collection.title }}</h1>",
+          "digest": "f8d028d79d514d0070e99e5163dbf935c025c48dfe0fd39f341d3248eef35b79",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.collection.json.section.text_twGGkJ.text:b8a2nm6fwj13",
+          "value": "{{ closest.collection.description }}",
+          "digest": "e9cd73793dde35f825f0d07c0d8fc195a4f88abc20e04144774c625f7dff7eac",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.index.json.hero_jVaWmY.image_1:1x44a4qo4pweg",
+          "value": "shopify://shop_images/bg2.png",
+          "digest": "7cf51af2b79d95fb617065765b9cd88c75a728840a1d979d67ac1bff6fabe24e",
+          "locale": "en",
+          "type": "FILE_REFERENCE"
+        },
+        {
+          "key": "section.index.json.hero_jVaWmY.text_YLPk4p.text:3mfw1qkd1m4y7",
+          "value": "<h1>MOVE WITH PURPOSE</h1>",
+          "digest": "01115bfe93c8a3b79fc0d5dddbbb36ff21349dce0eb09cb51efa2caad0c08c0c",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.hero_jVaWmY.text_fitroom_subtitle.text:34eznhlyi9bay",
+          "value": "<p>Designed for movement. Made for every day.</p>",
+          "digest": "d1f77e1d125254597598d3b3fa0308b6820a30f5fd0ce52048db66e7028c643b",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.hero_jVaWmY.button_H9gpTf.label:22syxefjpeqwx",
+          "value": "SHOP NEW ARRIVALS",
+          "digest": "1057652e28b5762bf674f922acbcd4914f8edf56b61840c89a72c50db7317e75",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.hero_jVaWmY.button_H9gpTf.link:108q9zlq8f36v",
+          "value": "shopify://collections/new-arrivals",
+          "digest": "f5a40896d53e345549f59871a12d7a1b7de05fa8b8b285142d8b3959461dadff",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.index.json.fitroom_new_arrivals.heading:2xqoh3ymv6nsw",
+          "value": "New Arrivals",
+          "digest": "d0f4365cba7df8606ba603091b3973bcd3e44f74edef671a5164c8a25fc564bf",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_new_arrivals.view_all_label:2lshx8o6xf9tu",
+          "value": "View all",
+          "digest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_sets.heading:2w2sy37bthgdh",
+          "value": "AI calorie tracker",
+          "digest": "09356bf715997f45f6de5960a71fa35200618056b557203818a579537c51c1f0",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_sets.text:2ege0xhjteawg",
+          "value": "Count calories and macros from a food photo in seconds. Fitroom identifies foods, estimates portions, and lets you correct every result.",
+          "digest": "5fccbb2953c30b55df614b046be1ad0da971ee510fb04ebac46be8e40786a561",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_sets.button_label:22x136eogpz6",
+          "value": "Get Fitroom App",
+          "digest": "46ba4ecba558a0a31cbd0dfaf03d61d876f97034b65ef465d18804a5c7d003db",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_sets.link:2ege0xhz9e4bx",
+          "value": "https://app.fitroom.ge/en/",
+          "digest": "cbbcd094e6bf451ab7574ea15606b45e4a782629cc5c2ec88c4b7cfbbcf36b82",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.image:2t5ihfz9qrv5",
+          "value": "shopify://shop_images/fitroom-promo-jumpsuits.jpg",
+          "digest": "daf168117f763c9fb677a20d8de42e74bf13e846cd6cb6b5165f719bbc900fe3",
+          "locale": "en",
+          "type": "FILE_REFERENCE"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.video_asset:3bankojw5e0g8",
+          "value": "fitroom-promo-jumpsuits.mp4",
+          "digest": "c164e4be3d3e3aa926a40660b53c0f20768fb74c6641f1393a4e86740ee33e06",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.heading:38qljds0irlvi",
+          "value": "One piece. All day.",
+          "digest": "d16d215bde33af9601802800c6c9522aa66cbd94abc01f717b95e1f31ce8264a",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.text:36r40b86spjyj",
+          "value": "Sculpted comfort with effortless confidence.",
+          "digest": "ada6f0b96169b8e39390fc6cbc80700403c544426c5afdef35ee0142bbae5e33",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.button_label:3ip8z8dl0khq1",
+          "value": "Shop jumpsuits",
+          "digest": "f05c8db1c00b6ee8850bc1dffdc66b9d1e047fd3746c78243b0104f83feb5f55",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.link:36r40b7ri6n86",
+          "value": "shopify://collections/jumpsuits-and-dresses",
+          "digest": "529d25e42f8a64020728285865651d4964ca45467d9831ad7aee8921dc25809b",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.index.json.fitroom_best_sellers.heading:3awwytt18chbi",
+          "value": "Best Sellers",
+          "digest": "f4b25bf173ea4012e1dbf242c90faba31a759e8b7cbc0bdac860e9f70c831e5b",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_best_sellers.view_all_label:3ne4f7eouhfzg",
+          "value": "View all",
+          "digest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_trending.heading:1yytfi32uat8q",
+          "value": "Trending Now",
+          "digest": "e857e99e205e76a5721cbc351bd3e18290523ece2b9ced7cba73487e7458b0a7",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_trending.view_all_label:sbj90yfnaci0",
+          "value": "View all",
+          "digest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_editorial.image:241illkboo8ax",
+          "value": "shopify://shop_images/bg2.png",
+          "digest": "7cf51af2b79d95fb617065765b9cd88c75a728840a1d979d67ac1bff6fabe24e",
+          "locale": "en",
+          "type": "FILE_REFERENCE"
+        },
+        {
+          "key": "section.index.json.fitroom_editorial.video_url:1sf8ojmm0vlhn",
+          "value": "https://cdn.shopify.com/videos/c/vp/69c0b7f412ab44f195afb76702a9c850/69c0b7f412ab44f195afb76702a9c850.HD-720p-4.5Mbps-93297640.mp4",
+          "digest": "7011db92c13115399577afd7892b2ff5960ab6c898cc3cd861183dc98d1102f6",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_editorial.heading:3djqhilveoqna",
+          "value": "Made to move",
+          "digest": "2ce779c00296e9ff18cdbeea837216df57ca0344773aa354a2833f4c2cd47e53",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_editorial.text:jaimlhyct2vn",
+          "value": "Confidence that moves with you.",
+          "digest": "6ea89c5cf86cca3f50e8959747ea95b260944f15d6f4c421cf22008658ac4f6b",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_editorial.button_label:1ivb0bcc3njtt",
+          "value": "Shop all",
+          "digest": "f9975d69cc1b19352eacfbc77d4f09af8c3b32e8aded66d41b7691f1cece599c",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_editorial.link:jaimlidspy8e",
+          "value": "shopify://collections/all",
+          "digest": "ef8b060f54ca5d0ecf605131f265a26f24d7dea43ff882f891e1ff33456cc122",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.index.json.fitroom_sale.heading:2lnkwmbgwk6oo",
+          "value": "On Sale",
+          "digest": "62ee68197e6e142d3c7ed513a9fe3d1a9574aa3ae0131636687d60dfa6ecb289",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.index.json.fitroom_sale.view_all_label:3i9a9zbqunv8a",
+          "value": "View all",
+          "digest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/list-collections?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.list-collections.json.collection_list_Wfgh3m.group_4FtiAg__text_fRMQMR.text:1vvq2zaj6zyve",
+          "value": "<h1>Shop by collection</h1>",
+          "digest": "04146b453b26aacb152af23206dc638ad0389364a3368c78be5db1f40a21bdfb",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/page?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.page.json.main.heading.text:53ake9i3ihjs",
+          "value": "<h1>{{ closest.page.title }}</h1>",
+          "digest": "b6605e63e4e5b53834ede513d16f1ecba9e2c0fa0adf9112763e1730353f701c",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/page.contact?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.page.contact.json.contact.email:37yg6zb8e2hdr",
+          "value": "contact@fitroom.ge",
+          "digest": "adf89a42e0d4447d45583ebfe66b8bc1fb0a8ceafed9aac24330215f1742fe62",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.page.contact.json.contact.phone:37yg6znknho4v",
+          "value": "+995 579 15 88 39",
+          "digest": "23cf64ca0b434ea37f5699009a86bd4b56e72afea1e8d4ab4e7aac3fd87e18f4",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.page.contact.json.contact.map_query:u5556jsdfh6i",
+          "value": "24 Alexander Kazbegi Avenue, Tbilisi, Georgia",
+          "digest": "4e2383d84069f85fbcecf8afc5089dba95d6363ef3bc347282101c2f3eb48bcc",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.page.contact.json.contact.facebook_url:71e4y9lgeonj",
+          "value": "https://www.facebook.com/fitroom.ge",
+          "digest": "45c0ad514b468be42d6e18a6dfd668f5db4f49cb05b9dbb31a34f1748e3375c6",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.page.contact.json.contact.instagram_url:1rdmt7523ojjz",
+          "value": "https://www.instagram.com/fitroom.ge/",
+          "digest": "466a3cacc86024311b7a332190ed61c2cda9c10b04893607e7a3117bf1c4ddd9",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.page.contact.json.contact.tiktok_url:n4ixrw1fd7ep",
+          "value": "https://www.tiktok.com/@fitroom.ge",
+          "digest": "319eb26f06273dcd035e3dd37f16d14257f37dd8cd04f2a2a36e021df64353d4",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.page.contact.json.contact.twitter_url:1qytmoblaprsq",
+          "value": "https://x.com/fitroomge",
+          "digest": "8fa2831174c7310dbd5fd56dd047e09f585ee92cf2fdaf8bbce70bdae9385f10",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.page.contact.json.contact.linkedin_url:1xjn98gj9n3b5",
+          "value": "https://www.linkedin.com/company/74479027/",
+          "digest": "3ee66763d8ed31999d326f66840769b48079acf214b95de9a585f6ac4d381db8",
+          "locale": "en",
+          "type": "URL"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/password?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.password.json.main.text.text:24k3p54lm9141",
+          "value": "<h1>Opening soon</h1>",
+          "digest": "c61a4dd3e94705dee937af3aaefe01a07e37a5825801a3405face6fb9099f8cd",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.password.json.main.text-2.text:2z5rzsvzqixb2",
+          "value": "<p>Sign up for our newsletter to be the first to know when we launch.</p>",
+          "digest": "a54bebffd4293878f7e0155b24df7cb656ffabfd25fa287db0edd2087b680f51",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.password.json.main.email-signup.label:2frgv6ufbt1g0",
+          "value": "Sign up",
+          "digest": "5e2b8e96503d722e7ebf61b9bc3e9988e1ec7fd4eabcf25a52577f845125b31e",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.product.json.main.product-details__group_icgrde__text_xpVMaM.text:3azkzuczs3uj3",
+          "value": "<h1>{{ closest.product.title }}</h1>",
+          "digest": "b9c3f340d12af8a458971d7e7d436859b618f4f979e16b1da1055d8e7cb64a74",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.product.json.main.product-details__text_aEtTtq.text:vzk5prms675b",
+          "value": "{{ closest.product.description }}",
+          "digest": "1907d274f1d4ffa11eeb93c4da8cd72936a7139951e8f1eeef515d804f467abd",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.product.json.product_recommendations_qggXJq.text_cbcgyb.text:26lmab1lb8sv0",
+          "value": "<h2>You may also like </h2>",
+          "digest": "671a787b36fff652623f86fc3fc0df09286ec7883a640e4e477481f0e136bb85",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.sections/footer-group.json.footer.group_wErUQf__text_pF6rVi.text:321lx8obxcb3y",
+          "value": "<h2>Join our email list</h2>",
+          "digest": "c7bb6593db424b62beed2c7b7aa483a5556877c183a5aa054242b755c56822dc",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.sections/footer-group.json.footer.group_wErUQf__text_HafH7P.text:38f1n5po0pfeb",
+          "value": "<p>Get exclusive deals and early access to new products.</p>",
+          "digest": "e4353b025f356bbf39133ead6d9f0ae8a03504d518e9492c5a34fd4e3db6f537",
+          "locale": "en",
+          "type": "RICH_TEXT_FIELD"
+        },
+        {
+          "key": "section.sections/footer-group.json.footer.group_wErUQf__email-signup_HafH7P.label:2ygsmpphcpsqq",
+          "value": "Sign up",
+          "digest": "5e2b8e96503d722e7ebf61b9bc3e9988e1ec7fd4eabcf25a52577f845125b31e",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.sections/footer-group.json.footer.menu_footer.heading:2rm571ip6f0hb",
+          "value": "Customer care",
+          "digest": "6b7f4d3ee26d7aeba8bb2cd18654a283dcca826a53132bdc84185f99aa961925",
+          "locale": "en",
+          "type": "SINGLE_LINE_TEXT_FIELD"
+        },
+        {
+          "key": "section.sections/footer-group.json.utilities.social_icons.facebook_url:3g1i2r7cgi9rh",
+          "value": "https://www.facebook.com/fitroom.ge",
+          "digest": "45c0ad514b468be42d6e18a6dfd668f5db4f49cb05b9dbb31a34f1748e3375c6",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.sections/footer-group.json.utilities.social_icons.instagram_url:2heutlp1yck9p",
+          "value": "https://www.instagram.com/fitroom.ge/",
+          "digest": "466a3cacc86024311b7a332190ed61c2cda9c10b04893607e7a3117bf1c4ddd9",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.sections/footer-group.json.utilities.social_icons.tiktok_url:1o0d7ak91fxb7",
+          "value": "https://www.tiktok.com/@fitroom.ge",
+          "digest": "319eb26f06273dcd035e3dd37f16d14257f37dd8cd04f2a2a36e021df64353d4",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.sections/footer-group.json.utilities.social_icons.twitter_url:ec3kjza7exaw",
+          "value": "https://x.com/fitroomge",
+          "digest": "8fa2831174c7310dbd5fd56dd047e09f585ee92cf2fdaf8bbce70bdae9385f10",
+          "locale": "en",
+          "type": "URL"
+        },
+        {
+          "key": "section.sections/footer-group.json.utilities.social_icons.linkedin_url:gox5486tf2xv",
+          "value": "https://www.linkedin.com/company/74479027/",
+          "digest": "3ee66763d8ed31999d326f66840769b48079acf214b95de9a585f6ac4d381db8",
+          "locale": "en",
+          "type": "URL"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeSectionGroup/header-group?theme_id=160562380997",
+      "translatableContent": [
+        {
+          "key": "section.sections/header-group.json.header_announcements_9jGBFp.announcement_BxgCk9.text:pmxvxwkljjsj",
+          "value": "NEW SEASON — MOVE WITH PURPOSE",
+          "digest": "e0e0b95cd7530651861730fad840af90ed38730ad691bea7782803861deadfeb",
+          "locale": "en",
+          "type": "INLINE_RICH_TEXT"
+        }
+      ],
+      "translations": []
+    },
+    {
+      "resourceId": "gid://shopify/OnlineStoreThemeSettingsDataSections/160562380997",
+      "translatableContent": [],
+      "translations": []
+    }
+  ],
+  "plan": [
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.404.json.main.text_GqmVFf.text:2i368gao346xo",
+          "value": "<h1>არასწორი გზა. გააგრძელეთ.</h1>",
+          "translatableContentDigest": "9caac60d8f122d389ffc60ded306c413bfbbdf373b6ad9c8f1cd4c8d9154695e"
+        },
+        {
+          "locale": "ka",
+          "key": "section.404.json.main.text_Ua9XAW.text:10io0lm5gwd3m",
+          "value": "<p>გვერდი, რომელსაც ეძებთ, აღარ არსებობს. სამაგიეროდ, იხილეთ უახლესი ამბები Fitroom-დან.</p>",
+          "translatableContentDigest": "ff5d86fecdcd361e93d06f652197b9d8d185eff4d128cc88fc572106116a74a5"
+        },
+        {
+          "locale": "ka",
+          "key": "section.404.json.main.button_PAQMwR.label:30ry970vkw0bt",
+          "value": "ყველა პროდუქტი",
+          "translatableContentDigest": "89037fd12b2a8c3f59d26093f77b0752fd35fa558899995eec99f55c5904c4b3"
+        },
+        {
+          "locale": "ka",
+          "key": "section.404.json.product_list_iA96Tq.static-header__text_WJEa9Q.text:3gwqztskn9i3u",
+          "value": "<p>შერჩეულია თქვენთვის</p>",
+          "translatableContentDigest": "892c631237170d6f98e8f26ef6ed2eb2bad708fb353009b8e6c6f1cece5da958"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/article?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.article.json.section.blog-post-title.text:2qmlk8swrysm3",
+          "value": "<h1>{{ article.title }}</h1>",
+          "translatableContentDigest": "f97f1561b77386368b2c0789b183ae9a6855a0c598e87718b98f1c26753f32a7"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/blog?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.blog.json.main.title.text:3mkg0fvh31gw5",
+          "value": "<h1>{{ closest.blog.title }}</h1>",
+          "translatableContentDigest": "c0f42ea54955309714f9cd4eb74364c6351d1942c9b237f10800f14ff029a75b"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/cart?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.cart.json.cart-section.cart-page-title.title:ffson5e94pnq",
+          "value": "კალათა",
+          "translatableContentDigest": "6d2d59aed44f1efab446c09e60a3da7794ed1e652cd88d0a67914e72d1f9eae8"
+        },
+        {
+          "locale": "ka",
+          "key": "section.cart.json.product_list_NNFgcy.static-header__product_list_text_fifeh4.text:27h7qdg4ek6cv",
+          "value": "<h2>ასევე შეიძლება მოგეწონოთ</h2>",
+          "translatableContentDigest": "a737a7fb41c4ecf2ab0e63e5c5364545197ecb6318ba33c3d01b114171e08056"
+        },
+        {
+          "locale": "ka",
+          "key": "section.cart.json.product_list_NNFgcy.static-header__product_list_button_eibbma.label:2bkjyggphdm8f",
+          "value": "ყველას ნახვა",
+          "translatableContentDigest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/collection?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.collection.json.section.text_tqQTNE.text:1vmb3k4ct6g4e",
+          "value": "<h1>{{ closest.collection.title }}</h1>",
+          "translatableContentDigest": "f8d028d79d514d0070e99e5163dbf935c025c48dfe0fd39f341d3248eef35b79"
+        },
+        {
+          "locale": "ka",
+          "key": "section.collection.json.section.text_twGGkJ.text:b8a2nm6fwj13",
+          "value": "{{ closest.collection.description }}",
+          "translatableContentDigest": "e9cd73793dde35f825f0d07c0d8fc195a4f88abc20e04144774c625f7dff7eac"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.index.json.hero_jVaWmY.text_YLPk4p.text:3mfw1qkd1m4y7",
+          "value": "<h1>იმოძრავე მიზანდასახულად</h1>",
+          "translatableContentDigest": "01115bfe93c8a3b79fc0d5dddbbb36ff21349dce0eb09cb51efa2caad0c08c0c"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.hero_jVaWmY.text_fitroom_subtitle.text:34eznhlyi9bay",
+          "value": "<p>შექმნილია მოძრაობისთვის. შექმნილია ყოველდღიურობისთვის.</p>",
+          "translatableContentDigest": "d1f77e1d125254597598d3b3fa0308b6820a30f5fd0ce52048db66e7028c643b"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.hero_jVaWmY.button_H9gpTf.label:22syxefjpeqwx",
+          "value": "იხილეთ ახალი პროდუქცია",
+          "translatableContentDigest": "1057652e28b5762bf674f922acbcd4914f8edf56b61840c89a72c50db7317e75"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_new_arrivals.heading:2xqoh3ymv6nsw",
+          "value": "სიახლეები",
+          "translatableContentDigest": "d0f4365cba7df8606ba603091b3973bcd3e44f74edef671a5164c8a25fc564bf"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_new_arrivals.view_all_label:2lshx8o6xf9tu",
+          "value": "ყველას ნახვა",
+          "translatableContentDigest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_promos.promo_sets.heading:2w2sy37bthgdh",
+          "value": "კალორიების ჭკვიანი მრიცხველი",
+          "translatableContentDigest": "09356bf715997f45f6de5960a71fa35200618056b557203818a579537c51c1f0"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_promos.promo_sets.text:2ege0xhjteawg",
+          "value": "წამებში დაითვალეთ კალორიები და მაკროელემენტები საკვების ფოტოს მეშვეობით. Fitroom ამოიცნობს საკვებს, აფასებს ულუფებს და გაძლევთ საშუალებას შეასწოროთ ყველა შედეგი.",
+          "translatableContentDigest": "5fccbb2953c30b55df614b046be1ad0da971ee510fb04ebac46be8e40786a561"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_promos.promo_sets.button_label:22x136eogpz6",
+          "value": "ჩამოტვირთეთ Fitroom-ის აპლიკაცია",
+          "translatableContentDigest": "46ba4ecba558a0a31cbd0dfaf03d61d876f97034b65ef465d18804a5c7d003db"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.heading:38qljds0irlvi",
+          "value": "ერთი სამოსი. მთელი დღე.",
+          "translatableContentDigest": "d16d215bde33af9601802800c6c9522aa66cbd94abc01f717b95e1f31ce8264a"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.text:36r40b86spjyj",
+          "value": "კომფორტი და თავდაჯერებულობა იდეალურ ჰარმონიაში.",
+          "translatableContentDigest": "ada6f0b96169b8e39390fc6cbc80700403c544426c5afdef35ee0142bbae5e33"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_promos.promo_jumpsuits.button_label:3ip8z8dl0khq1",
+          "value": "კომბინეზონების შეძენა",
+          "translatableContentDigest": "f05c8db1c00b6ee8850bc1dffdc66b9d1e047fd3746c78243b0104f83feb5f55"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_best_sellers.heading:3awwytt18chbi",
+          "value": "ბესტსელერები",
+          "translatableContentDigest": "f4b25bf173ea4012e1dbf242c90faba31a759e8b7cbc0bdac860e9f70c831e5b"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_best_sellers.view_all_label:3ne4f7eouhfzg",
+          "value": "ყველას ნახვა",
+          "translatableContentDigest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_trending.heading:1yytfi32uat8q",
+          "value": "ახლა პოპულარული",
+          "translatableContentDigest": "e857e99e205e76a5721cbc351bd3e18290523ece2b9ced7cba73487e7458b0a7"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_trending.view_all_label:sbj90yfnaci0",
+          "value": "ყველას ნახვა",
+          "translatableContentDigest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_editorial.heading:3djqhilveoqna",
+          "value": "შექმნილია მოძრაობისთვის",
+          "translatableContentDigest": "2ce779c00296e9ff18cdbeea837216df57ca0344773aa354a2833f4c2cd47e53"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_editorial.text:jaimlhyct2vn",
+          "value": "თავდაჯერებულობა, რომელიც მოძრაობს თქვენთან ერთად.",
+          "translatableContentDigest": "6ea89c5cf86cca3f50e8959747ea95b260944f15d6f4c421cf22008658ac4f6b"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_editorial.button_label:1ivb0bcc3njtt",
+          "value": "ყველას ნახვა",
+          "translatableContentDigest": "f9975d69cc1b19352eacfbc77d4f09af8c3b32e8aded66d41b7691f1cece599c"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_sale.heading:2lnkwmbgwk6oo",
+          "value": "ფასდაკლება",
+          "translatableContentDigest": "62ee68197e6e142d3c7ed513a9fe3d1a9574aa3ae0131636687d60dfa6ecb289"
+        },
+        {
+          "locale": "ka",
+          "key": "section.index.json.fitroom_sale.view_all_label:3i9a9zbqunv8a",
+          "value": "ყველას ნახვა",
+          "translatableContentDigest": "30a64216eaeac5d3a328c11bf5e3269d10a3ca0d50aa7a8b99337ab429b73cb2"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/list-collections?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.list-collections.json.collection_list_Wfgh3m.group_4FtiAg__text_fRMQMR.text:1vvq2zaj6zyve",
+          "value": "<h1>კოლექციის მიხედვით ყიდვა</h1>",
+          "translatableContentDigest": "04146b453b26aacb152af23206dc638ad0389364a3368c78be5db1f40a21bdfb"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/page?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.page.json.main.heading.text:53ake9i3ihjs",
+          "value": "<h1>{{ closest.page.title }}</h1>",
+          "translatableContentDigest": "b6605e63e4e5b53834ede513d16f1ecba9e2c0fa0adf9112763e1730353f701c"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.contact?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.page.contact.json.contact.email:37yg6zb8e2hdr",
+          "value": "contact@fitroom.ge",
+          "translatableContentDigest": "adf89a42e0d4447d45583ebfe66b8bc1fb0a8ceafed9aac24330215f1742fe62"
+        },
+        {
+          "locale": "ka",
+          "key": "section.page.contact.json.contact.phone:37yg6znknho4v",
+          "value": "+995 579 15 88 39",
+          "translatableContentDigest": "23cf64ca0b434ea37f5699009a86bd4b56e72afea1e8d4ab4e7aac3fd87e18f4"
+        },
+        {
+          "locale": "ka",
+          "key": "section.page.contact.json.contact.map_query:u5556jsdfh6i",
+          "value": "ალექსანდრე ყაზბეგის 24, თბილისი, საქართველო",
+          "translatableContentDigest": "4e2383d84069f85fbcecf8afc5089dba95d6363ef3bc347282101c2f3eb48bcc"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/password?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.password.json.main.text.text:24k3p54lm9141",
+          "value": "<h1>მალე გაიხსნება</h1>",
+          "translatableContentDigest": "c61a4dd3e94705dee937af3aaefe01a07e37a5825801a3405face6fb9099f8cd"
+        },
+        {
+          "locale": "ka",
+          "key": "section.password.json.main.text-2.text:2z5rzsvzqixb2",
+          "value": "<p>გამოიწერეთ ჩვენი ბიულეტენი, რომ პირველებმა გაიგოთ ჩვენი გაშვების შესახებ.</p>",
+          "translatableContentDigest": "a54bebffd4293878f7e0155b24df7cb656ffabfd25fa287db0edd2087b680f51"
+        },
+        {
+          "locale": "ka",
+          "key": "section.password.json.main.email-signup.label:2frgv6ufbt1g0",
+          "value": "რეგისტრაცია",
+          "translatableContentDigest": "5e2b8e96503d722e7ebf61b9bc3e9988e1ec7fd4eabcf25a52577f845125b31e"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.product.json.main.product-details__group_icgrde__text_xpVMaM.text:3azkzuczs3uj3",
+          "value": "<h1>{{ closest.product.title }}</h1>",
+          "translatableContentDigest": "b9c3f340d12af8a458971d7e7d436859b618f4f979e16b1da1055d8e7cb64a74"
+        },
+        {
+          "locale": "ka",
+          "key": "section.product.json.main.product-details__text_aEtTtq.text:vzk5prms675b",
+          "value": "{{ closest.product.description }}",
+          "translatableContentDigest": "1907d274f1d4ffa11eeb93c4da8cd72936a7139951e8f1eeef515d804f467abd"
+        },
+        {
+          "locale": "ka",
+          "key": "section.product.json.product_recommendations_qggXJq.text_cbcgyb.text:26lmab1lb8sv0",
+          "value": "<h2>შესაძლოა ასევე მოგეწონოთ</h2>",
+          "translatableContentDigest": "671a787b36fff652623f86fc3fc0df09286ec7883a640e4e477481f0e136bb85"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.sections/footer-group.json.footer.group_wErUQf__text_pF6rVi.text:321lx8obxcb3y",
+          "value": "<h2>შეუერთდით ჩვენს იმეილის სიას</h2>",
+          "translatableContentDigest": "c7bb6593db424b62beed2c7b7aa483a5556877c183a5aa054242b755c56822dc"
+        },
+        {
+          "locale": "ka",
+          "key": "section.sections/footer-group.json.footer.group_wErUQf__text_HafH7P.text:38f1n5po0pfeb",
+          "value": "<p>მიიღეთ ექსკლუზიური შეთავაზებები და ადრეული წვდომა ახალ პროდუქტებზე.</p>",
+          "translatableContentDigest": "e4353b025f356bbf39133ead6d9f0ae8a03504d518e9492c5a34fd4e3db6f537"
+        },
+        {
+          "locale": "ka",
+          "key": "section.sections/footer-group.json.footer.group_wErUQf__email-signup_HafH7P.label:2ygsmpphcpsqq",
+          "value": "რეგისტრაცია",
+          "translatableContentDigest": "5e2b8e96503d722e7ebf61b9bc3e9988e1ec7fd4eabcf25a52577f845125b31e"
+        },
+        {
+          "locale": "ka",
+          "key": "section.sections/footer-group.json.footer.menu_footer.heading:2rm571ip6f0hb",
+          "value": "მომხმარებელთა მომსახურება",
+          "translatableContentDigest": "6b7f4d3ee26d7aeba8bb2cd18654a283dcca826a53132bdc84185f99aa961925"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/OnlineStoreThemeSectionGroup/header-group?theme_id=160562380997",
+      "translations": [
+        {
+          "locale": "ka",
+          "key": "section.sections/header-group.json.header_announcements_9jGBFp.announcement_BxgCk9.text:pmxvxwkljjsj",
+          "value": "ახალი სეზონი — იმოძრავე მიზანდასახულად",
+          "translatableContentDigest": "e0e0b95cd7530651861730fad840af90ed38730ad691bea7782803861deadfeb"
+        }
+      ]
+    }
+  ]
+}
