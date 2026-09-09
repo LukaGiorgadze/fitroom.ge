@@ -1,7 +1,23 @@
 {% render 'text-block-styles' %}
 
-{%- assign block_settings = block.settings -%}
-{%- assign plain_text = block_settings.text | strip_newlines | strip_html | strip -%}
+{%- liquid
+  assign block_settings = block.settings
+  assign announcement_text = block_settings.text
+  assign announcement_link = block_settings.link
+  assign announcement_open_new_tab = false
+  if announcement_link contains 'app.fitroom.ge'
+    assign announcement_open_new_tab = true
+    if request.locale.iso_code == 'ka'
+      assign announcement_text = '🎁 მიიღე FITROOM PRO 3 თვით უფასოდ'
+      assign announcement_link = 'https://app.fitroom.ge/ka'
+    else
+      assign announcement_text = '🎁 GET 3 MONTHS OF FITROOM PRO FREE'
+      assign announcement_link = 'https://app.fitroom.ge/en'
+    endif
+  endif
+
+  assign plain_text = announcement_text | strip_newlines | strip_html | strip
+-%}
 {%- assign block_index = section.blocks | find_index: 'id', block.id -%}
 
 {%- unless plain_text == '' -%}
@@ -28,16 +44,20 @@
     aria-hidden="{% if block_index == 0 %}false{% else %}true{% endif %}"
   >
     <p class="announcement-bar__text">
-      {{ block.settings.text }}
+      {{ announcement_text }}
     </p>
 
-    {% if block_settings.link != blank %}
+    {% if announcement_link != blank %}
       <a
         class="announcement-bar__link"
-        href="{{ block_settings.link }}"
+        href="{{ announcement_link }}"
+        {% if announcement_open_new_tab %}
+          target="_blank"
+          rel="noopener noreferrer"
+        {% endif %}
       >
         <span class="visually-hidden">
-          {{ block_settings.text | strip_html }}
+          {{ announcement_text | strip_html }}
         </span>
       </a>
     {% endif %}

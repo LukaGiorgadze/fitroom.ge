@@ -68,8 +68,8 @@
           "type": "button",
           "name": "t:names.button",
           "settings": {
-            "label": "SHOP NEW ARRIVALS",
-            "link": "shopify://collections/new-arrivals",
+            "label": "SHOP NOW",
+            "link": "shopify://collections/all",
             "open_in_new_tab": false,
             "style_class": "button-custom",
             "custom_button_background": "#ffffff",

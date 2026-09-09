@@ -9,6 +9,12 @@
 {%- enddoc -%}
 
 {% assign block_settings = block.settings %}
+{% liquid
+  assign button_label = block_settings.label
+  if link contains '/collections/all' and request.locale.iso_code == 'ka'
+    assign button_label = 'შეიძინეთ ახლავე'
+  endif
+%}
 {% render 'button-custom-styles', block_settings: block_settings, block_id: block.id %}
 
 <a
@@ -30,5 +36,5 @@
   {%- endif -%}
   {{ block.shopify_attributes }}
 >
-  {{ block_settings.label }}
+  {{ button_label }}
 </a>

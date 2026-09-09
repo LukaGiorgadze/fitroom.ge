@@ -17,13 +17,13 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "NEW SEASON — MOVE WITH PURPOSE",
-            "link": "",
+            "text": "🎁 GET 3 MONTHS OF FITROOM PRO FREE",
+            "link": "https://app.fitroom.ge/en",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
             "weight": "",
             "letter_spacing": "normal",
-            "case": "none"
+            "case": "uppercase"
           },
           "blocks": {}
         }
