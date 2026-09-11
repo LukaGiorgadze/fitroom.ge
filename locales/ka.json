@@ -2575,7 +2575,8 @@
         "draft_order_payment_due_later_terms": "თქვენ იქნებით {{translatedName}}-ის პირობებზე თქვენი შეკვეთის დადასტურების შემდეგ.",
         "draft_order_payment_due_on_fulfillment": "თქვენი გადახდის ვადა დადგება შეკვეთის დადასტურების და შესრულების შემდეგ.",
         "draft_order_deposit_due_later": "{{depositAmount}} გადასახდელი იქნება შეკვეთის დადასტურებისას. ნაშთი იქნება {{translatedName}} პირობებით.",
-        "draft_order_deposit_due_on_fulfillment": "{{depositAmount}} გადასახდელი იქნება შეკვეთის დადასტურებისას. დარჩენილი თანხა გადაიხდება შეკვეთის შესრულების შემდეგ."
+        "draft_order_deposit_due_on_fulfillment": "{{depositAmount}} გადასახდელი იქნება შეკვეთის დადასტურებისას. დარჩენილი თანხა გადაიხდება შეკვეთის შესრულების შემდეგ.",
+        "bank_deposit_label": "საბანკო გადარიცხვა"
       },
       "wallets": {
         "return_to_checkout": "დაბრუნება საყიდლებზე",
