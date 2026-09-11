@@ -1140,7 +1140,7 @@
         "billing_address_not_supported_for_payment_method_error": "ეს გადახდის მეთოდი მიუწვდომელია თქვენი გადახდის მისამართისა და ვალუტისთვის. სცადეთ გადახდის სხვა მეთოდი.",
         "generic_incorrect_card_info": "თქვენი გადახდის დეტალების დადასტურება ვერ მოხერხდა. გადაამოწმეთ ბარათის მონაცემები და სცადეთ ხელახლა.",
         "sofort_label": "Sofort საბანკო გადარიცხვა",
-        "paypal_label": "ფეიფალი",
+        "paypal_label": "PayPal-ით გადახდა",
         "paypal_wallet_label": "PayPal-ის საფულე",
         "shop_pay_installments_label": "Shop Pay განვადება",
         "default": "ნაგულისხმევი",
@@ -2575,7 +2575,8 @@
         "draft_order_payment_due_later_terms": "თქვენ იქნებით {{translatedName}}-ის პირობებზე თქვენი შეკვეთის დადასტურების შემდეგ.",
         "draft_order_payment_due_on_fulfillment": "თქვენი გადახდის ვადა დადგება შეკვეთის დადასტურების და შესრულების შემდეგ.",
         "draft_order_deposit_due_later": "{{depositAmount}} გადასახდელი იქნება შეკვეთის დადასტურებისას. ნაშთი იქნება {{translatedName}} პირობებით.",
-        "draft_order_deposit_due_on_fulfillment": "{{depositAmount}} გადასახდელი იქნება შეკვეთის დადასტურებისას. დარჩენილი თანხა გადაიხდება შეკვეთის შესრულების შემდეგ."
+        "draft_order_deposit_due_on_fulfillment": "{{depositAmount}} გადასახდელი იქნება შეკვეთის დადასტურებისას. დარჩენილი თანხა გადაიხდება შეკვეთის შესრულების შემდეგ.",
+        "bank_deposit_label": "საბანკო გადარიცხვა"
       },
       "wallets": {
         "return_to_checkout": "დაბრუნება საყიდლებზე",
