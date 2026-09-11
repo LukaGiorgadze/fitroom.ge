@@ -3087,6 +3087,9 @@
           },
           "label": "მიწოდება არა"
         }
+      },
+      "shipping_errors": {
+        "empty_state": "შეიყვანეთ თქვენი მისამართი, რათა ნახოთ ხელმისაწვდომი მიწოდების მეთოდები."
       }
     },
     "pagination": {
@@ -4024,7 +4027,19 @@
       "przelewy24": "Przelewy24",
       "swish": "შრიალი",
       "twint": "TWINT",
-      "usdc": "კრიპტო: USDC"
+      "usdc": "კრიპტო: USDC",
+      "visaelectron": "Visa Electron",
+      "maestro": "მაესტრო",
+      "forbrugsforeningen": "ფორბრუსფორენინგენი",
+      "dankort": "დანკორტი",
+      "hipercard": "ჰიპერქარდი",
+      "unionpay": "UnionPay",
+      "laser": "ლაზერი",
+      "shoppay": "Shop Pay",
+      "applepay": "Apple Pay",
+      "googlepay": "Google Pay",
+      "paypal": "ფეიფალი",
+      "storecredit": "მაღაზიის კრედიტი"
     },
     "privacy_banner": {
       "cookie_preferences_link": "ქუქი-ფაილების პარამეტრები"
