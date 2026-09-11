@@ -584,7 +584,7 @@
         "policy_label": "პოლიტიკა",
         "policies_label": "პოლიტიკა",
         "select_policy_label": "აირჩიეთ პოლიტიკა",
-        "refund_policy": "თანხის დაბრუნების პოლიტიკა",
+        "refund_policy": "თანხის დაბრუნება",
         "privacy_policy": "კონფიდენციალურობის პოლიტიკა",
         "terms_of_service": "მომსახურების პირობები",
         "legal_notice": "იურიდიული ცნობა",
@@ -4172,7 +4172,7 @@
         "ineligible_return_message": "ამ შეკვეთაში არც ერთი ნივთი არ ექვემდებარება დაბრუნებას.",
         "ineligible_return_message_when_returned": "ამ შეკვეთის სხვა ნივთების დაბრუნება შეუძლებელია.",
         "print_shipping_label": "გადაზიდვის ეტიკეტის ამობეჭდვა",
-        "return_and_refund_modal_header": "თანხის დაბრუნების პოლიტიკა",
+        "return_and_refund_modal_header": "თანხის დაბრუნება",
         "tracking_number": "თრექინგ ნომერი:",
         "exchange_header": "გაცვალეთ ნივთები",
         "exchange_subheader": "გაცვლის ნივთები შეკვეთას დაემატება დაბრუნების დასრულების შემდეგ."
