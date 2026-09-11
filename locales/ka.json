@@ -2250,7 +2250,7 @@
         "phone_country_code_label": "ტელეფონის ნომრის ქვეყნის კოდი",
         "optional_phone_label": "ტელეფონი (სურვილისამებრ)",
         "phone_placeholder": "ტელეფონი",
-        "phone_tooltip": "იმ შემთხვევაში, თუ თქვენს შეკვეთასთან დაკავშირებით დაგვიკავშირდებით",
+        "phone_tooltip": "იმ შემთხვევაში, თუ თქვენს შეკვეთასთან დაკავშირებით დაგიკავშირდებით",
         "zip_code_label": "საფოსტო ინდექსი",
         "optional_zip_code_label": "საფოსტო ინდექსი (სურვილისამებრ)",
         "zip_code_placeholder": "საფოსტო ინდექსი",
@@ -2315,7 +2315,7 @@
       },
       "delivery_options": {
         "free_total_label": "უფასო",
-        "ship": "გემი",
+        "ship": "მიწოდება",
         "ship_to_address": "მისამართზე მიტანა",
         "shipping_address": "გამგზავნის მისამართი",
         "pick_up": "აიღე",

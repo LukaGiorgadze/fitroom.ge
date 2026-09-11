@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const dir='backups/collection-fallback-2026-09-09';
+const read=n=>JSON.parse(fs.readFileSync(dir+'/'+n,'utf8'));
+const norm=p=>decodeURIComponent(p).replace(/\/+$/,'').toLowerCase();
+const plan=read('plan.json'),before=read('redirects-before.json'),after=read('redirects-after.json');
+const actual=new Map(after.map(r=>[norm(r.path),r]));
+const expectedPaths=new Set(plan.map(p=>norm(p.path)));
+const mismatches=plan.filter(p=>actual.get(norm(p.path))?.target!==p.target);
+const changedUnrelated=before.filter(r=>!expectedPaths.has(norm(r.path)) && (actual.get(norm(r.path))?.target!==r.target || actual.get(norm(r.path))?.id!==r.id));
+const mappings=read('product-collection-matches.json');
+const missingCurrentPaths=mappings.flatMap(m=>['/ka/p/','/en/p/','/p/'].map(prefix=>({wooId:m.wooId,path:prefix+m.slug}))).filter(p=>!expectedPaths.has(norm(p.path)));
+const created=plan.filter(p=>p.kind==='create').map(p=>({...p,id:actual.get(norm(p.path))?.id}));
+fs.writeFileSync(dir+'/created-redirects.json',JSON.stringify(created,null,2)+'\n',{mode:0o600});
+const summary={checkedAt:new Date().toISOString(),mappedDiscontinuedProducts:mappings.length,plannedRules:plan.length,verifiedRules:plan.length-mismatches.length,updatedRules:plan.filter(p=>p.kind==='update').length,createdRules:created.length,totalStoreRedirects:after.length,unrelatedRulesChanged:changedUnrelated.length,currentProductPathsMissing:missingCurrentPaths.length,mismatches,changedUnrelated,missingCurrentPaths};
+fs.writeFileSync(dir+'/verification.json',JSON.stringify(summary,null,2)+'\n',{mode:0o600});
+console.log(JSON.stringify(summary,null,2));
+assert.equal(mismatches.length,0);assert.equal(changedUnrelated.length,0);assert.equal(missingCurrentPaths.length,0);

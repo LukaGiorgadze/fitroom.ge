@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {execFileSync} from 'node:child_process';
+const dir = process.argv[2] ?? 'backups/sku-restoration-2026-09-10';
+fs.mkdirSync(dir,{recursive:true});
+const sql = "SELECT JSON_OBJECT('id',p.ID,'parentId',p.post_parent,'type',p.post_type,'status',p.post_status,'title',p.post_title,'handle',p.post_name,'skus',COALESCE((SELECT JSON_ARRAYAGG(pm.meta_value) FROM wp_postmeta pm WHERE pm.post_id=p.ID AND pm.meta_key='_sku'),JSON_ARRAY()),'attributes',COALESCE((SELECT JSON_ARRAYAGG(JSON_OBJECT('name',pm.meta_key,'value',pm.meta_value)) FROM wp_postmeta pm WHERE pm.post_id=p.ID AND pm.meta_key LIKE 'attribute_%'),JSON_ARRAY())) FROM wp_posts p WHERE p.post_type IN ('product','product_variation') ORDER BY p.ID";
+const encoded=Buffer.from(sql).toString('base64');
+const raw=execFileSync('ssh',['-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','-o','ConnectTimeout=10','-i','/Users/luka/.ssh/id_ed25519','root@167.235.24.206',`cd /var/www/html/fitroom && printf %s ${encoded} | base64 -d | wp --allow-root db query --skip-column-names --batch --raw --silent`],{encoding:'utf8',timeout:60000,maxBuffer:16*1024*1024});
+const rows=raw.trim().split('\n').filter(Boolean).map(JSON.parse);
+fs.writeFileSync(`${dir}/woocommerce-current.json`,JSON.stringify({capturedAt:new Date().toISOString(),rows},null,2)+'\n',{mode:0o600});
+console.log(JSON.stringify({rows:rows.length,products:rows.filter(r=>r.type==='product').length}));
