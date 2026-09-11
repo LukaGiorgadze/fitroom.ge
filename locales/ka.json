@@ -1022,7 +1022,7 @@
           "other": "კიდევ %{count}-ის ჩვენება"
         },
         "gift_card_code_label": "გიფტ-ბარათის კოდი",
-        "apply_gift_card_button_label": "გაგზავნა",
+        "apply_gift_card_button_label": "გამოყენება",
         "gift_card_balance_label": "ბალანსი:",
         "supported_card_brands_more_label": "და მეტი…",
         "detected_card_brand": "ბარათის ბრენდი: {brand}",
@@ -1457,7 +1457,7 @@
         "return_shipping_fee_label": "უკან დაბრუნების საფასური",
         "free_shipping_discount_label": "უფასო მიტანა",
         "applied_free_shipping_discount_label": "გამოყენებული",
-        "apply_discount_button_label": "გაგზავნა",
+        "apply_discount_button_label": "გამოყენება",
         "applied_discount_message": "ჯამური შეკვეთის ფასი -%{amount}-ით ნაკლები",
         "discount_has_been_applied": "ფასდაკლება გამოყენებულია",
         "discount_has_been_removed": "ფასდაკლება მოხსნილია",
