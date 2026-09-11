@@ -1140,7 +1140,7 @@
         "billing_address_not_supported_for_payment_method_error": "ეს გადახდის მეთოდი მიუწვდომელია თქვენი გადახდის მისამართისა და ვალუტისთვის. სცადეთ გადახდის სხვა მეთოდი.",
         "generic_incorrect_card_info": "თქვენი გადახდის დეტალების დადასტურება ვერ მოხერხდა. გადაამოწმეთ ბარათის მონაცემები და სცადეთ ხელახლა.",
         "sofort_label": "Sofort საბანკო გადარიცხვა",
-        "paypal_label": "ფეიფალი",
+        "paypal_label": "PayPal-ით გადახდა",
         "paypal_wallet_label": "PayPal-ის საფულე",
         "shop_pay_installments_label": "Shop Pay განვადება",
         "default": "ნაგულისხმევი",
