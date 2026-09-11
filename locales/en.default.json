@@ -518,5 +518,40 @@
       "sound_on": "Turn sound on",
       "sound_off": "Turn sound off"
     }
+  },
+  "customer_accounts": {
+    "account_menu": {
+      "signed_out_state": {
+        "sheet_title": "Log in or create account",
+        "section_divider": "More ways to sign in",
+        "alternate_divider": "Or",
+        "use_email_button": "Use email",
+        "email_field_label": "Email",
+        "orders_button": "Orders",
+        "profile_button": "Profile",
+        "shop_login_button": "Continue with Shop",
+        "continue_with_google": "Continue with Google",
+        "continue_with_facebook": "Continue with Facebook"
+      },
+      "signed_in_state": {
+        "greeting_with_name": "Hi, {{first_name}}",
+        "greeting_without_name": "Account",
+        "orders_button": "Orders",
+        "profile_button": "Profile"
+      },
+      "location_picker": {
+        "sheet_title": "Locations",
+        "search_field_placeholder": "Search"
+      },
+      "aria_labels": {
+        "close_menu": "Close menu",
+        "back_to_main_menu": "Back to main menu from {{title}}",
+        "open_submenu": "{{title}}, open submenu",
+        "loading_menu": "Loading menu",
+        "account": "Account",
+        "sign_in_with_email": "Sign in with email",
+        "sign_in": "Log in"
+      }
+    }
   }
 }
