@@ -588,7 +588,7 @@
         "privacy_policy": "კონფიდენციალურობის პოლიტიკა",
         "terms_of_service": "მომსახურების პირობები",
         "legal_notice": "იურიდიული ცნობა",
-        "shipping_policy": "გადაზიდვა",
+        "shipping_policy": "მიწოდება",
         "terms_of_sale": "გაყიდვის პირობები",
         "subscription_policy": "გაუქმებები",
         "purchase_options_policy": "შეკვეთის ვარიანტების პოლიტიკა",
@@ -722,7 +722,7 @@
         "split_shipping_shipping_label": "მეთოდი",
         "split_shipping_shipment_notice": "თქვენი შეკვეთა ჩამოვა %{quantity_shipments}",
         "split_shipping_first_shipment_notice": "თქვენი პირველი შეკვეთა ჩამოვა %{quantity_shipments}-ში",
-        "split_shipping_multiple_shipment_quantity_label": "%{quantity} გადაზიდვა",
+        "split_shipping_multiple_shipment_quantity_label": "%{quantity} მიწოდება",
         "split_shipping_multiple_shipment_notice": "თქვენი შეკვეთა რამდენიმე გზავნილად ჩამოვა.",
         "split_shipping_multiple_shipment_notice_one_time_purchase": "თქვენი შეკვეთა ჩამოვა %{quantity} ამანათად",
         "split_shipping_shipment_count_notice_one_time_purchase": {
@@ -739,13 +739,13 @@
         "add_shipping_address": "დაამატეთ მიწოდების მისამართი",
         "add_new_delivery_address": "ახალი მიწოდების მისამართის დამატება",
         "choose_new_address": "აირჩიეთ ახალი მისამართი",
-        "title": "გადაზიდვა",
+        "title": "მიწოდება",
         "delivery_title": "მიწოდება",
         "shipping_method_title": "გადაზიდვის მეთოდი",
         "shipping_method_rollup_accessibility_label": "მიწოდების მეთოდის არჩევანი",
         "shipping_method_one_time_purchase_group_title": "ერთჯერადი შენაძენი",
         "shipping_method_first_shipment_group_title": {
-          "one": "პირველი გადაზიდვა",
+          "one": "პირველი მიწოდება",
           "other": "პირველი ტვირთები"
         }
       },
@@ -1477,7 +1477,7 @@
           "one": "სულ · %{count} ნივთი",
           "other": "ქვეჯამი · %{count} ერთეული"
         },
-        "shipping_label": "გადაზიდვა",
+        "shipping_label": "მიწოდება",
         "pickup_label": "მაღაზიიდან გატანა",
         "no_pickup_location": "არ არის ხელმისაწვდომი ასაღები ადგილები.",
         "pickup_unavailable_banner_title": {
@@ -1920,7 +1920,7 @@
           "shipping": "ასაღები ადგილი"
         },
         "fulfillment": {
-          "fulfilled_table_title": "ნივთები ამ გადაზიდვაში",
+          "fulfilled_table_title": "ნივთები ამ მიწოდებაში",
           "unfulfilled_table_title": "ნივთები მზადდება გასაგზავნად",
           "product_image_label": "პროდუქტის სურათი",
           "description_label": "აღწერა",
@@ -2581,7 +2581,7 @@
         "return_to_checkout": "დაბრუნება საყიდლებზე",
         "redirect_hint": "თქვენ მოგეთხოვებათ შესვლა {{walletName}}-ის გამოყენებით.",
         "logged_in": "დაკავშირებულია {{email}}-თან",
-        "shipping_line_label": "გადაზიდვა",
+        "shipping_line_label": "მიწოდება",
         "payment_in_progress_title": "მიმდინარეობს გადახდა",
         "payment_in_progress_body": "თქვენი გადახდა მუშავდება. თქვენი შეკვეთა მალე დასრულდება.",
         "deceleration": {
@@ -4182,7 +4182,7 @@
         "method": "გადაზიდვის მეთოდი",
         "method_short": "მეთოდი",
         "ship_to": "გაგზავნა",
-        "summary": "გადაზიდვა",
+        "summary": "მიწოდება",
         "free": "უფასო",
         "free_shipping_discount": "უფასო მიტანა",
         "one_time": "ერთჯერადი გაგზავნა",
