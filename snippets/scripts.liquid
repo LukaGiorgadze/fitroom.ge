@@ -56,6 +56,11 @@
   defer
 ></script>
 
+<script
+  src="{{ 'more-payment-options-localization.js' | asset_url }}"
+  defer
+></script>
+
 {% if shop.currency == 'GEL' and localization.country.iso_code != 'GE' and request.locale.iso_code != 'ka' %}
   <script
     src="{{ 'fitroom-currency.js' | asset_url }}"
