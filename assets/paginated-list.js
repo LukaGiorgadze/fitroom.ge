@@ -197,6 +197,7 @@ export default class PaginatedList extends Component {
     await yieldToMainThread();
 
     history.pushState('', '', nextPage.url.toString());
+    this.#updatePagination(nextPage.page);
 
     requestIdleCallback(() => {
       this.#fetchPage('next');
@@ -248,6 +249,7 @@ export default class PaginatedList extends Component {
     await yieldToMainThread();
 
     history.pushState('', '', previousPage.url.toString());
+    this.#updatePagination(previousPage.page);
 
     requestIdleCallback(() => {
       this.#fetchPage('previous');
@@ -294,6 +296,18 @@ export default class PaginatedList extends Component {
     const gridElement = parsedPage.querySelector('[ref="grid"]');
     if (!gridElement) return;
     return gridElement.querySelectorAll(':scope > [ref="cards[]"]');
+  }
+
+  /** Keep the crawlable page links in sync with the most recently rendered page.
+   * @param {number} page
+   */
+  #updatePagination(page) {
+    const pageHTML = this.pages.get(page);
+    const current = this.querySelector('[data-pagination-controls]');
+    if (!pageHTML || !current) return;
+    const parsedPage = new DOMParser().parseFromString(pageHTML, 'text/html');
+    const updated = parsedPage.querySelector('[data-pagination-controls]');
+    if (updated) current.replaceChildren(...updated.childNodes);
   }
 
   get sectionId() {

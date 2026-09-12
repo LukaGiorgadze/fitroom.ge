@@ -22,7 +22,23 @@
   assign og_title = page_title | default: shop.name
   assign og_url = canonical_url | default: request.origin
   assign og_type = 'website'
-  assign og_description = page_description | default: shop.description | default: shop.name
+  assign seo_description = page_description
+  if seo_description == blank
+    case request.page_type
+      when 'product'
+        assign seo_description = product.description
+      when 'collection'
+        assign seo_description = collection.description
+      when 'article'
+        assign seo_description = article.excerpt_or_content
+      when 'page'
+        assign seo_description = page.content
+      when 'index'
+        assign seo_description = shop.description
+    endcase
+    assign seo_description = seo_description | replace: '</p>', ' </p>' | replace: '</li>', ' </li>' | replace: '<br', ' <br' | strip_html | newline_to_br | replace: '<br />', ' ' | strip_newlines | replace: '  ', ' ' | strip | truncate: 160
+  endif
+  assign og_description = seo_description | default: shop.description | default: shop.name
 
   if request.page_type == 'product'
     assign og_type = 'product'
@@ -35,11 +51,11 @@
 
 <meta
   property="og:site_name"
-  content="{{ shop.name }}"
+  content="{{ shop.name | escape }}"
 >
 <meta
   property="og:url"
-  content="{{ og_url }}"
+  content="{{ og_url | escape }}"
 >
 <meta
   property="og:title"
@@ -57,7 +73,7 @@
 {%- if page_image -%}
   <meta
     property="og:image"
-    content="http:{{ page_image | image_url }}"
+    content="https:{{ page_image | image_url }}"
   >
   <meta
     property="og:image:secure_url"
@@ -71,12 +87,15 @@
     property="og:image:height"
     content="{{ page_image.height }}"
   >
+  {%- if page_image.alt != blank -%}
+    <meta property="og:image:alt" content="{{ page_image.alt | escape }}">
+  {%- endif -%}
 {%- endif -%}
 
 {%- if request.page_type == 'product' -%}
   <meta
     property="og:price:amount"
-    content="{{ product.price | money_without_currency | strip_html }}"
+    content="{{ product.selected_or_first_available_variant.price | divided_by: 100.0 }}"
   >
   <meta
     property="og:price:currency"
@@ -104,20 +123,20 @@
 >
 
 <title>
-  {{ page_title }}
-  {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
+  {{ page_title | escape }}
+  {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' | escape }}"{% endif -%}
   {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
-  {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+  {%- unless page_title contains shop.name %} &ndash; {{ shop.name | escape }}{% endunless -%}
 </title>
 
 <link
   rel="canonical"
-  href="{{ canonical_url }}"
+  href="{{ canonical_url | escape }}"
 >
 
-{% if page_description %}
+{% if seo_description != blank %}
   <meta
     name="description"
-    content="{{ page_description | escape }}"
+    content="{{ seo_description | escape }}"
   >
 {% endif %}

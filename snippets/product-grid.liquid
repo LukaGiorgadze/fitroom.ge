@@ -176,9 +176,10 @@
       </ul>
       {% if enable_infinite_scroll != false %}
         <span ref="viewMoreNext"></span>
-      {% else %}
-        {% render 'pagination-controls', paginate: paginate %}
       {% endif %}
+      <div data-pagination-controls>
+        {% render 'pagination-controls', paginate: paginate %}
+      </div>
     {% endif %}
   </div>
 </div>
