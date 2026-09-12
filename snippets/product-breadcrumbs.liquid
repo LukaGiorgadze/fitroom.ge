@@ -101,8 +101,8 @@
     assign breadcrumb_collection_position = 2
   endif
   assign breadcrumb_product_position = breadcrumb_collection_position | plus: 1
-  assign breadcrumb_parent_absolute_url = shop.url | append: breadcrumb_parent_url
-  assign breadcrumb_collection_absolute_url = shop.url | append: breadcrumb_collection_url
+  assign breadcrumb_parent_absolute_url = request.origin | append: breadcrumb_parent_url
+  assign breadcrumb_collection_absolute_url = request.origin | append: breadcrumb_collection_url
 -%}
 
 {%- if breadcrumb_product != blank -%}
