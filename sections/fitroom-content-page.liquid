@@ -39,6 +39,11 @@
           <p>{{ 'fitroom.content_page.about.intro_4' | t }}</p>
         </div>
 
+        <div class="fitroom-content-page__company-details">
+          <p>{{ 'fitroom.content_page.about.company_name' | t }}</p>
+          <p>{{ 'fitroom.content_page.about.identification_number' | t }}</p>
+        </div>
+
         <div class="fitroom-content-page__features">
           <article class="fitroom-content-page__feature">
             <img
@@ -263,6 +268,16 @@
     margin: 0;
     font-size: clamp(1.15rem, 1.65vw, 1.55rem);
     line-height: 1.55;
+  }
+
+  .fitroom-content-page__company-details {
+    padding: 0 0 clamp(2rem, 4vw, 4rem);
+    font-size: clamp(1rem, 1.25vw, 1.2rem);
+    line-height: 1.55;
+  }
+
+  .fitroom-content-page__company-details p {
+    margin: 0;
   }
 
   .fitroom-content-page__features {
