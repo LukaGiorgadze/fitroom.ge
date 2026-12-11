@@ -239,7 +239,9 @@
     "video_autoplay": "ვიდეო ავტომატურად ჩაირთვება ხმის გარეშე",
     "video_external": "გამოიყენეთ YouTube ან Vimeo ბმული",
     "pills_usage": "გამოიყენება ფილტრებისთვის, ფასდაკლებებისა და შეთავაზებებისთვის",
-    "media_type_info": "ელემენტები ივსება თქვენი მენიუს ბმულებიდან"
+    "media_type_info": "ელემენტები ივსება თქვენი მენიუს ბმულებიდან",
+    "shop_pay_payment_options": "ხელმისაწვდომობის შემთხვევაში, აჩვენებს Shop Pay Installments-ისა და HSA/FSA-ს ბეჯებს.",
+    "show_physical_stores_help": "ასევე ჩამოთვალე ლოკაციები, რომლებიც მონიშნულია, როგორც ფიზიკური ვიტრინა და პროდუქტი მარაგში აქვთ, მაშინაც კი, თუ გატანას არ სთავაზობენ."
   },
   "names": {
     "column": "სვეტი",
@@ -677,7 +679,13 @@
     "wide": "განიერი",
     "youtube": "YouTube",
     "with_hints": "მინიშნებებით",
-    "below_media": "მედიის ქვემოთ"
+    "below_media": "მედიის ქვემოთ",
+    "direction_bottom_start": "ქვედა მარცხენა",
+    "direction_center": "ცენტრში",
+    "direction_end": "მარჯვნივ",
+    "direction_start": "მარცხნივ",
+    "direction_top_end": "ზედა მარჯვენა",
+    "direction_top_start": "ზედა მარცხენა"
   },
   "settings": {
     "accordion": "აკორდეონი",
@@ -842,7 +850,6 @@
     "inventory_threshold": "მცირე მარაგის ზღვარი",
     "inverse": "ინვერსია",
     "inverse_logo": "ინვერსიული ლოგო",
-    "installments": "განვადება",
     "integrated_button": "ჩაშენებული ღილაკი",
     "items_to_show": "საჩვენებელი ნივთები",
     "label": "წარწერა",
@@ -1092,7 +1099,10 @@
     "top_row_background": "ზედა რიგის ფონი",
     "top_row_text": "ზედა რიგის ტექსტი",
     "bottom_row_background": "ქვედა რიგის ფონი",
-    "bottom_row_text": "ქვედა რიგის ტექსტი"
+    "bottom_row_text": "ქვედა რიგის ტექსტი",
+    "customer_account_menu": "კლიენტის ანგარიშის მენიუ",
+    "shop_pay_payment_options": "Shop Pay-ს გადახდის ვარიანტების ჩვენება",
+    "show_physical_stores": "ფიზიკური მაღაზიების ჩვენება"
   },
   "text_defaults": {
     "accordion_heading": "აკორდეონის სათაური",
