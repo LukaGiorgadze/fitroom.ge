@@ -18,6 +18,8 @@ jobs:
         uses: shopify/theme-check-action@v2
         with:
           theme_root: "."
+          # The action expects the CLI 4.x Theme Check JSON format.
+          version: "4.8.0"
           token: ${{ github.token }}
           base: main
 
