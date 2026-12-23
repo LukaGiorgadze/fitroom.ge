@@ -12,10 +12,6 @@
     assign contact_intro = 'fitroom.contact.intro' | t
   endif
 
-  if contact_address == blank
-    assign contact_address = 'fitroom.contact.address' | t
-  endif
-
   assign map_query = section.settings.map_query | default: contact_address
   assign phone_href = section.settings.phone | remove: ' ' | remove: '-' | remove: '(' | remove: ')'
 %}
@@ -44,18 +40,20 @@
         <a href="tel:{{ phone_href | escape }}">{{ section.settings.phone | escape }}</a>
       </div>
 
-      <div class="fitroom-contact__detail">
-        <p class="fitroom-contact__label">{{ 'fitroom.contact.visit_us' | t }}</p>
-        <address>{{ contact_address | escape }}</address>
-        <a
-          class="fitroom-contact__directions"
-          href="https://www.google.com/maps/search/?api=1&query={{ map_query | url_encode }}"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {{ 'fitroom.contact.get_directions' | t }} <span aria-hidden="true">↗</span>
-        </a>
-      </div>
+      {% if contact_address != blank %}
+        <div class="fitroom-contact__detail">
+          <p class="fitroom-contact__label">{{ 'fitroom.contact.visit_us' | t }}</p>
+          <address>{{ contact_address | escape }}</address>
+          <a
+            class="fitroom-contact__directions"
+            href="https://www.google.com/maps/search/?api=1&query={{ map_query | url_encode }}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ 'fitroom.contact.get_directions' | t }} <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      {% endif %}
 
       <div class="fitroom-contact__detail fitroom-contact__social-detail">
         <p class="fitroom-contact__label">{{ 'fitroom.contact.follow_us' | t }}</p>
@@ -200,27 +198,29 @@
     </div>
   </div>
 
-  <div class="fitroom-contact__map-block">
-    <div class="fitroom-contact__map-heading">
-      <div>
-        <p class="fitroom-contact__eyebrow">{{ 'fitroom.contact.our_location' | t }}</p>
-        <h2>{{ 'fitroom.contact.visit_fitroom' | t }}</h2>
+  {% if contact_address != blank %}
+    <div class="fitroom-contact__map-block">
+      <div class="fitroom-contact__map-heading">
+        <div>
+          <p class="fitroom-contact__eyebrow">{{ 'fitroom.contact.our_location' | t }}</p>
+          <h2>{{ 'fitroom.contact.visit_fitroom' | t }}</h2>
+        </div>
+        <p>{{ contact_address | escape }}</p>
       </div>
-      <p>{{ contact_address | escape }}</p>
-    </div>
 
-    <div class="fitroom-contact__map">
-      <iframe
-        src="https://www.google.com/maps?q={{ map_query | url_encode }}&output=embed"
-        title="{{ 'fitroom.contact.map_title' | t: address: contact_address | escape }}"
-        width="1200"
-        height="520"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        allowfullscreen
-      ></iframe>
+      <div class="fitroom-contact__map">
+        <iframe
+          src="https://www.google.com/maps?q={{ map_query | url_encode }}&output=embed"
+          title="{{ 'fitroom.contact.map_title' | t: address: contact_address | escape }}"
+          width="1200"
+          height="520"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
     </div>
-  </div>
+  {% endif %}
 </section>
 
 {% stylesheet %}
@@ -607,8 +607,7 @@
     {
       "type": "text",
       "id": "map_query",
-      "label": "t:fitroom.settings.map_search_query",
-      "default": "24 Alexander Kazbegi Avenue, Tbilisi, Georgia"
+      "label": "t:fitroom.settings.map_search_query"
     },
     {
       "type": "url",

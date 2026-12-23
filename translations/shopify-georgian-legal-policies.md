@@ -95,19 +95,19 @@ We may update this policy when needed. The latest version will always be availab
 
 ## ონლაინ შეძენილი ნივთები
 
-ონლაინ შეძენილი ნივთის დაბრუნება შეგიძლიათ მისი მიღების მომდევნო დღეს. გთხოვთ, ნივთი პირადად მოიტანოთ ჩვენს ფილიალში მოქმედ პირადობის დამადასტურებელ დოკუმენტთან ერთად.
+ონლაინ შეძენილი ნივთის დაბრუნება შეგიძლიათ მისი მიღების მომდევნო დღეს. გთხოვთ, დაგვიკავშირდეთ ნივთის დაბრუნების შესათანხმებლად.
 
 თბილისში ონლაინ შეძენილი ნივთის გაცვლა შეგიძლიათ მიწოდებიდან 3 დღის განმავლობაში. მიწოდების დღე ითვლება აღნიშნულ ვადაში.
 
 თუ თბილისის გარეთ ცხოვრობთ, ნივთის მიღების დღესვე დაგვიკავშირდით დაბრუნების ან გაცვლის შესახებ. ნივთი უნდა გამოიგზავნოს მომდევნო სამუშაო დღეს.
 
-დასაბრუნებელი ნივთი უნდა გამოიგზავნოს ჩვენს ფილიალში მისამართზე: თბილისი, ალექსანდრე ყაზბეგის გამზირი 24. დაბრუნების ტრანსპორტირების ხარჯს მომხმარებელი ფარავს.
+ნივთის დაბრუნების ინსტრუქციის მისაღებად გთხოვთ, დაგვიკავშირდეთ. დაბრუნების ტრანსპორტირების ხარჯს მომხმარებელი ფარავს.
 
 ## ფილიალში შეძენილი ნივთები
 
 ფილიალში შეძენილი ნივთის დაბრუნება შეგიძლიათ შეძენის დღეს, ხოლო გაცვლა — 3 დღის განმავლობაში. შეძენის დღე ითვლება აღნიშნულ ვადაში.
 
-გთხოვთ, მობრძანდეთ ჩვენს ფილიალში მოქმედ პირადობის დამადასტურებელ დოკუმენტთან და ქვითართან ერთად.
+დაბრუნების ან გაცვლის შესათანხმებლად გთხოვთ, დაგვიკავშირდეთ და იქონიოთ ქვითარი.
 
 ## ნივთის მდგომარეობა
 
@@ -141,19 +141,19 @@ We may update this policy when needed. The latest version will always be availab
 
 ## Online purchases
 
-You can return an item bought online on the day after you receive it. Please bring the item to our branch in person with a valid ID.
+You can return an item bought online on the day after you receive it. Please contact us to arrange your return.
 
 In Tbilisi, you can exchange an online purchase within 3 days of delivery. The delivery day is included.
 
 If you live outside Tbilisi, please contact us about a return or exchange on the same day you receive the item. The item must be sent on the next working day.
 
-Returns should be sent to our branch at 24 Aleksandre Kazbegi Avenue, Tbilisi. The customer is responsible for return delivery.
+Please contact us for return delivery instructions. The customer is responsible for return delivery.
 
 ## In store purchases
 
 You can return an in store purchase on the day of purchase. You can exchange it within 3 days. The purchase day is included.
 
-Please visit our branch with a valid ID and your receipt.
+Please contact us with your receipt to arrange a return or exchange.
 
 ## Item condition
 
